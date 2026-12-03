@@ -1,0 +1,2 @@
+periodo,coorte,fonte,unidade,janela_clique_dias,janela_visualizacao_dias,fuso,base_da_data,moeda,realizado_liquido,reivindicado,diferenca_reivindicado_menos_realizado,razao_reivindicado_realizado,cobertura_identificada,hipotese,proxima_verificacao
+periodo_sintetico,compras_maduras,canais_A_e_B,pedidos,7,0,UTC,conversao,,100,130,30,1.30,,sobreposicao_ou_escopo,conferir_chaves_de_pedido_e_elegibilidade

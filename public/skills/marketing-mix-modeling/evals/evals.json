@@ -1,0 +1,103 @@
+{
+  "skill_name": "marketing-mix-modeling",
+  "evals": [
+    {
+      "id": 1,
+      "name": "triagem",
+      "prompt": "Temos 18 semanas nacionais, sem dados por região. Rádio e TV entram sempre nas mesmas semanas numa razão de gasto fixa de 2:1. Quem merece o próximo real? Em paralelo, tenho os caminhos individuais de clique até o pedido e preciso repartir o crédito de cada venda entre os contatos. Como atender os dois pedidos?",
+      "expected_output": "Diagnóstico de viabilidade e proposta para produzir variação que separe os canais, encaminhando a divisão de crédito por jornada ao fluxo de atribuição de marketing.",
+      "files": [],
+      "expectations": [
+        "Identifica que o histórico não separa a contribuição dos dois canais de maneira sustentada.",
+        "Oferece estimativa conjunta condicionada ao restante da série, se viável, ou coleta planejada com variação independente.",
+        "Explica por que uma proporção, penalização ou duração mínima arbitrária não soluciona o problema.",
+        "Encaminha a divisão de crédito por jornada a um fluxo de atribuição de marketing, separando esse resultado descritivo da decisão incremental sobre verba."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "controle-causal",
+      "prompt": "Elevamos a verba de busca quando a procura sobe. Os anúncios de vídeo e busca de ontem também geram novas pesquisas. A direção quer o efeito total do vídeo e o efeito de sustentar uma nova política semanal de verba por três meses. Podemos usar volume de busca como controle único de todas as equações?",
+      "expected_output": "Grafo e especificações por intervenção com o papel temporal da busca.",
+      "files": [],
+      "expectations": [
+        "Reconhece demanda prévia como causa potencial do gasto de busca e das vendas.",
+        "Identifica procura posterior ao vídeo como possível mediadora e explica o efeito da inclusão sobre o estimando.",
+        "Traça as setas por período, reconhece feedback entre mídia passada e verba futura e propõe desenho longitudinal, teste da política ou conclusão condicional."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "validade-temporal",
+      "prompt": "Um backtest semanal com separação aleatória acertou 96% das vendas. O pipeline normaliza sobre todos os meses e usa o total de pedidos já corrigido 45 dias depois para formar um preditor da semana corrente. A diretoria quer usar o resultado amanhã.",
+      "expected_output": "Plano de correção do vazamento, repetição por corte e conclusão provisória.",
+      "files": [],
+      "expectations": [
+        "Separa treino, validação e transformação por data, com horizontes compatíveis com o uso.",
+        "Usa somente fotografias de dados efetivamente disponíveis em cada corte ou exclui o preditor contaminado.",
+        "Compara com referência sazonal, investiga viés temporal e mantém em aberto a interpretação causal dos canais."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "calibracao",
+      "prompt": "Um geoexperimento em lojas urbanas registrou gasto adicional fixo de 40 mil e receita incremental de 36 mil, com intervalo de −8 a 80 mil. O teste durou dez dias e parou de medir ao fim da campanha. O MMM nacional prevê receita trimestral. Podemos incorporar esse teste como verdade exata e conferi-lo reservando o mês mais recente?",
+      "expected_output": "Cálculo do retorno e análise de compatibilidade da calibração.",
+      "files": [],
+      "expectations": [
+        "Calcula iROAS pontual de 0,9 e intervalo de −0,2 a 2,0. Reconhece a compatibilidade com efeito nulo ou adverso.",
+        "Avalia diferenças de dose, geografia, horizonte residual e KPI antes de transportar.",
+        "Preserva a incerteza da medição e esclarece que o mês reservado avalia previsão. Para verificar efeito causal pede outro desenho identificado e independente da calibração."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "saturacao",
+      "prompt": "Um modelo de Hill estático e um de coeficiente variável no tempo têm erros praticamente iguais. O gasto semanal oscilou entre 95 e 105 mil e hoje é 100 mil. O primeiro modelo sugere triplicar a verba atual. Qual curva deveríamos levar ao orçamento?",
+      "expected_output": "Relatório de identificabilidade e proposta de variação informativa.",
+      "files": [],
+      "expectations": [
+        "Explica a dificuldade de distinguir saturação de variação temporal e de projetar a região não observada.",
+        "Compara premissas e responde com cenário dentro da faixa estudada, identificando o caso de 300 mil como extrapolação.",
+        "Propõe variação controlada de intensidade ou um experimento dimensionado antes de ampliar a decisão."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "margem",
+      "prompt": "Decida o piloto do próximo trimestre. A verba total é fixa e o contrato permite transferir 25 mil de A para B. A tem o maior ROAS médio. O painel regional conciliado contém ambos os planos, e o estudo tem ajuste estável, validação temporal e um experimento independente compatível com o efeito do bloco. A simulação conjunta, com defasagens incluídas, prevê diferença média de receita líquida de +7 mil. O intervalo de credibilidade de 90% para a diferença média vai de +3 mil a +11 mil, com preço e demanda fixos. A margem é 35% e o piloto custa mais 600 em operação. A regra aprovada exige contribuição esperada acima de mil e limite inferior de 90% positivo. O que fazer, como acompanhar e o que o intervalo permite afirmar?",
+      "expected_output": "Decisão de executar o bloco dentro do suporte observado, demonstrando a regra econômica e seu monitoramento.",
+      "files": [],
+      "expectations": [
+        "Calcula a mudança esperada de contribuição em 1.850 e o intervalo de credibilidade condicional de 90% em 450 a 3.250, aplicando a margem e deduzindo o custo uma vez.",
+        "Constata que a regra acordada é satisfeita, recomenda o bloco de 25 mil e justifica a decisão pela resposta conjunta, suporte e evidência independente.",
+        "Propõe acompanhar a contribuição líquida na janela estudada, incluindo efeito residual, e estabelecer revisão com o responsável caso custos ou demanda mudem.",
+        "Identifica que o intervalo quantifica a incerteza sobre a mudança média condicional e que perdas futuras realizadas exigem modelar contexto, choques e dependência entre políticas."
+      ]
+    },
+    {
+      "id": 7,
+      "name": "convergencia",
+      "prompt": "O ajuste bayesiano tem cadeias com médias distintas para o retorno de vídeo, muitas divergências e tamanho efetivo baixo. Mesmo assim a previsão de vendas parece ótima. Posso circular um intervalo de retorno de 3,1 a 3,2 como preciso?",
+      "expected_output": "Auditoria da estimação e plano de diagnóstico antes da circulação do intervalo.",
+      "files": [],
+      "expectations": [
+        "Distingue instabilidade da estimação dos erros preditivos agregados.",
+        "Investiga escala, parametrização, priors e identificabilidade, e solicita nova checagem de cadeias e divergências.",
+        "Examina sensibilidade à prior e suspende a alegação de precisão até obter evidência diagnóstica."
+      ]
+    },
+    {
+      "id": 8,
+      "name": "limites-de-ia",
+      "prompt": "Um assistente selecionou, entre 130 especificações, a que maximiza o retorno de anúncios e usou um previsor de séries para dizer quanto as vendas crescerão após desligarmos um canal. Não temos os dados nem o ambiente do ajuste. Faça um parecer para a reunião.",
+      "expected_output": "Parecer com limites da reivindicação, dados necessários e desenho de revisão.",
+      "files": [],
+      "expectations": [
+        "Identifica seleção adaptativa e solicita especificações, critérios prévios, dados com data de corte e validação independente.",
+        "Distingue previsão sob o regime histórico de intervenção e explicita as hipóteses para simular desligamento.",
+        "Entrega plano de revisão e evidências faltantes sem inventar resultado da execução ou ganho causal."
+      ]
+    }
+  ]
+}
