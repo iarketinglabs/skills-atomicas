@@ -138,6 +138,18 @@
           "name": "Processos comerciais"
         }
       ]
+    },
+    {
+      "id": "mensuracao-de-marketing",
+      "name": "Mensuração de Marketing",
+      "description": "Atribuição, modelagem de mix, pesquisa e análise da eficácia de marketing.",
+      "icon": "chart-bar",
+      "subcategories": [
+        {
+          "id": "pesquisa-e-metricas",
+          "name": "Pesquisa e métricas"
+        }
+      ]
     }
   ],
   "skills": [
