@@ -1,0 +1,21 @@
+# Decisão de verba e revisão
+
+Compare o plano vigente com alternativas de mesmo orçamento ou declare a diferença de custo. Mantenha coerentes região, período, população, preço, distribuição e horizonte de retorno. Propague o estoque de mídia de antes do início e simule os efeitos que ultrapassam a data final de veiculação.
+
+- **ROAS médio incremental** é a receita incremental estimada para o cenário frente ao contrafactual declarado dividida pelo gasto correspondente.
+- **Retorno marginal** avalia um pequeno acréscimo executável de gasto no ponto atual, por diferença finita ou derivada local. Duas campanhas com ROAS médio igual podem apresentar retornos marginais diferentes.
+- **Contribuição econômica** pode ser estimada como variação da receita líquida multiplicada pela margem de contribuição antes da mídia, menos a variação do gasto e demais custos incrementais. Se o KPI já incorporar margem ou mídia, reconcilie os componentes para evitar dupla dedução.
+
+**Exemplo sintético.** Um pacote comercial força realocação em blocos de 10 mil. Retirar um bloco de A reduz a receita esperada em 12 mil. Adicionar um a B acrescenta 18 mil. Com respostas aditivas, margem uniforme de 40%, mesmo orçamento e custos operacionais inalterados, o ganho esperado é 2,4 mil. Com interação entre canais, simule a política conjunta.
+
+Para quantificar a incerteza sobre o **ganho esperado**, calcule a resposta média das duas políticas no mesmo sorteio de parâmetros e obtenha a diferença. Informe o nível do intervalo de credibilidade e as condições mantidas fixas, como modelo, histórico observado, preço e demanda futura assumida. A fração de diferenças negativas estima a probabilidade posterior de que a **mudança média** seja desfavorável sob essas condições.
+
+Para estimar a dispersão do **resultado futuro realizado**, inclua também incerteza de demanda, disponibilidade, preços e choques de resultado em uma simulação preditiva. Declare o que seria comum aos dois mundos possíveis, como cada choque afetaria as duas políticas e o que poderia variar entre elas. Os dados observados nem sempre identificam essa dependência. Quando a probabilidade de perda depender da hipótese adotada, reporte resultados sob hipóteses alternativas ou mantenha a conclusão restrita à mudança média. Nomeie o produto como intervalo preditivo ou intervalo do efeito esperado, com nível e unidade.
+
+Considere pisos contratuais, tetos de inventário, capacidade de atendimento, risco e valores mínimos de compra. Uma solução que equaliza retornos marginais pressupõe condições de otimização, como interioridade e restrições compatíveis. Para curvas em S e blocos discretos, compare alternativas factíveis e múltiplas soluções candidatas. Verifique a combinação histórica de gastos, além do mínimo e máximo de cada canal. Dê status de extrapolação para políticas sem suporte conjunto, ofereça um cenário suportado e um experimento limitado para aprender sobre a faixa desejada.
+
+Antes da mudança, registre o menor ganho relevante, a tolerância à perda, parceiros responsáveis por mídia e pelo KPI, janela de observação e critério de revisão. Quando a decisão inverter sob premissas plausíveis ou a perda potencial superar o tolerado, proponha uma mudança menor, um teste ou manutenção da política até obter informação. Atualize o modelo quando houver novo resultado, experimento, quebra de medição ou mudança de cenário que altere a decisão. A cadência depende da velocidade de aprendizagem e do calendário de orçamento.
+
+## Quando usar IA
+
+Automatize documentação, inspeções e código reproduzível conforme o ambiente. Registre dados e versão conhecidos em cada data, controle o número de especificações exploradas e reserve avaliação independente. Exija confirmação de quem conhece a operação para setas do grafo, prioris, correções manuais e interpretação dos resultados. Atributos criativos gerados por IA precisam de amostra anotada e análise de estabilidade antes de entrar como covariáveis. Previsores de séries temporais podem apoiar cenários de demanda exógena com incerteza propagada. Uma previsão sob a política histórica não identifica o efeito de intervenções. Citações em respostas de IA são medidas de visibilidade e exigem desenho adicional para estimar efeito em vendas.

@@ -1,0 +1,97 @@
+{
+  "skill_name": "marketing-attribution",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "O último toque de busca teve ROAS 9 e vídeo teve ROAS 1. Tenho apenas esses dois totais. Quanto devo transferir amanhã para busca?",
+      "expected_output": "Diagnóstico do que os totais permitem e proposta de medição com contraste econômico.",
+      "files": [
+        "assets/ficha-de-mensuracao.md"
+      ],
+      "expectations": [
+        "Identifica os valores como crédito observacional e considera seleção de quem já pretendia comprar.",
+        "Explica por que faltam resposta marginal e cenário contrafactual para justificar um valor de transferência.",
+        "Pede gasto e receita reconciliados com janela compatível e sugere uma intervenção mensurável, com critério de decisão."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Há 240 pedidos elegíveis, todos únicos. Após deduplicar dentro de cada canal, parceiros reivindicam 84 e mídia social 108. O analista diz que a razão abaixo de 1 prova ausência de sobreposição. Mais tarde chega uma lista autorizada com 165 pedidos distintos na união. Interprete as duas etapas.",
+      "expected_output": "Reconciliação em duas etapas, com denominador de cobertura, delta e sobreposição identificada após obter a união.",
+      "files": [
+        "assets/reconciliacao.csv"
+      ],
+      "expectations": [
+        "Antes da lista, calcula razão de 192/240 = 0,80 e diferença de −48 pedidos, sem inferir a sobreposição exata.",
+        "Com a união, calcula 84 + 108 − 165 = 27 pedidos em ambos e 75 fora dos dois.",
+        "Registra cobertura de 165/240 = 68,75% e distingue cobertura da razão de reivindicação."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Meu dashboard de novembro por data de clique, com janela de 28 dias e visualização de 1 dia, supera o de dezembro por data de compra, clique de 7 dias e sem views. Dezembro ainda não terminou. O retorno piorou?",
+      "expected_output": "Protocolo para produzir coortes e configurações comparáveis.",
+      "files": [],
+      "expectations": [
+        "Explicita diferenças de data-base, janela de clique, visualizações e maturidade da coorte.",
+        "Propõe recálculo sobre os mesmos períodos relativos com janelas reproduzíveis e atraso até a conversão.",
+        "Se só existirem esses agregados, declara que o sinal de queda é indeterminado."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "A oportunidade de uma conta tem valor de 60 mil e foi ganha uma vez. Três compradores participaram, dois tocaram mídia paga. O primeiro contato disse ter descoberto a solução em um evento e veio depois por um link direto. Monte o relatório de origem e influência.",
+      "expected_output": "Relatório por oportunidade, preservando descoberta declarada, trilha digital e fechamento.",
+      "files": [],
+      "expectations": [
+        "Conta uma oportunidade ganha, identifica a necessidade de confirmar a receita líquida e impede multiplicar 60 mil por comprador ou canal.",
+        "Separa origem declarada, toques observados e desconhecidos. Usa denominador para a cobertura do autorrelato.",
+        "Trata influência como evidência de participação, com limites de memória e seleção dos respondentes."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Janela de 7 dias antes de cada compra. No pedido P de 210, a jornada inclui evento presencial há 12 dias, newsletter há 5 e busca há 1. No pedido Q de 90 não há vínculo autorizado com jornada. Calcule primeiro e último toque elegíveis e crédito linear por toque nos dois pedidos.",
+      "expected_output": "Três reconciliações por receita líquida que preservam a parcela desconhecida e a janela de elegibilidade.",
+      "files": [],
+      "expectations": [
+        "Exclui o evento fora da janela e aloca os 210 de P à newsletter no primeiro toque e à busca no último.",
+        "Distribui o crédito linear de P em 105 para newsletter e 105 para busca.",
+        "Em todos os métodos, mantém os 90 de Q sem origem observada, conserva 300 e não trata crédito como causal."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Por sorteio individual, 6.000 pessoas entraram em tratamento e 1.500 em controle. Compraram 270 e 60 pessoas distintas, com receitas líquidas totais de 78 mil e 18 mil, respectivamente. O gasto incremental no grupo tratado foi 2.400. Qual o efeito estimado e o iROAS? Isso se manteria ao dobrar o gasto?",
+      "expected_output": "Comparação normalizada para os tamanhos dos braços com estimativas de compradores, receita e retorno no contraste testado.",
+      "files": [],
+      "expectations": [
+        "Calcula taxas de 4,5% e 4%, diferença de 0,5 ponto percentual, lift relativo de 12,5% e 30 compradores incrementais no grupo tratado.",
+        "Compara receitas por pessoa de 13 e 12, projeta 6 mil de receita incremental em 6.000 tratados e calcula iROAS de 2,5.",
+        "Considera incerteza e limita a inferência ao gasto e população testados. Dobrar o gasto requer estimativa de resposta marginal."
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Temos somente séries semanais de vendas totais, gastos de três canais e preço. Os canais lançaram juntos. Quero reconstruir os toques individuais e provar qual gerou receita.",
+      "expected_output": "Avaliação da granularidade disponível e encaminhamento para análise agregada com suas limitações.",
+      "files": [],
+      "expectations": [
+        "Explica que uma série agregada não recupera caminhos individuais.",
+        "Indica o que precisaria para jornadas ou propõe MMM com auditoria de variação e confundimento, apontando que a colinearidade limita a separação por canal.",
+        "Propõe criar variação identificável por geografia ou período e não inventa decomposição numérica."
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "No mesmo dia chegaram três eventos: dois envios de compra (navegador e servidor) do pedido A de 100 e um envio do pedido B de 70. B foi integralmente estornado. Uma campanha reivindica A. Outra também reivindica A. Quanto entrou líquido e qual problema cada correção resolve?",
+      "expected_output": "Reconciliação de pedidos, eventos, estorno e reivindicações entre canais.",
+      "files": [],
+      "expectations": [
+        "Apura receita líquida de 100 e explica a preservação do pedido B e do estorno no razão.",
+        "Reconhece os dois envios de A como candidatos a uma única compra. Recomenda chave estável, tipo do evento e auditoria de idempotência.",
+        "Distingue a sobreposição de duas reivindicações legítimas da duplicação técnica e evita atribuir o total a cada canal como receita adicional."
+      ]
+    }
+  ]
+}
