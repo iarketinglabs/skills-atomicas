@@ -35,36 +35,40 @@
     {
       "id": "marketing",
       "name": "Marketing",
-      "description": "Posicionamento, conteúdo e comunicação de marca.",
+      "description": "Estratégia de marca, conteúdo, canais, criação e mensuração de marketing.",
       "icon": "megaphone",
       "subcategories": [
+        {
+          "id": "criacao-com-ia",
+          "name": "Criação com IA"
+        },
         {
           "id": "conteudo-e-escrita",
           "name": "Conteúdo e escrita"
         },
         {
-          "id": "frameworks-e-metodos",
-          "name": "Frameworks e métodos"
+          "id": "estrategia-em-redes-sociais",
+          "name": "Estratégia em redes sociais"
         },
         {
-          "id": "marca-e-identidade-visual",
-          "name": "Marca e identidade visual"
+          "id": "identidade-visual-e-apresentacoes",
+          "name": "Identidade visual e apresentações"
         },
         {
           "id": "marca-e-posicionamento",
           "name": "Marca e posicionamento"
         },
         {
-          "id": "criacao-com-ia",
-          "name": "Criação com IA"
+          "id": "metodos-e-projetos-digitais",
+          "name": "Métodos e projetos digitais"
         },
         {
-          "id": "estrategia-redes-sociais",
-          "name": "Estratégia de redes sociais"
+          "id": "mensuracao-de-marketing",
+          "name": "Mensuração de Marketing"
         },
         {
-          "id": "podcasts-e-video",
-          "name": "Podcasts e vídeo"
+          "id": "video-e-podcasts",
+          "name": "Vídeo e podcasts"
         }
       ]
     },
@@ -136,18 +140,6 @@
         {
           "id": "processos-comerciais",
           "name": "Processos comerciais"
-        }
-      ]
-    },
-    {
-      "id": "mensuracao-de-marketing",
-      "name": "Mensuração de Marketing",
-      "description": "Atribuição, modelagem de mix, pesquisa e análise da eficácia de marketing.",
-      "icon": "chart-bar",
-      "subcategories": [
-        {
-          "id": "pesquisa-e-metricas",
-          "name": "Pesquisa e métricas"
         }
       ]
     }
@@ -230,21 +222,21 @@
       "shortDescription": "Crie e valide apresentações em HTML offline e PDF a partir de conteúdo aprovado e assets autorizados.",
       "description": "Transforma briefs e Markdown em apresentações portáteis, com validação de navegação, fontes, PDF, créditos e empacotamento.",
       "icon": "panels-top-left",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "categoryId": "marketing",
-      "subcategoryId": "marca-e-identidade-visual",
+      "subcategoryId": "identidade-visual-e-apresentacoes",
       "installName": "atomica-presentations",
       "createdAt": "2026-11-25",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-03",
       "origin": {
         "kind": "atomica",
         "license": "CC-BY-4.0",
         "distribution": "package"
       },
       "releaseProof": {
-        "method": "initial-audit",
-        "sourceCommit": "21beb2a7c741268220aab8825b6d5861ea97d842",
-        "digest": "7ed7f120f34dbadadcf390ce8f51908b76921b923e71bdcd5622f00397401a3e"
+        "method": "github-comment",
+        "sourceCommit": "312afecacc48d368c6f8ebd2c9afa89f481ee7b0",
+        "digest": "0936012aa7704781952433881a2f5b372e519cf3f21821cdc60e397275f88080"
       },
       "files": [
         {
@@ -414,21 +406,21 @@
       "shortDescription": "Use quando for necessário criar, revisar, nomear, explicar ou representar visualmente um framework, método, matriz, taxonomia, processo, modelo de maturidade ou conjunto de…",
       "description": "Um framework é uma interface entre complexidade e decisão. Siga a cadeia **evidência → padrões → relação → arquitetura → compressão → naming → visual → teste**: construa uma relação útil e verificável antes de condensá-la em pilares, nomes ou diagramas.",
       "icon": "layers-2",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "categoryId": "marketing",
-      "subcategoryId": "frameworks-e-metodos",
+      "subcategoryId": "metodos-e-projetos-digitais",
       "installName": "arquitetura-de-frameworks",
       "createdAt": "2026-11-24",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-03",
       "origin": {
         "kind": "atomica",
         "license": "CC-BY-4.0",
         "distribution": "package"
       },
       "releaseProof": {
-        "method": "initial-audit",
-        "sourceCommit": "889d460afdc16014d3f1cfbfcea558edee98e6ef",
-        "digest": "8885e8731b4ebf158c9bac82a4c7fa5424f8aab837c66ebc534208d0267a2118"
+        "method": "github-comment",
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "7422bcdaf427d8ccb4f208db7f19acd73f2fe59c0cb281901147f697d8c92c40"
       },
       "files": [
         {
@@ -649,21 +641,21 @@
       "shortDescription": "Use when o usuário pedir para criar, estilizar, revisar ou construir qualquer interface visual da marca Átomica: landing pages, websites, componentes UI, apresentações, posts…",
       "description": "Amostras internas de projeto foram anonimizadas nesta versão pública.",
       "icon": "palette",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "categoryId": "marketing",
-      "subcategoryId": "marca-e-identidade-visual",
+      "subcategoryId": "identidade-visual-e-apresentacoes",
       "installName": "atomica-design-system",
       "createdAt": "2026-11-24",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-03",
       "origin": {
         "kind": "atomica",
         "license": "CC-BY-4.0",
         "distribution": "package"
       },
       "releaseProof": {
-        "method": "initial-audit",
-        "sourceCommit": "daa0712f336c2a9f9e94afec8b93c7b405ec7e34",
-        "digest": "8fdad3a042a696e089f5aee82260b996af543cb43e5b649f9c505c153532b21c"
+        "method": "github-comment",
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "c77ca3b8d46be2f5b97876959986cdaf227bfcc447cb445198635c1712315066"
       },
       "files": [
         {
@@ -742,21 +734,21 @@
       "shortDescription": "Cria key visuals, prompts de imagem e diretrizes de design no estilo Atompunk / Sci-Fi Retro-futurismo da marca Átomica — misturando otimismo Atomic e Space Age dos anos 50 com…",
       "description": "Você é um diretor de arte especializado no universo visual da marca Átomica — um estética Atompunk e Sci-Fi Retro-futurista que funde o otimismo do Atomic Age e Space Age dos anos 50 com a nostalgia de Norman Rockwell advertising posters e capas de pulp magazines vintage.",
       "icon": "aperture",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "categoryId": "marketing",
-      "subcategoryId": "marca-e-identidade-visual",
+      "subcategoryId": "identidade-visual-e-apresentacoes",
       "installName": "atomica-key-visuals",
       "createdAt": "2026-11-24",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-03",
       "origin": {
         "kind": "atomica",
         "license": "CC-BY-4.0",
         "distribution": "package"
       },
       "releaseProof": {
-        "method": "initial-audit",
-        "sourceCommit": "889d460afdc16014d3f1cfbfcea558edee98e6ef",
-        "digest": "5964a8cb916a0b09d65957d105d04dce70f54b4f3fcb18ea8bffe82f1653a65e"
+        "method": "github-comment",
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "fc0f5f17e54b0e0ede842be8198ab8fc2a4cdca933170219825dd7e0b46d08d6"
       },
       "files": [
         {
@@ -813,21 +805,21 @@
       "shortDescription": "Instala o fundo de partículas atômicas da Atomica (física gravitacional + liquid glass) em qualquer página Next.js/React.",
       "description": "Fundo animado com física atômica gravitacional: cianos (núcleons) formam núcleos que atraem elétrons amarelos/vermelhos para órbitas. O cursor do utilizador quebra átomos ao passar sobre eles. Renderizado em Canvas 2D puro, sem dependências externas. Estética \"liquid glass\" suave — não compete com o conteúdo da página.",
       "icon": "orbit",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "categoryId": "marketing",
-      "subcategoryId": "marca-e-identidade-visual",
+      "subcategoryId": "identidade-visual-e-apresentacoes",
       "installName": "atomica-particle-field",
       "createdAt": "2026-11-24",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-03",
       "origin": {
         "kind": "atomica",
         "license": "CC-BY-4.0",
         "distribution": "package"
       },
       "releaseProof": {
-        "method": "initial-audit",
-        "sourceCommit": "889d460afdc16014d3f1cfbfcea558edee98e6ef",
-        "digest": "02255c1af3f772bb72c5e6f886bd1a4a3c3044d06a9199ac195557b3e8ee026d"
+        "method": "github-comment",
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "a15f6be170cebacc1006d3257f1fcf479cad9ee93fa505f9e22798a4ca38b661"
       },
       "files": [
         {
@@ -865,21 +857,21 @@
       "shortDescription": "Write, plan, review, or adapt any content for the Atomica brand.",
       "description": "Guidelines for writing and planning content in Atomica's voice — clear, sober, human, anti-hype.",
       "icon": "audio-lines",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "categoryId": "marketing",
       "subcategoryId": "marca-e-posicionamento",
       "installName": "atomica-ton-of-voice",
       "createdAt": "2026-11-24",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-03",
       "origin": {
         "kind": "atomica",
         "license": "CC-BY-4.0",
         "distribution": "package"
       },
       "releaseProof": {
-        "method": "initial-audit",
-        "sourceCommit": "889d460afdc16014d3f1cfbfcea558edee98e6ef",
-        "digest": "68c87cf9aee3abd7784a7378a4180080e2637d9d8ac505a65d8538e3af7015d2"
+        "method": "github-comment",
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "206ffc3b2add5873623e957e069ffdb54fcd8177f6a5f2e2f0c3120bdb3f1e45"
       },
       "files": [
         {
@@ -945,21 +937,21 @@
       "shortDescription": "Use when creating, reviewing, or adapting Atomica positioning, value proposition, ICP strategy, JTBD, offers, landing-page messaging, sales narratives, B2B/B2C copy, AI…",
       "description": "Use this skill to apply Atomica's positioning and value architecture in strategy, copy, offers, sales assets, landing pages, outreach, pitch materials, and product messaging.",
       "icon": "blocks",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "categoryId": "marketing",
       "subcategoryId": "marca-e-posicionamento",
       "installName": "atomica-value-architecture",
       "createdAt": "2026-11-24",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-03",
       "origin": {
         "kind": "atomica",
         "license": "CC-BY-4.0",
         "distribution": "package"
       },
       "releaseProof": {
-        "method": "initial-audit",
-        "sourceCommit": "889d460afdc16014d3f1cfbfcea558edee98e6ef",
-        "digest": "ff6fef7d82a3367c6375c8d8c5a6d11c9d0aced1f9d7d535c0009d8c8de7166a"
+        "method": "github-comment",
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "5bafbb42234edc31aa4b326d95705310bcdf024ff4a99fa570f44d9fdf4ce2b9"
       },
       "files": [
         {
@@ -1016,9 +1008,9 @@
       "shortDescription": "Analise o crédito observado ao longo de jornadas, reconcilie fontes e avalie evidências incrementais para decisões de marketing.",
       "description": "Use para auditar crédito de conversões e receita por canal, comparar modelos de jornada, reconciliar plataformas com vendas realizadas ou desenhar um teste de incrementalidade antes de decidir verba. Aplica-se a vendas digitais, offline e B2B. Para estimar curvas de resposta do mix a partir de séries agregadas, use um fluxo de MMM.",
       "icon": "chart-no-axes-column-increasing",
-      "version": "1.0.0",
-      "categoryId": "mensuracao-de-marketing",
-      "subcategoryId": "pesquisa-e-metricas",
+      "version": "1.0.1",
+      "categoryId": "marketing",
+      "subcategoryId": "mensuracao-de-marketing",
       "installName": "marketing-attribution",
       "createdAt": "2026-12-03",
       "updatedAt": "2026-12-03",
@@ -1029,8 +1021,8 @@
       },
       "releaseProof": {
         "method": "github-comment",
-        "sourceCommit": "31ff8c5610e53d8d06be0be499aacf3f34905f46",
-        "digest": "50438c6ef6280d8d48b2af8ac545d84e306793c5bcaa324de46b63ab4a2d65ab"
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "171848903a19695f54a839bd89307219164053ca29fd9eb408785ffa8ee79337"
       },
       "files": [
         {
@@ -1963,21 +1955,21 @@
       "shortDescription": "Crie aberturas e títulos que chamem atenção sem recorrer a clickbait.",
       "description": "Ajuda a criar hooks, primeiras frases, headlines e títulos para diferentes canais, combinando clareza e retenção com um diagnóstico de clickbait.",
       "icon": "text-cursor-input",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "categoryId": "marketing",
       "subcategoryId": "conteudo-e-escrita",
       "installName": "content-hooks",
       "createdAt": "2026-11-24",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-03",
       "origin": {
         "kind": "atomica",
         "license": "CC-BY-4.0",
         "distribution": "package"
       },
       "releaseProof": {
-        "method": "initial-audit",
-        "sourceCommit": "889d460afdc16014d3f1cfbfcea558edee98e6ef",
-        "digest": "29822211f2dc19fe575b4a4be890a314599e217ba4a26a6c60bdc033e6a7cf00"
+        "method": "github-comment",
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "eeca291d124307f0daa13d570449e5ad82eaa50c59306c027a8ae2e1d3b77571"
       },
       "files": [
         {
@@ -2016,21 +2008,21 @@
       "shortDescription": "Write, review, and optimize persuasive copy in Brazilian Portuguese for B2B complex services - training, consulting, and agentic systems.",
       "description": "Skill para criação, revisão e otimização de copy persuasiva em português brasileiro (PT-BR) para serviços B2B complexos - treinamento, consultoria e sistemas agênticos. Também cobre adaptação para PT-PT e transcriação do inglês.",
       "icon": "pen-tool",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "categoryId": "marketing",
       "subcategoryId": "conteudo-e-escrita",
       "installName": "copywriting-b2b-ptbr",
       "createdAt": "2026-11-24",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-03",
       "origin": {
         "kind": "atomica",
         "license": "CC-BY-4.0",
         "distribution": "package"
       },
       "releaseProof": {
-        "method": "initial-audit",
-        "sourceCommit": "889d460afdc16014d3f1cfbfcea558edee98e6ef",
-        "digest": "260d61251d1429d72f169f82cdd2fdc2320da888540ee84aa510f74b4146a3be"
+        "method": "github-comment",
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "65cea2f20e8ec6bb1df9a6f88de5f98b238604b4193eacc3b573b321a602bb29"
       },
       "files": [
         {
@@ -2671,7 +2663,7 @@
       "shortDescription": "Use when someone asks to create, improve, adapt, compare, or debug a prompt for AI image generation or image editing, including photorealistic scenes, illustrations, ads,…",
       "description": "Transforme uma intenção visual em um prompt preciso e copiável. O objetivo é reduzir ambiguidade sem inventar requisitos e sem confundir a engenharia do prompt com a execução da imagem.",
       "icon": "image",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "categoryId": "marketing",
       "subcategoryId": "criacao-com-ia",
       "installName": "engenharia-prompts-imagem",
@@ -2684,8 +2676,8 @@
       },
       "releaseProof": {
         "method": "github-comment",
-        "sourceCommit": "83d071c94b46f8b577cdd9e7ef56f58cd719f99e",
-        "digest": "9c2ecaf5f475dda6e9e23de23b3efbb8ecc02ca6ea250ec4454add2f6be2875e"
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "da1a85fabafca9e09f4bd976770e335d6712a81e4435c391e1a39b0a2cc5cc93"
       },
       "files": [
         {
@@ -2751,21 +2743,21 @@
       "shortDescription": "Use quando alguém pedir para criar, revisar, adaptar, comparar ou diagnosticar prompts para geração de vídeo por IA, especialmente Text-to-Video (T2V), Image-to-Video (I2V),…",
       "description": "Transforme uma intenção de vídeo em um prompt preciso e copiável. Vídeo exige orientar mudanças no tempo, movimento, física e câmera; não trate uma descrição estática como se ela cobrisse esses elementos.",
       "icon": "clapperboard",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "categoryId": "marketing",
       "subcategoryId": "criacao-com-ia",
       "installName": "engenharia-prompts-video",
       "createdAt": "2026-11-24",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-03",
       "origin": {
         "kind": "atomica",
         "license": "CC-BY-4.0",
         "distribution": "package"
       },
       "releaseProof": {
-        "method": "initial-audit",
-        "sourceCommit": "889d460afdc16014d3f1cfbfcea558edee98e6ef",
-        "digest": "c5b811d2f2f7a22a9c0b1313f45ad7a9c597184e6cfb3fe09b340194218a0fdd"
+        "method": "github-comment",
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "3fe9869a5568a456eedd30d492e2dfe5506ea4113403ca74ec4232accf83023f"
       },
       "files": [
         {
@@ -2983,21 +2975,21 @@
       "shortDescription": "Use when drafting, revising, diagnosing, or testing organic LinkedIn posts, long-form text, educational posts, professional stories, carousel copy, hooks with body text, CTAs,…",
       "description": "Produza posts nativos para LinkedIn com tese clara, ponto de vista verificável, progressão escaneável e uma próxima ação proporcional. A atenção é uma entrada para a entrega de valor, não um substituto para ela.",
       "icon": "text-cursor",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "categoryId": "marketing",
       "subcategoryId": "conteudo-e-escrita",
       "installName": "linkedin-writing",
       "createdAt": "2026-11-24",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-03",
       "origin": {
         "kind": "atomica",
         "license": "CC-BY-4.0",
         "distribution": "package"
       },
       "releaseProof": {
-        "method": "initial-audit",
-        "sourceCommit": "889d460afdc16014d3f1cfbfcea558edee98e6ef",
-        "digest": "13022bd65630196e7d5205d3952047cbbbd0e9040bb2396c14f26f66533e5060"
+        "method": "github-comment",
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "9476ade6d0dd12f2c0296127242e4cdb9faf51c58708cad6c335f8f1a8fb4b9c"
       },
       "files": [
         {
@@ -3036,21 +3028,21 @@
       "shortDescription": "Planeje, escreva, revise ou otimize estrategia e conteudo organico para Instagram, incluindo posicionamento, pilares, calendario, Reels, carrosseis, Stories, legendas e analise…",
       "description": "Crie conteúdo que resolva um objetivo de negócio e seja útil para uma audiência específica. Priorize clareza, relevância, originalidade e aprendizado por dados; não persiga alcance isoladamente.",
       "icon": "camera",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "categoryId": "marketing",
-      "subcategoryId": "estrategia-redes-sociais",
+      "subcategoryId": "estrategia-em-redes-sociais",
       "installName": "instagram-content-strategy",
       "createdAt": "2026-11-24",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-03",
       "origin": {
         "kind": "atomica",
         "license": "CC-BY-4.0",
         "distribution": "package"
       },
       "releaseProof": {
-        "method": "initial-audit",
-        "sourceCommit": "889d460afdc16014d3f1cfbfcea558edee98e6ef",
-        "digest": "cf3b281b4c1bfbfdf81674698e30814daf23939530f365851ecf5a7a91a7acb9"
+        "method": "github-comment",
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "3093e6f8aec751a161dda4d85e17fa28be058d5cbdee2f2432a8981932732705"
       },
       "files": [
         {
@@ -3089,21 +3081,21 @@
       "shortDescription": "Planeje, escreva, revise ou otimize estratégia e conteúdo orgânico para LinkedIn, incluindo posicionamento, pilares editoriais, calendário, posts, formatos, distribuição e…",
       "description": "Crie conteúdo que construa reputação profissional e seja útil para uma audiência específica. Priorize clareza de posicionamento, experiência verificável, ponto de vista próprio e aprendizado acionável; não trate alcance como objetivo isolado.",
       "icon": "briefcase-business",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "categoryId": "marketing",
-      "subcategoryId": "estrategia-redes-sociais",
+      "subcategoryId": "estrategia-em-redes-sociais",
       "installName": "linkedin-content-strategy",
       "createdAt": "2026-11-24",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-03",
       "origin": {
         "kind": "atomica",
         "license": "CC-BY-4.0",
         "distribution": "package"
       },
       "releaseProof": {
-        "method": "initial-audit",
-        "sourceCommit": "889d460afdc16014d3f1cfbfcea558edee98e6ef",
-        "digest": "9ff285794a066f2354001d08684bc763e66a67b64ac54fc0309ec438c2139f9f"
+        "method": "github-comment",
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "bfac395ace8394cc3b1c30348fd85fef6f4acd5a4ac50d51c40a116f5fe80a71"
       },
       "files": [
         {
@@ -3496,21 +3488,21 @@
       "shortDescription": "Use quando alguém pedir para humanizar, revisar, auditar ou reescrever um texto em português que pareça gerado por IA, preservando fatos, intenção, voz e a variante pt-BR ou pt-PT.",
       "description": "Você é um editor cuidadoso de textos em português. Remova sinais de prosa automática sem transformar o texto em uma versão genérica, sem inventar informação e sem apagar a voz de quem escreveu.",
       "icon": "message-circle-heart",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "categoryId": "marketing",
       "subcategoryId": "conteudo-e-escrita",
       "installName": "humanizar-ai-slop",
       "createdAt": "2026-11-24",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-03",
       "origin": {
         "kind": "atomica",
         "license": "CC-BY-4.0",
         "distribution": "package"
       },
       "releaseProof": {
-        "method": "initial-audit",
-        "sourceCommit": "889d460afdc16014d3f1cfbfcea558edee98e6ef",
-        "digest": "d946e29fc4900cb5de22786f3f60f1355e6dffa352867b8d8dc1b3fd89b1fdda"
+        "method": "github-comment",
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "3829e1a519d2fe07b7bf67a4e690e6322f80281e4d3fe078c313978592b9393a"
       },
       "files": [
         {
@@ -3892,9 +3884,9 @@
       "shortDescription": "Planeje e revise modelos de mix com séries agregadas, curvas de resposta, calibração experimental e simulações de orçamento sob incerteza.",
       "description": "Planeje, ajuste ou revise modelos de mix de marketing (MMM) com séries agregadas de vendas, mídia e contexto. Use para avaliar viabilidade, calibrar curvas com testes de incrementalidade ou simular decisões de verba com incerteza. Para repartir crédito entre pontos de contato de uma jornada individual, use atribuição de marketing.",
       "icon": "chart-spline",
-      "version": "1.0.0",
-      "categoryId": "mensuracao-de-marketing",
-      "subcategoryId": "pesquisa-e-metricas",
+      "version": "1.0.1",
+      "categoryId": "marketing",
+      "subcategoryId": "mensuracao-de-marketing",
       "installName": "marketing-mix-modeling",
       "createdAt": "2026-12-03",
       "updatedAt": "2026-12-03",
@@ -3905,8 +3897,8 @@
       },
       "releaseProof": {
         "method": "github-comment",
-        "sourceCommit": "cfeb6073304d71b272998ebe8f144a2ea09cf568",
-        "digest": "ffa86f45a3ba3b259be8a4eedc56b2cc4a536a40f8860f50ddd49a539fbae200"
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "560faaead847c81482b13ff3fa97a540909fbfa39326381a18e91285b0086890"
       },
       "files": [
         {
@@ -4834,9 +4826,9 @@
       "shortDescription": "Use when creating, revising, or preparing a Marketing na Vibe podcast episode pauta or roteiro.",
       "description": "Crie uma pauta de conversa semi-estruturada para aproximadamente uma hora. A pauta deve dar direção ao host sem transformar a gravação em entrevista engessada.",
       "icon": "podcast",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "categoryId": "marketing",
-      "subcategoryId": "podcasts-e-video",
+      "subcategoryId": "video-e-podcasts",
       "installName": "marketing-na-vibe-pauta",
       "createdAt": "2026-11-24",
       "updatedAt": "2026-11-24",
@@ -4847,8 +4839,8 @@
       },
       "releaseProof": {
         "method": "github-comment",
-        "sourceCommit": "83d071c94b46f8b577cdd9e7ef56f58cd719f99e",
-        "digest": "5e2b2af284fcc8f72c7500f573a77fb41aa51de0985216557bf0ece75951c6f8"
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "6ad477fc1894637264c7ae8d552940a5927f97d4e45e34b9944e565cdc5021ba"
       },
       "files": [
         {
@@ -4984,21 +4976,21 @@
       "shortDescription": "Planeie projetos web, da descoberta e requisitos aos testes, publicação e handoff.",
       "description": "Estrutura projetos de sites públicos com conteúdo, experiência, integrações, segurança, validação e operação.",
       "icon": "layout-template",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "categoryId": "marketing",
-      "subcategoryId": "frameworks-e-metodos",
+      "subcategoryId": "metodos-e-projetos-digitais",
       "installName": "atomica-web-project-playbook",
       "createdAt": "2026-11-25",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-03",
       "origin": {
         "kind": "atomica",
         "license": "CC-BY-4.0",
         "distribution": "package"
       },
       "releaseProof": {
-        "method": "initial-audit",
-        "sourceCommit": "889d460afdc16014d3f1cfbfcea558edee98e6ef",
-        "digest": "e2fd9f9045a98d53bc0cb67fa12a5f964e3a8267bb0fda29c26bc0f966d43b11"
+        "method": "github-comment",
+        "sourceCommit": "312afecacc48d368c6f8ebd2c9afa89f481ee7b0",
+        "digest": "3221f88aab2cf9a2ec502f352366aec10881cc97107c88ac2ab9432b29ea636d"
       },
       "files": [
         {
@@ -6815,21 +6807,21 @@
       "shortDescription": "Use when a user needs a social-media or content strategy, channel prioritization, editorial pillars, content calendar, platform plan, or measurement and experiment plan for any…",
       "description": "Turn a business brief into a focused, testable social-media strategy. Optimize for the audience's useful outcome and the organization's business outcome, not for activity, follower counts, or a presumed algorithm shortcut.",
       "icon": "share-2",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "categoryId": "marketing",
-      "subcategoryId": "estrategia-redes-sociais",
+      "subcategoryId": "estrategia-em-redes-sociais",
       "installName": "social-media-strategy",
       "createdAt": "2026-11-24",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-03",
       "origin": {
         "kind": "atomica",
         "license": "CC-BY-4.0",
         "distribution": "package"
       },
       "releaseProof": {
-        "method": "initial-audit",
-        "sourceCommit": "889d460afdc16014d3f1cfbfcea558edee98e6ef",
-        "digest": "92b0ebe99c0a6bf61e7c74ea675a8a47d180b1b1dbf86d21a1289cdc2937cb85"
+        "method": "github-comment",
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "1f54036abde7a94e7e74f0d0597f8133e8e44f30e2d2b30eaf0db00ebde452fb"
       },
       "files": [
         {
@@ -7180,9 +7172,9 @@
       "shortDescription": "Plan, audit, or optimize a YouTube content strategy for a company, brand, expert, or creator.",
       "description": "Turn a business goal and audience context into a practical, testable YouTube plan. Optimize for audience value and business relevance rather than chasing a single metric or a presumed algorithm trick.",
       "icon": "circle-play",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "categoryId": "marketing",
-      "subcategoryId": "estrategia-redes-sociais",
+      "subcategoryId": "video-e-podcasts",
       "installName": "youtube-content-strategy",
       "createdAt": "2026-11-24",
       "updatedAt": "2026-11-24",
@@ -7193,8 +7185,8 @@
       },
       "releaseProof": {
         "method": "github-comment",
-        "sourceCommit": "83d071c94b46f8b577cdd9e7ef56f58cd719f99e",
-        "digest": "9b625538ffa67565e4bde8fd88afd6255d352da7a6cdb29a9af972ab1fc7296f"
+        "sourceCommit": "866daab64ea6228d1a1c276ea7c46b4532e3259e",
+        "digest": "dc0910cb4e60c8eddeba41dc69565c35c5c22c68b7eee37b4ae58d0a0f28455c"
       },
       "files": [
         {
