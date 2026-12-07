@@ -1,80 +1,79 @@
 ---
 name: linkedin-writing
-description: Use when drafting, revising, diagnosing, or testing organic LinkedIn posts, long-form text, educational posts, professional stories, carousel copy, hooks with body text, CTAs, or writing patterns for LinkedIn. Do not use for calendars, pillars, positioning, paid campaigns, or prospecting automation.
+description: Use para escrever, reescrever, diagnosticar ou comparar textos de posts orgânicos para LinkedIn, incluindo post só de texto, legenda de carrossel, imagem, vídeo ou GIF, hook e rehook, storytelling profissional, CTA, tom de voz, escaneabilidade e densidade. Acione com pedidos como "reescreva este post para LinkedIn", "por que meu post não prende", "legenda para o carrossel", "CTA deste post" ou "texto longo difícil de ler". Não use para calendário editorial, pilares, posicionamento, anúncios pagos, prospecção por DM em escala, só hooks isolados (use a skill content-hooks) ou e-mails e newsletters.
 ---
 
 # Escrita para LinkedIn
 
-Produza posts nativos para LinkedIn com tese clara, ponto de vista verificável,
-progressão escaneável e uma próxima ação proporcional. A atenção é uma entrada
-para a entrega de valor, não um substituto para ela.
+Escreva posts orgânicos que cumpram, no corpo, a promessa da primeira linha, entreguem valor e terminem com uma ação proporcional ao conteúdo. Os padrões desta skill vêm de uma análise de posts bem pontuados. São pontos de partida e hipóteses, não garantias de alcance. Detalhes e limites estão em [evidence-dna](references/evidence-dna.md).
 
-## Quando usar
+## Triagem
 
-Use esta skill quando o pedido envolver:
+Antes de escrever, identifique:
 
-- escrever ou reescrever um post completo para LinkedIn;
-- transformar uma ideia, caso, dado ou experiência em publicação;
-- revisar clareza, ritmo, storytelling, didática, CTA ou acessibilidade;
-- diagnosticar por que uma abertura não encaminha bem o conteúdo;
-- criar uma série textual, post educativo, análise, caso ou recurso para LinkedIn.
-
-Use `content-hooks` quando o pedido for somente por
-hooks ou aberturas. Use `linkedin-content-strategy`
-para posicionamento, pilares, pauta, calendário, distribuição ou métricas de
-estratégia.
+1. **Modo:** escrever do zero, reescrever, diagnosticar, comparar rascunhos, escrever legenda para mídia ou planejar um teste.
+2. **Formato:** só texto (o texto carrega toda a promessa) ou com mídia (carrossel, imagem, vídeo, GIF). Com mídia, a legenda complementa sem repetir o visual e a promessa precisa bater com o primeiro quadro ou slide.
+3. **Insumos:** tese, público, objetivo, ação desejada, fatos autorizados e limites de confidencialidade. Pergunte só o que muda o texto. Se a lacuna não muda o texto, declare uma premissa curta.
 
 ## Processo
 
-1. Extraia autor, público, objetivo, idioma, tese, evidência autorizada, limite
-   de confidencialidade e ação desejada. Se algo faltar, declare uma premissa
-   curta quando ela não mudar o texto; pergunte somente se mudar a decisão.
-2. Classifique cada afirmação como fato fornecido, experiência atribuída,
-   interpretação, hipótese ou sugestão. Nunca preencha lacunas com números,
-   clientes, resultados, autoridade ou vulnerabilidade inventados.
-3. Escolha uma única arquitetura: insight/contraste, tutorial, caso, lista com
-   argumento ou recurso/comunidade. Leia o [writing playbook](references/writing-playbook.md)
-   para selecionar a estrutura e revisar os critérios.
-4. Escreva a tese em uma frase. Crie uma primeira linha que funcione como
-   contrato: situação, mudança, tensão, número contextualizado ou promessa que
-   o corpo realmente entrega.
-5. Desenvolva em módulos: contexto mínimo, tensão, mecanismo, exemplo/prova,
-   aplicação, limite e consequência. Em texto longo, inclua um rehook que
-   aprofunde a promessa sem apenas repeti-la.
-6. Edite para leitura em tela: uma função por parágrafo, início informativo,
-   espaço semântico, listas com diferença real entre itens e termos técnicos
-   explicados no momento certo.
-7. Termine com uma CTA que convide experiência, contraponto, aplicação ou
-   acesso transparente a um recurso. Não peça interação como fim em si.
-8. Faça a revisão de verdade, especificidade, voz, leitura e integridade antes
-   de entregar.
+1. Monte o brief mínimo com [briefing-template](assets/briefing-template.md). Não invente fatos.
+2. Classifique cada afirmação: fato fornecido, experiência atribuída, interpretação, hipótese ou sugestão. Números, clientes, resultados e histórias só entram se foram fornecidos. Caso contrário, use um placeholder marcado, como `[medida real]`.
+3. Escolha uma arquitetura para o post. A escolha segue o objetivo: tutorial, lista com argumento, insight ou contraste, caso, história curta, anúncio com limite, curadoria, argumento em blocos ou recurso. Veja [structures-storytelling](references/structures-storytelling.md).
+4. Escreva a tese em uma frase.
+5. Escreva três candidatos de primeira linha com mecanismos diferentes e escolha o que o corpo consegue cumprir. Veja [hooks-rehooks](references/hooks-rehooks.md).
+6. Depois da primeira linha, escreva um rehook que acrescente algo: consequência, exemplo, objeção ou limite.
+7. Desenvolva em módulos: contexto mínimo, tensão, mecanismo, prova, aplicação, limite e consequência.
+8. Termine com uma CTA só, ligada à recompensa real. Veja [cta](references/cta.md).
+9. Passe pelo formato e pela voz: [scannability-density](references/scannability-density.md) e [voice-copy](references/voice-copy.md).
+10. Revise. Com execução de Python 3, rode `scripts/lint_post.py` sobre o rascunho e trate os alertas como perguntas. Sem execução, use o [review-scorecard](assets/review-scorecard.md). Para diagnóstico completo, veja [review-and-diagnosis](references/review-and-diagnosis.md).
 
 ## Saída padrão
 
 Entregue nesta ordem, salvo pedido diferente:
 
-1. **Diagnóstico:** público, objetivo, tese, evidência, premissas e riscos.
-2. **Texto final:** o post pronto, no idioma solicitado; português é o padrão.
-3. **Notas de integridade:** fatos não comprovados, autorização pendente ou
-   partes que continuam sendo hipótese.
-4. **Próximos testes:** uma ou duas variáveis editoriais e a métrica a observar,
-   quando o pedido envolver desempenho.
+1. **Diagnóstico:** público, objetivo, tese, premissas e riscos. Curto.
+2. **Texto final:** no idioma pedido, com português do Brasil por padrão. Inclua duas alternativas de primeira linha.
+3. **Notas de integridade:** fatos a confirmar, placeholders e partes que ainda são hipótese.
+4. **Próximo teste:** uma variável e a métrica a observar. Só quando o pedido envolver desempenho. Veja [experiments](references/experiments.md).
 
-Se o usuário pedir apenas o texto final, não acrescente uma análise longa; ainda
-assim, remova alegações sem base e mantenha a CTA coerente.
+Se o usuário pedir só o texto, entregue o texto. Mantenha as notas de integridade quando houver placeholder ou afirmação sem fonte.
+
+## Regras de decisão
+
+- **Promessa e corpo:** a primeira frase precisa ser verdadeira no desenvolvimento. Teste: "o corpo entrega o que a primeira frase promete?"
+- **Tamanho:** não existe tamanho ideal. Escolha pela função do texto. Texto longo funciona com progressão visível. Texto curto funciona quando a frase única carrega a promessa, e em geral só com mídia.
+- **Listas:** só quando há diferença real entre os itens. Cada item tem ação ou critério.
+- **Números:** com unidade, período e fonte. Sem fonte, vira hipótese ou sai do texto.
+- **Dados de plataforma:** corte de "ver mais", alcance e horário são estimativas. Não os transforme em regra.
+
+## Limites do runtime
+
+- `scripts/lint_post.py` exige Python 3 e execução de código. Sem isso, use a checklist manual.
+- A skill não acessa métricas do perfil. Desempenho é hipótese até existir teste.
+- A skill entrega texto. Não publica, não agenda e não envia mensagens.
 
 ## Guardrails
 
-- Não prometa alcance, retenção, conversão ou preferência algorítmica.
-- Não trate comprimento, horário, hashtag, formato ou CTA como regra universal.
-- Não transforme um caso em prova geral sem escopo, período e fonte.
-- Não fabrique histórias pessoais, clientes, depoimentos ou resultados.
-- Não use falsa escassez, vergonha, medo ou comentário artificial para forçar
-  distribuição.
-- Não copie posts de referência; extraia a função estrutural e escreva com a
-  voz e a experiência autorizadas do autor.
-- Preserve limites de privacidade, confidencialidade e autorização editorial.
+- Não prometa alcance, retenção, conversão, viralização ou preferência de algoritmo.
+- Não trate tamanho, horário, hashtag, emoji, formato, pergunta ou CTA como regra universal.
+- Não invente história pessoal, cliente, depoimento, número, prêmio ou autoridade. Use placeholder marcado.
+- Não use falsa escassez, urgência artificial, isca de engajamento ("comente SIM para receber"), vergonha ou medo para forçar interação.
+- Não copie posts de referência. Extraia a função estrutural e escreva com a voz e a experiência autorizadas do autor.
+- Em post patrocinado, de afiliado ou de oferta, declare a relação e entregue utilidade antes da oferta.
+- Preserve privacidade e confidencialidade. Nomes, dados de cliente e detalhes internos só com autorização explícita.
 
-## Tools and evidence
+## Referências
 
-Draft from supplied, authorized facts and examples. Check current platform constraints only when they change the deliverable. With no analytics, describe likely reading behavior as a hypothesis.
+| Tarefa | Leia |
+|---|---|
+| Entender a base dos padrões e seus limites | [evidence-dna](references/evidence-dna.md) |
+| Primeira linha e rehook | [hooks-rehooks](references/hooks-rehooks.md) |
+| Arquitetura e storytelling | [structures-storytelling](references/structures-storytelling.md) |
+| Chamada para ação | [cta](references/cta.md) |
+| Voz, copy e prova | [voice-copy](references/voice-copy.md) |
+| Escaneabilidade e densidade | [scannability-density](references/scannability-density.md) |
+| Diagnóstico e comparação | [review-and-diagnosis](references/review-and-diagnosis.md) |
+| Testes | [experiments](references/experiments.md) |
+
+Assets: [briefing-template](assets/briefing-template.md), [post-templates](assets/post-templates.md), [review-scorecard](assets/review-scorecard.md), [worked-examples](assets/worked-examples.md), [experiment-log-template](assets/experiment-log-template.md). Script: `scripts/lint_post.py`.
