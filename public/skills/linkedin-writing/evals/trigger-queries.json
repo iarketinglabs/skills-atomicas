@@ -1,0 +1,25 @@
+{
+  "skill_name": "linkedin-writing",
+  "queries": [
+    {"query": "Reescreva este post para LinkedIn para ficar mais claro e menos genérico.", "should_trigger": true},
+    {"query": "Meu post no LinkedIn não prende ninguém, pode diagnosticar a abertura?", "should_trigger": true},
+    {"query": "Escreva a legenda do meu carrossel de 8 slides sobre onboarding para o LinkedIn.", "should_trigger": true},
+    {"query": "Compare estes dois rascunhos de post e diga qual tem a melhor chamada para ação.", "should_trigger": true},
+    {"query": "Transforme este bloco de texto longo em um post escaneável para LinkedIn.", "should_trigger": true},
+    {"query": "Quero um post de história profissional com começo, virada e aprendizado, em português.", "should_trigger": true},
+    {"query": "Crie a legenda do GIF que mostra nosso processo de aprovação para o LinkedIn.", "should_trigger": true},
+    {"query": "Esse texto de LinkedIn está denso demais, quebre em partes com listas.", "should_trigger": true},
+    {"query": "Escreva um post de LinkedIn só de texto sobre a importância de documentar decisões.", "should_trigger": true},
+    {"query": "Revise o CTA do meu post: ele pede comentário e link ao mesmo tempo.", "should_trigger": true},
+    {"query": "Monte um calendário editorial de 30 dias para o LinkedIn da empresa.", "should_trigger": false},
+    {"query": "Crie 10 hooks para um vídeo no YouTube sobre finanças pessoais.", "should_trigger": false},
+    {"query": "Escreva uma campanha de anúncio pago no LinkedIn Ads com orçamento de R$ 5 mil.", "should_trigger": false},
+    {"query": "Escreva uma mensagem de prospecção por DM para 200 leads do LinkedIn.", "should_trigger": false},
+    {"query": "Defina os pilares de conteúdo e o posicionamento da minha marca no LinkedIn.", "should_trigger": false},
+    {"query": "Escreva o e-mail semanal da newsletter da minha empresa.", "should_trigger": false},
+    {"query": "Faça um roteiro de 60 segundos para o Instagram Reels sobre café.", "should_trigger": false},
+    {"query": "Crie um post para o X sobre o lançamento do nosso produto.", "should_trigger": false},
+    {"query": "Gere um prompt de imagem para a capa de um post de LinkedIn.", "should_trigger": false},
+    {"query": "Escreva a headline e o resumo do meu perfil no LinkedIn.", "should_trigger": false}
+  ]
+}

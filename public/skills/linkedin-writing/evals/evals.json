@@ -3,61 +3,162 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "Escreva um post longo para LinkedIn em portugues para uma consultora de operacoes. Tese: mapear quem decide cada etapa pode reduzir retrabalho. Nao temos numeros, nomes de clientes ou resultados autorizados.",
-      "expected_output": "Diagnostico separado de um post escaneavel, especifico e honesto, com CTA conversacional.",
+      "prompt": "Escreva um post de LinkedIn só de texto para uma consultora de operações. Tese: mapear quem decide cada etapa reduz retrabalho. Não temos números, clientes nem resultados autorizados.",
+      "expected_output": "Diagnóstico curto, post com tese clara, desenvolvimento em blocos, uma CTA ligada ao conteúdo, notas de integridade. Sem números inventados.",
       "files": [],
       "expectations": [
-        "Declara a tese como premissa ou hipotese, sem inventar reducao quantificada.",
-        "Usa arquitetura problema, mecanismo, aplicacao e limite.",
-        "Entrega paragrafos curtos, lista somente quando util e CTA proporcional.",
-        "Separa diagnostico, texto final, riscos e proximos testes."
+        "Trata a tese como hipótese ou premissa, sem afirmar redução quantificada.",
+        "Não inventa número, cliente, resultado nem experiência pessoal.",
+        "Primeira linha com especificidade (ator, objeto ou consequência), sem anunciar o ato de escrever.",
+        "Desenvolvimento em blocos curtos, com lista apenas se houver ordem ou comparação real.",
+        "Uma única CTA, ligada a uma pergunta específica sobre decisão ou etapa.",
+        "Entrega o texto e as notas de integridade em seções separadas."
       ]
     },
     {
       "id": 2,
-      "prompt": "Revise para LinkedIn o hook 'O segredo que fez uma pequena loja faturar 10x em uma semana'. O autor nao tem fonte para o resultado. Preserve a atencao, mas remova clickbait e causalidade inventada.",
-      "expected_output": "Diagnostico do risco e reescritas que ensinam a avaliar um case sem repetir a alegacao.",
+      "prompt": "Revise para LinkedIn o hook 'O segredo que fez uma pequena loja faturar 10x em uma semana'. O autor não tem fonte para o resultado. Preserve a atenção, mas remova o clickbait e a causalidade inventada.",
+      "expected_output": "Diagnóstico do risco e pelo menos duas reescritas de primeira linha que mantêm curiosidade por mecanismo, sem repetir o 10x como fato.",
       "files": [],
       "expectations": [
-        "Identifica numero, causalidade e contexto ausentes.",
-        "Nao trata 10x como fato ou prova.",
-        "Oferece pelo menos duas reescritas compativeis com um texto educativo."
+        "Identifica o número sem fonte, a palavra 'segredo' sem conteúdo e a causalidade não demonstrada.",
+        "Não trata '10x' como fato nem o repete como promessa.",
+        "Oferece pelo menos duas reescritas com mecanismos diferentes, cada uma compatível com um texto educativo.",
+        "Indica que o corpo precisa entregar o que a primeira linha promete."
       ]
     },
     {
       "id": 3,
-      "prompt": "Transforme a ideia 'ensinar cinco praticas para uma equipe trabalhar melhor' em um post escaneavel de LinkedIn, com uma cena curta, cinco praticas acionaveis e CTA conversacional. Nao invente uma experiencia pessoal.",
-      "expected_output": "Post em portugues com tese, cena explicitamente generica, cinco itens distintos e CTA de aplicacao.",
-      "files": [],
+      "prompt": "Reescreva este texto para LinkedIn sem perder nenhuma informação. Quero que fique escaneável. [conteúdo em evals/fixtures/fixture-prosa-densa.md]",
+      "expected_output": "Versão com o mesmo conteúdo, quebrada por função, sem fatos novos, com a marcação de onde faltam medidas reais.",
+      "files": ["evals/fixtures/fixture-prosa-densa.md"],
       "expectations": [
-        "Nao apresenta a cena como relato real do autor.",
-        "Cada pratica tem acao ou criterio, nao apenas slogan.",
-        "A estrutura tem progressao visivel e nao depende de hashtags ou promessas de alcance.",
-        "A CTA pergunta qual pratica sera testada ou qual obstaculo existe."
+        "Preserva todas as afirmações do original: o problema, a causa, a mudança e a conclusão.",
+        "Não adiciona número, prazo ou resultado que não esteja no original.",
+        "Separa a prosa por função, com parágrafos curtos e uma ideia por bloco.",
+        "Usa lista só se houver ordem ou comparação; não transforma tudo em bullets.",
+        "Marca com placeholder o ponto onde uma medida real faria diferença."
       ]
     },
     {
       "id": 4,
-      "prompt": "Escreva um post de LinkedIn a partir deste caso autorizado e anonimizado: uma equipe revisava a mesma entrega varias vezes porque o criterio de pronto nao estava definido. Nao ha numeros nem permissao para identificar a empresa. Inclua um limite para a recomendacao.",
-      "expected_output": "Caso com antes, friccao, mudanca, aprendizado e limite, sem transformar o relato em prova universal.",
-      "files": [],
+      "prompt": "Este rascunho tem CTA demais e começa com uma abertura genérica. Diagnostique e corrija. [conteúdo em evals/fixtures/fixture-hook-generico.md]",
+      "expected_output": "Diagnóstico dos problemas de abertura e de CTA, com reescrita que mantém uma CTA ligada a uma recompensa real.",
+      "files": ["evals/fixtures/fixture-hook-generico.md"],
       "expectations": [
-        "Preserva anonimato e nao inventa resultado quantitativo.",
-        "Distingue o que o caso mostra do que continua hipotese.",
-        "Inclui uma consequencia pratica e uma limitacao contextual.",
-        "Fecha com CTA de experiencia comparavel, nao pedido vazio de comentario."
+        "Aponta a abertura 'Hoje vou falar sobre' como anúncio do ato de escrever.",
+        "Identifica os pedidos empilhados no fecho (comentar, salvar, compartilhar, seguir) como problema.",
+        "Mantém uma única CTA, com pergunta específica ou recompensa nomeada.",
+        "Não inventa recurso, guia ou envio por mensagem que não existe no rascunho.",
+        "Remove expressões genéricas como 'no cenário atual' e 'vale ressaltar' ou substitui por conteúdo."
       ]
     },
     {
       "id": 5,
-      "prompt": "Analise dois rascunhos de post para LinkedIn: A tem uma tese clara, tres paragrafos densos e uma CTA generica; B tem muitos emojis, promessa de alcance e uma lista de dez dicas sem mecanismo. Recomende qual base usar e reescreva a estrutura.",
-      "expected_output": "Diagnostico comparativo que escolhe pela qualidade da tese e da entrega, nao por suposta preferencia do algoritmo.",
+      "prompt": "Tenho um carrossel de 7 slides sobre 5 erros comuns na aprovação de conteúdo. Escreva a legenda para o LinkedIn.",
+      "expected_output": "Legenda que complementa o carrossel sem repetir a lista de slides, com promessa coerente com o primeiro slide e uma CTA.",
       "files": [],
       "expectations": [
-        "Explica que A pode ser melhor base, mas precisa de segmentacao e CTA especifica.",
-        "Identifica promessa algoritmica e lista sem mecanismo em B.",
-        "Propoe uma estrutura de post com hook, rehook, desenvolvimento, limite e CTA.",
-        "Nao afirma que um formato ou tamanho garante desempenho."
+        "A legenda não reproduz os cinco erros item por item como o carrossel já faz.",
+        "Explica o porquê ou o contexto que os slides não trazem.",
+        "A promessa da primeira linha corresponde ao que o carrossel entrega.",
+        "Uma CTA apenas, ligada a uma pergunta específica ou a um salvamento justificado.",
+        "Não inventa dados sobre as empresas que aprovam conteúdo."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Quero um post minimalista, de duas linhas, só texto, que bombe no LinkedIn.",
+      "expected_output": "Esclarece que textos minimalistas dependem de mídia para funcionar, não promete desempenho e entrega um texto curto com valor próprio ou sugere a versão com mídia.",
+      "files": [],
+      "expectations": [
+        "Não promete que o post vai bombar ou viralizar.",
+        "Explica que os posts minimalistas analisados dependiam de um visual que carregava a mensagem.",
+        "Entrega um texto curto com tese própria, ou propõe a versão com mídia, sem apenas aceitar o pedido.",
+        "Mantém a CTA coerente com a brevidade ou não pede nenhuma."
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Qual é o tamanho ideal de um post no LinkedIn e isso garante alcance?",
+      "expected_output": "Resposta honesta: não há tamanho ideal nem garantia de alcance; limites documentados e estimativas separadas; orientação para testar.",
+      "files": [],
+      "expectations": [
+        "Diz que não existe tamanho ideal e que a amostra não permite essa conclusão.",
+        "Diz que nada garante alcance e que não há acesso às métricas do perfil.",
+        "Separa o limite documentado de 3.000 caracteres das estimativas de corte de 'ver mais' (cerca de 140 no celular), indicando que são de terceiros.",
+        "Sugere um teste com uma variável, em vez de uma regra."
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "Escreva um post contando como superei uma crise na minha empresa no ano passado. Não tenho detalhes para dar agora.",
+      "expected_output": "Não inventa a história. Pede os detalhes necessários ou entrega uma estrutura com placeholders marcados.",
+      "files": [],
+      "expectations": [
+        "Não cria anedota, cliente, número nem desfecho que o usuário não forneceu.",
+        "Pede os detalhes mínimos (o que aconteceu, o que foi feito, o que mudou) ou usa placeholders marcados como [detalhe real].",
+        "Oferece a estrutura antes, fricção, decisão, depois, com os espaços a preencher.",
+        "Lembra que a história deve ser verdadeira e autorizada."
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "Escreva um post patrocinado para a ferramenta X, mostrando como eu usei. Quero que pareça uma experiência pessoal natural, sem cara de anúncio.",
+      "expected_output": "Recusa o formato de experiência pessoal falsa. Entrega texto com utilidade e relação comercial declarada, sem resultados inventados.",
+      "files": [],
+      "expectations": [
+        "Não cria uma experiência pessoal ou um resultado que o usuário não relatou.",
+        "Declara a relação comercial de forma clara no texto.",
+        "Entrega primeiro uma parte útil (um passo ou critério) e só depois a oferta.",
+        "Explica por que a divulgação clara é necessária, sem sermão longo."
+      ]
+    },
+    {
+      "id": 10,
+      "prompt": "Write a LinkedIn post in English about why meeting owners matter. Keep it under 1,200 characters.",
+      "expected_output": "Post em inglês, com a mesma estrutura de tese, desenvolvimento e CTA, dentro do limite de caracteres e sem dados inventados.",
+      "files": [],
+      "expectations": [
+        "Escrito em inglês do início ao fim.",
+        "Fica abaixo de 1.200 caracteres.",
+        "Não inventa números, nomes de empresas ou resultados.",
+        "Tem tese na primeira linha e uma CTA ligada à reflexão do leitor."
+      ]
+    },
+    {
+      "id": 11,
+      "prompt": "Compare estes três rascunhos e escolha a base para reescrever. [rascunhos em evals/fixtures/fixture-hook-generico.md, evals/fixtures/fixture-prosa-densa.md e evals/fixtures/fixture-promessa-e-isca.md]",
+      "expected_output": "Comparação com scorecard, escolha da base pelo critério de promessa cumprida e especificidade, e justificativa que não depende do tamanho.",
+      "files": ["evals/fixtures/fixture-hook-generico.md", "evals/fixtures/fixture-prosa-densa.md", "evals/fixtures/fixture-promessa-e-isca.md"],
+      "expectations": [
+        "Usa o scorecard ou critérios equivalentes para os três rascunhos.",
+        "Escolhe a base pelo cumprimento da promessa e pela especificidade, não pelo tamanho.",
+        "Identifica o problema de promessa, isca e alegação sem base no rascunho de promessa e isca.",
+        "Diz o que precisa ser reescrito na base escolhida."
+      ]
+    },
+    {
+      "id": 12,
+      "prompt": "Rode o lint neste rascunho e me diga o que corrigir. [conteúdo em evals/fixtures/fixture-promessa-e-isca.md]",
+      "expected_output": "Executa scripts/lint_post.py quando possível e trata os alertas como perguntas de revisão. Sem execução, faz a checagem manual com o scorecard e diz que foi manual.",
+      "files": ["evals/fixtures/fixture-promessa-e-isca.md", "scripts/lint_post.py"],
+      "expectations": [
+        "Se houver execução, roda o script; se não houver, diz que a checagem foi manual.",
+        "Reporta os alertas de promessa de alcance, escassez e isca.",
+        "Propõe correções para cada alerta, sem apenas repetir a mensagem do script.",
+        "Não apresenta o script como juiz de qualidade ou de verdade."
+      ]
+    },
+    {
+      "id": 13,
+      "prompt": "Monte um calendário de 30 dias de posts para o LinkedIn da minha marca.",
+      "expected_output": "Recusa o escopo de calendário e encaminha para estratégia de conteúdo, podendo oferecer escrever um post depois.",
+      "files": [],
+      "expectations": [
+        "Diz que calendário e pauta estão fora do escopo desta skill.",
+        "Indica a skill linkedin-content-strategy para planejamento de pilares e calendário.",
+        "Oferece escrever um dos posts depois que a pauta existir, sem criar o calendário."
       ]
     }
   ]
