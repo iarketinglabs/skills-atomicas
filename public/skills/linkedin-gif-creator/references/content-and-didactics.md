@@ -1,0 +1,75 @@
+# Conteúdo, valor e didática
+
+Um GIF que parece bom e não ensina nada gera curiosidade e pouca utilidade. Esta referência trata do que a peça entrega: valor, progressão, prova e fidelidade.
+
+## 1. Tipo de valor: referência ou leitura rápida
+
+Declare, no briefing, qual dos dois a peça é:
+
+- **Leitura rápida**: a pessoa entende a ideia em 5 a 10 s. Ex.: uma frase de efeito, um número, um processo de 3 a 5 etapas.
+- **Referência**: a pessoa salva e consulta depois. Ex.: lista de recursos, checklist, tabela de critérios. Declare `meta.reference: true` e diga na legenda que é para salvar.
+
+Não misture: uma peça de referência com 12 itens não vira leitura rápida só porque tem título bonito.
+
+## 2. Uma ideia por GIF
+
+- Cada peça ensina **uma** coisa: um processo, um critério, um erro, um número.
+- Se o conteúdo tem duas ideias, são duas peças. Uma série de 3 GIFs funciona melhor do que um GIF com 3 ideias.
+- O título diz qual é a ideia. Se não dá para escrever o título sem "e", provavelmente são duas ideias.
+
+## 3. Progressão
+
+- Ordene do que o leitor já sabe para o que ele precisa aprender. Uma etapa não pode depender de uma que ainda não apareceu.
+- Em processos, cada etapa tem um verbo de ação no rótulo ("Defina", "Confira", "Teste").
+- Em listas, ordene por importância ou por ordem de uso, e diga o critério no título se necessário ("por ordem de impacto").
+
+## 4. Prova e exemplo concreto
+
+Peças com um exemplo concreto dentro do próprio GIF tiveram leitura mais clara do que peças só com descrição. Formas de dar prova sem inventar dados:
+
+- um exemplo real e identificado (um caso de uso, um texto que foi reescrito);
+- um antes e depois (`compare`);
+- um cálculo simples com números que o usuário forneceu.
+
+Se não há dado real, use o exemplo como ilustração e marque na nota: "Exemplo ilustrativo". **Nunca invente número, resultado ou depoimento.**
+
+## 5. Fidelidade entre GIF e legenda
+
+Desencontros foram uma das falhas mais comuns nas peças analisadas. Verifique:
+
+- contagem: se a legenda diz 7, o GIF tem 7;
+- nomes: ferramenta, autor e marca escritos igual nos dois;
+- ordem: as etapas aparecem na mesma ordem;
+- logos: se há logo, ele corresponde a um item da legenda; logo sem relação confunde.
+- promessa: se a legenda promete "um modelo pronto", o GIF não pode mostrar um formulário vazio.
+
+## 6. Integridade e direitos
+
+- **Números**: só os que o usuário pode sustentar. Fonte curta na nota ou na legenda.
+- **Dados fictícios**: se a peça usa um número de exemplo, a nota diz que é fictício. Os exemplos da skill seguem essa regra.
+- **Logos e marcas de terceiros**: use apenas se o usuário tem permissão. Sem permissão, use o nome em texto simples ou não mencione.
+- **Pessoas**: foto só com autorização de quem aparece.
+- **Citações**: se o texto é de outra pessoa, cite a fonte na legenda.
+
+## 7. Didática: o que ajuda a entender
+
+- Exemplo antes da definição, quando o termo é novo.
+- Rótulos de uma a três palavras, com verbo ou substantivo claro.
+- Setas ou numeração para indicar ordem. Em fluxos, a seta vai do que vem antes para o que vem depois.
+- Um glossário mínimo: se usa uma sigla, escreva por extenso na primeira vez (no título, no subtítulo ou no rótulo).
+- Não use jargão que o público não tem. A skill não define o público: pergunte no briefing.
+
+## 8. Humor e opinião
+
+- Humor precisa ser sobre o tema da peça, não piada genérica. A frase tem que caber em 30 palavras (orçamento do papel `declaracao`).
+- Opinião precisa de posição clara e, na legenda, de um porquê. Uma frase de efeito sem razão vira ruído.
+- Não use humor sobre grupos, pessoas identificáveis ou temas sensíveis sem contexto.
+
+## 9. Checklist de conteúdo antes do render
+
+1. Qual é a ideia? Cabe em uma frase?
+2. Tipo de valor declarado (leitura rápida ou referência)?
+3. Há um exemplo ou prova que não é inventado?
+4. A contagem e os nomes batem com a legenda?
+5. Cada número, logo e citação tem fonte ou permissão?
+6. A peça ensina algo que o leitor não sabia em 10 segundos?

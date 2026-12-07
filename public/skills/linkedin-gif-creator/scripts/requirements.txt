@@ -1,0 +1,4 @@
+# Dependências do render e do QA. Scripts de lint e roteiro usam só a biblioteca padrão.
+Pillow>=10.0
+playwright>=1.40
+# Depois de instalar, baixe o navegador: python -m playwright install chromium

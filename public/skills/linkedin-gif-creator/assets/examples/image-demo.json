@@ -1,0 +1,36 @@
+{
+  "_note": "Exemplo sintético para demonstração. Substitua pelo conteúdo real.",
+  "meta": {
+    "role": "lista",
+    "size": [
+      1080,
+      1350
+    ],
+    "frame_ms": 100,
+    "hold_ms": 1400
+  },
+  "brand": {
+    "theme": "ink",
+    "handle": "@exemplo.perfil"
+  },
+  "cta": {
+    "kind": "link",
+    "label": "Veja o link na legenda"
+  },
+  "scenes": [
+    {
+      "type": "cover",
+      "kicker": "Diagrama",
+      "title": "Fluxo de aprovação em um diagrama",
+      "hold_ms": 1800
+    },
+    {
+      "type": "image",
+      "title": "Fluxo de aprovação",
+      "src": "diagram-demo.svg",
+      "alt": "Diagrama com três etapas: rascunho, revisão e aprovação",
+      "caption": "Diagrama sintético de exemplo",
+      "hold_ms": 4000
+    }
+  ]
+}

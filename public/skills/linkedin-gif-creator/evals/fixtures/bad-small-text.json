@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "role": "framework",
+    "size": [
+      1080,
+      1350
+    ],
+    "frame_ms": 100,
+    "hold_ms": 1400,
+    "type_scale": {
+      "text": 28
+    }
+  },
+  "brand": {
+    "theme": "ink",
+    "handle": "@exemplo.perfil"
+  },
+  "cta": {
+    "kind": "keyword",
+    "keyword": "ROTEIRO"
+  },
+  "scenes": [
+    {
+      "type": "steps",
+      "title": "4 etapas para revisar uma proposta",
+      "items": [
+        {
+          "label": "Defina o objetivo"
+        },
+        {
+          "label": "Confira premissas"
+        },
+        {
+          "label": "Teste o risco"
+        },
+        {
+          "label": "Feche a versão"
+        }
+      ]
+    }
+  ],
+  "_expect": "E_FONT_MIN"
+}

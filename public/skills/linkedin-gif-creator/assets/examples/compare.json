@@ -1,0 +1,49 @@
+{
+  "_note": "Exemplo sintético para demonstração. Substitua pelo conteúdo real.",
+  "meta": {
+    "role": "framework",
+    "size": [
+      1080,
+      1350
+    ],
+    "frame_ms": 100,
+    "hold_ms": 1400
+  },
+  "brand": {
+    "theme": "signal",
+    "handle": "@exemplo.perfil"
+  },
+  "cta": {
+    "kind": "save",
+    "label": "Salve este post"
+  },
+  "scenes": [
+    {
+      "type": "cover",
+      "kicker": "Comparação",
+      "title": "Antes e depois de um checklist",
+      "hold_ms": 1800
+    },
+    {
+      "type": "compare",
+      "title": "Antes e depois de um checklist de revisão",
+      "left": {
+        "label": "Sem checklist",
+        "items": [
+          "A revisão depende da memória",
+          "Erros aparecem na entrega",
+          "Cada pessoa revisa de um jeito"
+        ]
+      },
+      "right": {
+        "label": "Com checklist",
+        "items": [
+          "Mesmos critérios para todos",
+          "Erros aparecem na primeira leitura",
+          "Revisão registrada e repetível"
+        ]
+      },
+      "hold_ms": 3500
+    }
+  ]
+}

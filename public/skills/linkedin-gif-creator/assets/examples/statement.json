@@ -1,0 +1,32 @@
+{
+  "_note": "Exemplo sintético para demonstração. Substitua pelo conteúdo real.",
+  "meta": {
+    "role": "declaracao",
+    "size": [
+      1080,
+      1080
+    ],
+    "frame_ms": 100,
+    "hold_ms": 1400
+  },
+  "brand": {
+    "theme": "mono",
+    "handle": "@exemplo.perfil"
+  },
+  "cta": {
+    "kind": "follow"
+  },
+  "scenes": [
+    {
+      "type": "cover",
+      "kicker": "Opinião",
+      "title": "Revisar não é desconfiar",
+      "hold_ms": 2200
+    },
+    {
+      "type": "statement",
+      "text": "Revisar é proteger a próxima entrega.",
+      "hold_ms": 4000
+    }
+  ]
+}

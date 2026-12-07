@@ -1,0 +1,18 @@
+{
+  "name": "signal",
+  "description": "Fundo branco, texto azul-noite e acento azul. Neutro e fácil de ler em qualquer feed.",
+  "tokens": {
+    "bg": "#FFFFFF",
+    "surface": "#F1F5F9",
+    "ink": "#0F172A",
+    "muted": "#475569",
+    "accent": "#1D4ED8",
+    "accent_ink": "#FFFFFF",
+    "line": "#CBD5E1"
+  },
+  "fonts": {
+    "title": "Inter, Segoe UI, Helvetica Neue, Arial, sans-serif",
+    "body": "Inter, Segoe UI, Helvetica Neue, Arial, sans-serif"
+  },
+  "weight_title": 800
+}
