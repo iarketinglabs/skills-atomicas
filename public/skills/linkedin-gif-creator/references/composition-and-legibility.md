@@ -1,10 +1,10 @@
 # Composição e legibilidade
 
-Um GIF de LinkedIn é lido no celular, geralmente em 360 px de largura, com o polegar em movimento. Projete para essa tela e confira em 360 px antes de publicar.
+Projete para a prévia móvel e confira em 360 px antes de publicar. No recorte Clemen, títulos muitas vezes se destacavam enquanto descrições e rótulos ficavam pequenos; isso é observação visual, não teste de compreensão com usuários. Os limites de escala abaixo são padrões de produção, não achados causais sobre score.
 
 ## 1. Canvas e margens
 
-- Formatos: **1080x1350 (4:5)**, padrão; **1080x1080 (1:1)**, alternativa. Retrato ocupa mais altura no feed móvel. Formatos horizontais (16:9) ficam pequenos e com texto ilegível: a lint avisa.
+- Formatos: **1080x1350 (4:5)**, padrão; **1080x1080 (1:1)**, alternativa. Formatos horizontais (16:9) ficam menores na prévia; a lint avisa e a legibilidade precisa ser avaliada no tamanho real de exibição.
 - Margem segura: 65 px (6% de 1080) em todos os lados. Nada importante fica fora dela. A auditoria de render bloqueia elementos que invadem a margem.
 - Respiro entre blocos: pelo menos 24 px. Dentro de cards, 30 px de padding.
 
@@ -49,13 +49,13 @@ O orçamento é por cena, conforme o papel (ver `roles-and-layouts.md`). Regras 
 - Parágrafo corrido não cabe em GIF. Se o conteúdo precisa de parágrafo, ele vai na legenda.
 - Se a cena passa do orçamento, divida em duas cenas em vez de reduzir o tamanho.
 
-O que sobrevive a 360 px: título, subtítulo, número grande, rótulo curto, cor de categoria, CTA. O que não sobrevive: descrições longas, links, rodapés, tabelas, nomes de itens em grades grandes. Planeje a peça para que o essencial esteja nesse primeiro grupo.
+Em uma prévia de 360 px, título, número grande, rótulo curto e CTA tendem a ser mais fáceis de perceber do que descrições, links, rodapés e tabelas. Não assuma que um detalhe essencial ficou legível só porque o título está claro: confira o menor texto necessário para entender a promessa. Mova para a legenda detalhes que não sejam necessários para interpretar o visual.
 
 ## 6. Grade, itens e espaço negativo
 
 - Até 6 cards em 2 colunas (padrão), com textos curtos. Em 1 coluna, até 3. Mais que isso: divida em duas cenas. Quem decide se a altura cabe é a auditoria do render, não o lint.
 - Até 4 etapas em uma coluna, ou até 6 em duas colunas (`columns: 2`). Esses limites foram medidos no render com texto de apoio em cada etapa.
-- Espaço negativo é parte do design: uma cena com metade vazia, bem centralizada, lê melhor do que uma cena cheia. A queixa mais frequente nas peças fracas foi falta de respiro.
+- Espaço negativo separa níveis e reduz competição entre elementos; não é uma meta de área vazia. Confira se cada bloco tem respiro e se o foco continua evidente em 360 px.
 - Não encha o rodapé com informação. Ele tem handle e CTA, nada mais.
 
 ## 7. Ícones, logos e imagens
@@ -85,3 +85,15 @@ Esses limites são **WCAG AA ou melhores**, aplicados aos tokens do tema. O rend
 2. Pergunte: dá para ler o título? Dá para entender a promessa em 3 segundos?
 3. Abra `qa/contact-sheet.png` e confira se a sequência se entende sem o áudio (não há áudio, então a sequência precisa ser autoexplicativa).
 4. Se algum texto essencial não se lê na prévia, aumente o tamanho ou encurte o texto. Não confie só no lint: ele não vê a composição.
+
+## 10. Auditoria entre legenda e GIF
+
+Leia a primeira linha da legenda junto da capa e depois confira o texto completo junto da sequência. A pesquisa Clemen encontrou divergências editoriais concretas de números, escopo e CTA; faça desta reconciliação um bloqueio antes do render:
+
+- **Promessa:** a capa aborda a mesma pergunta, problema ou resultado da abertura? Se a legenda promete algo específico, a arte mostra ou explica esse benefício?
+- **Fatos:** contagens, percentuais, períodos, nomes, ordem, categorias e escopo coincidem entre fonte, legenda, roteiro e quadros? Se há versões diferentes ou uma informação sem fonte, pare e peça confirmação.
+- **Progressão:** o rehook da legenda leva ao conteúdo mostrado? A sequência do GIF não adiciona afirmação que a legenda ou a fonte não sustentam?
+- **CTA e recompensa:** compare ação, destino e o que a pessoa recebe/faz. A palavra-chave precisa coincidir literalmente; nos demais casos, mantenha o pedido coerente mesmo quando a frase muda.
+- **Legibilidade por nível:** marque separadamente se título, informação indispensável, detalhe de apoio e CTA passam na prévia. Se só o título passa e os detalhes são necessários para compreender a mensagem, simplifique ou transfira contexto para a legenda.
+
+A inspeção visual é uma checagem editorial; não é evidência de atenção, compreensão, retenção ou acessibilidade medida com pessoas.

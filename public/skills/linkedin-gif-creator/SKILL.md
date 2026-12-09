@@ -1,11 +1,15 @@
 ---
 name: linkedin-gif-creator
-description: "Cria GIFs animados para posts de LinkedIn (1080x1350 ou 1080x1080) a partir de um roteiro JSON com capa, etapas em destaque, cards, comparação, número de destaque ou frase de efeito, CTA, legenda e alt text. Use quando o usuário pedir GIF, post animado, infográfico em movimento ou animação para LinkedIn, ou quiser transformar um processo, lista, comparação ou resultado em GIF para LinkedIn; também para revisar legibilidade em celular, layout ou CTA de um GIF existente. Triggers: linkedin gif, gif para linkedin, post animado linkedin, animated gif linkedin post, linkedin animation, make a gif for linkedin. Não use para vídeo MP4, carrossel PDF estático, imagem única sem animação, texto de post sem visual ou calendário editorial."
+description: "Cria GIFs animados para posts de LinkedIn (1080x1350 ou 1080x1080) a partir de um roteiro JSON com capa, etapas em destaque, cards, comparação, número de destaque ou frase de efeito, CTA, legenda e alt text. Use quando o usuário pedir GIF, post animado, infográfico em movimento ou animação para LinkedIn, ou quiser transformar um processo, lista, comparação ou resultado em GIF; também para revisar uma peça existente junto da legenda, incluindo legibilidade em celular, consistência de números, promessa, escopo e CTA. Triggers: linkedin gif, gif para linkedin, post animado linkedin, animated gif linkedin post, linkedin animation, make a gif for linkedin. Não use para vídeo MP4, carrossel PDF estático, imagem única sem animação, texto de post sem visual ou calendário editorial."
 ---
 
 # GIFs para posts de LinkedIn
 
-Cria GIF de post com composição legível em celular, movimento que tem função e CTA igual na legenda e no GIF. A skill não tem marca embutida: a identidade vem do roteiro e dos tokens de tema.
+Cria GIF de post com composição legível em celular, movimento com função e mensagem coerente entre legenda e arte. A skill não tem marca embutida: a identidade vem do roteiro e dos tokens de tema.
+
+As observações do Clemen e os estudos de outras plataformas servem para formular escolhas e hipóteses, não para prometer atenção, compreensão ou score. Antes de finalizar, confira a fidelidade factual do par fonte-legenda-GIF e examine separadamente título e detalhes indispensáveis na prévia móvel.
+
+Quando explicar uma escolha com base no benchmark ou em ciência da atenção, leia `references/evidence-base.md` e rotule com clareza observação, estudo adjacente e hipótese. O score Clemen é engajamento relativo; não o descreva como retenção, legibilidade ou atenção.
 
 Execute os comandos a partir da pasta raiz desta skill (`linkedin-gif-creator/`). Antes de qualquer decisão de layout, leia as referências da etapa correspondente.
 
@@ -63,6 +67,7 @@ Leia `references/composition-and-legibility.md`, seções 3 a 5.
 - Título com 2 a 10 palavras, promessa com verbo ou número.
 - Se o título tem número, ele é igual à quantidade de itens. A lint bloqueia a divergência.
 - Subtítulo opcional, até 12 palavras, sem repetir o título.
+- Se a legenda cita contagens, nomes, períodos ou escopo, compare com a fonte e com o roteiro; a lint não faz essa reconciliação completa.
 
 ## 5. Roteiro cena a cena
 
@@ -92,8 +97,8 @@ Leia `references/motion-and-timing.md`.
 
 Leia `references/cta-and-caption-pairing.md`.
 
-- Um CTA por GIF: `keyword` (comente X), `follow`, `save`, `link` ou `none`.
-- Se o CTA é `keyword`, a mesma palavra e o mesmo verbo aparecem na legenda.
+- Uma ação principal por GIF, por padrão: `keyword` (comente X), `follow`, `save`, `link` ou `none`.
+- Ação, destino e recompensa devem ser coerentes na legenda e no GIF. Se o CTA é `keyword`, a mesma palavra e o mesmo verbo aparecem na legenda.
 - Escreva a legenda em `legenda.txt` quando ela já existir ou quando o usuário pedir.
 - O GIF resume e mostra; a legenda explica e dá contexto. Não repita o texto inteiro nos dois.
 
@@ -124,9 +129,9 @@ Saídas: `<nome>.gif`, `report.json`, `alt-text.txt`.
 python scripts/qa_gif.py <pasta-de-saida>/<nome>.gif
 ```
 
-Abra `qa/preview-360.png` e `qa/contact-sheet.png` com a ferramenta de leitura de imagem. Aplique a rubrica de `references/qa-rubric.md`.
+Abra `qa/preview-360.png` e `qa/contact-sheet.png` com a ferramenta de leitura de imagem. Aplique a rubrica de `references/qa-rubric.md` e a auditoria entre legenda e GIF de `references/composition-and-legibility.md`. Verifique título e informação indispensável separadamente: título legível não basta quando os detalhes são necessários para entender a ideia.
 
-- Critérios 1, 5, 9, 10 e 11 reprovados bloqueiam a entrega.
+- Critérios 1, 5, 9, 10 e 11 reprovados bloqueiam a entrega. Divergência factual sem fonte que a reconcilie também bloqueia; peça confirmação ou corrija a peça antes de renderizar.
 - Ajuste e renderize de novo. No máximo três ciclos de correção; se ainda falhar, entregue o que está bom e liste o que bloqueia.
 
 Para publicação, o último passo é um teste de upload em rascunho do LinkedIn, para confirmar o comportamento do GIF no dispositivo.
@@ -149,7 +154,7 @@ Não publique no LinkedIn: a skill não acessa a conta do usuário.
 
 - Canvas 1080x1350 (4:5) ou 1080x1080. Margem segura de 65 px.
 - Texto essencial com pelo menos 36 px no arquivo; secundário com pelo menos 30 px; nada menor.
-- Título com 2 a 10 palavras, no topo; número no título = número de itens.
+- Título com 2 a 10 palavras, no topo; número no título = número de itens. Números, nomes, escopo e promessa da legenda também precisam corresponder à fonte e à arte.
 - Até 4 etapas em uma coluna (ou 6 em duas); até 6 cards em duas colunas, com textos curtos. Lista maior vira duas cenas.
 - O lint não mede quebra de linha; a auditoria do render mede. Transbordo se resolve encurtando texto, não reduzindo fonte.
 - Rótulo de 2 a 6 palavras; texto de apoio de 4 a 12 palavras.
@@ -192,5 +197,7 @@ Detalhes e evidências em `references/evidence-base.md`.
 - O lint passou sem erros e os avisos foram lidos.
 - O render passou sem problemas de layout (código 0).
 - A prévia de 360 px foi vista e a rubrica foi aplicada.
-- O CTA é único e igual na legenda.
+- A ação principal, o destino e a recompensa do CTA são coerentes entre GIF e legenda (palavra e verbo coincidem quando o CTA é `keyword`).
+- Contagens, nomes, escopo, promessa e CTA foram comparados entre fonte, legenda e quadros; diferenças não resolvidas foram encaminhadas antes do render.
+- Evidência do benchmark foi tratada como observação, estudo adjacente ou hipótese; score de engajamento não foi chamado de atenção.
 - Suposições e limites não verificados estão na entrega.

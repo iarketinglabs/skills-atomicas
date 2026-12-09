@@ -1,72 +1,69 @@
-# Base de evidências para composição de GIFs em posts de LinkedIn
+# Base de evidências para GIFs em posts de LinkedIn
 
-Esta referência resume o que se sabe sobre os GIFs que performaram bem em posts de LinkedIn, o que é só hipótese e o que a ciência adjacente sugere. Leia antes de decidir layout, densidade e movimento.
+Use esta referência para distinguir o que foi observado no benchmark Clemen, o que estudos adjacentes mediram e o que ainda é uma hipótese de criação. Ela orienta perguntas e revisões; não promete atenção nem desempenho.
 
-## 1. Escopo e método
+## 1. Escopo, seleção e limites
 
-- Base: análise qualitativa de GIFs de posts de LinkedIn com os maiores scores de um benchmark de engajamento (247 posts, 45 perfis, snapshot de dezembro de 2026). Cada post foi inspecionado quadro a quadro e em prévia de 360 px.
-- O score é um percentil da taxa (reações + comentários + compartilhamentos) dividida pelo número de seguidores, calculado só para posts com pelo menos 7 dias. Ele **não mede** impressões, tempo de visualização, fixação ocular, compreensão nem atenção.
-- Não há grupo de controle com posts medianos ou de score baixo. Os padrões descrevem o recorte de maior score; não provam o que causou o score.
-- Não encontramos, nas fontes consultadas, um experimento causal que compare o mesmo conteúdo em GIF animado e estático, no feed do LinkedIn.
+- **Snapshot interno:** 7 de dezembro de 2026, 18:18:22 UTC. O Clemen registrava 913 posts GIF ativos em 49 perfis; 820 tinham score v1 não nulo, distribuídos por 48 perfis. O recorte qualitativo contém 274 posts desses 48 perfis: até 20 nos seis perfis com mais de 30 GIFs e até 10 nos demais (ou todos quando havia menos).
+- **Elegibilidade:** posts pontuados e maduros, com pelo menos 168 horas. A taxa v1 usa (reações + comentários + compartilhamentos) / seguidores próximos; o score é um percentil dessa taxa. O score não mede impressões, views, tempo de visualização, fixação ocular, compreensão, lembrança ou atenção sustentada.
+- **Seleção enviesada para posts já pontuados e de score alto:** não há grupo de comparação com posts medianos ou baixos. Os padrões descrevem o recorte, mas não mostram quais características causam engajamento ou distinguem vencedores dos demais.
+- **Mídia e legibilidade:** a cobertura de validação de arquivos não foi uniforme para os 274 posts. A prévia de 360 px foi uma inspeção visual de quadros, sem teste com pessoas em dispositivos. Três entradas tinham múltiplos assets apesar de estarem classificadas como GIF; elas não sustentam inferências sobre um GIF único.
+- As contagens abaixo vêm do relatório de pesquisa Clemen associado a este recorte. São um retrato datado do banco e devem ser atualizadas antes de reaproveitar os números como se fossem atuais.
 
-Consequência para a skill: os padrões abaixo são **pontos de partida testáveis**, não regras. O QA em `qa-rubric.md` e o plano de teste A/B apontam como verificar.
+## 2. Como ler as afirmações
 
-## 2. Rótulos usados nesta base
+- **[obs] Observação:** descrição do recorte Clemen, sem interpretação causal.
+- **[estudo adjacente]** Resultado de pesquisa com outro contexto, amostra ou plataforma; não é uma regra comprovada para LinkedIn GIF + legenda.
+- **[hipótese]** Prática plausível derivada das observações e estudos, a testar com a audiência pretendida.
+- **[padrão de produção]** Regra de legibilidade, acessibilidade, direitos ou funcionamento do render, não descoberta sobre posts de sucesso.
 
-- **[obs]**: observado nas peças do recorte (contagens são estimativas de leitura, não medidas automáticas).
-- **[ciência]**: achado de estudo adjacente, com plataforma ou desenho diferente do LinkedIn.
-- **[hip]**: hipótese de transferência, a testar.
-- **[eng]**: default de engenharia (legibilidade, arquivo, prazo), não padrão de mercado.
+## 3. Padrões observados no recorte Clemen
 
-## 3. Padrões observados por dimensão
+### Texto da publicação
 
-| Dimensão | O que apareceu nos GIFs de maior score | Rótulo |
-|---|---|---|
-| Título | Presente na maioria dos infográficos, processos e listas (cerca de 4 em 5). Fica no topo, em tamanho grande, legível sozinho. É o único texto que sobrevive à prévia de 360 px na maioria das peças. Tipos: promessa com verbo, número com tema, contraste "de X para Y", pergunta, número de destaque. | [obs] |
-| Subtítulo | Em cerca de 1 de cada 4 peças. Delimita o escopo, declara o método ou quantifica o ganho. | [obs] |
-| Estrutura | Fluxo numerado ou trilha (mais comum), grade de cartões, comparação em duas colunas, mapa em rede ou radial, matriz de quadrantes, cena única de humor, UI simulada, número de destaque. | [obs] |
-| Nº de itens | Entre os scores mais altos de uma mesma série, 3 a 5 módulos principais dominam. Listas com 9 a 27 itens apareceram nos scores mais baixos, quase sempre com texto ilegível a 360 px. | [obs] |
-| Densidade | Padrão mais frequente: "título legível, detalhe ilegível". Sobrevive a 360 px: título, subtítulo, número grande, rótulo curto, cor por categoria, CTA. Não sobrevive: descrições, links, rodapés, tabelas, capturas de desktop. Peças com texto mínimo (humor, frase única) tiveram scores altos. | [obs] |
-| Ícones e logos | Logo de terceiro para reconhecer ferramenta; foto ou avatar com handle no rodapé (marca pessoal); metáfora ilustrada (árvore, montanha, escada). Emoji não apareceu dentro do GIF. Falhas recorrentes: logo que não corresponde à lista da legenda; ícone decorativo sem relação. | [obs] |
-| Identidade | Fundo escuro em boa parte dos temas de tecnologia e negócios, com acento ciano, verde, laranja ou amarelo. Fundo claro ou creme também teve scores altos. Séries repetem o mesmo template: paleta, tipografia, rodapé e barra de CTA. | [obs] |
-| Espaço negativo | Raro. Quando faltou, apareceu como queixa de leitura. | [obs] |
-| Movimento | Revelação sequencial e destaque que percorre os itens foram comuns nas peças informativas. Ponto que percorre conexões em fluxos. Cursor em interfaces. Contadores. Scroll e digitação tiveram scores menores. | [obs] |
-| Movimento x score | Infográficos densos e praticamente estáticos também tiveram scores muito altos. Movimento **não** explica o score sozinho. | [obs] |
-| Loop | Quadro final com pausa de 2 s ou mais apareceu em poucas peças. Reinício em tela vazia e conteúdo que some antes do loop foram falhas citadas. | [obs] |
-| CTA no GIF | Em cerca de um quarto das peças avulsas e na maioria das séries. Formas: barra "seguir" no rodapé, palavra-chave "comente X" (scores altos), botão, URL. Divergências entre CTA do GIF e da legenda apareceram em um número pequeno de casos. | [obs] |
-| Conteúdo | Passo a passo (mais comum), lista curada de recursos, framework conceitual, demonstração com número, comparação, história em marcos, humor. Peças "de referência" (salváveis) e peças "de leitura rápida" coexistem. | [obs] |
-| Fidelidade | Desencontros entre o GIF e a legenda (contagem de itens diferente, logo que não bate com a lista, número que muda entre quadros) apareceram em alguns posts. | [obs] |
-| Formato | Retrato 4:5 (1080x1350) predominou nos scores altos. Capturas de desktop em 16:9 tiveram leitura móvel fraca. | [obs] |
+- **[obs] Comprimento:** as 274 legendas tinham mediana de 1.382,5 caracteres e 236,5 palavras. Isso mostra que textos extensos aparecem no grupo selecionado; não identifica tamanho ideal nem prova que extensão aumente interação.
+- **[obs] Abertura e progressão:** as fichas registraram perguntas, afirmações contraintuitivas, problemas reconhecíveis, números e histórias curtas. Um rehook muitas vezes transforma a abertura em explicação, método, lista ou demonstração. São formas encontradas, não uma fórmula obrigatória.
+- **[obs] Escaneabilidade:** subtítulos, bullets, etapas, números e parágrafos curtos organizam legendas densas. Contagem de caracteres sozinha não descreve a facilidade de leitura; observe quebras, progressão e distribuição de ideias.
+- **[obs] Trabalho complementar:** em vários exemplos, a legenda traz contexto e prova enquanto o GIF resume, exemplifica ou demonstra uma parte da promessa. O recorte também contém repetição entre superfícies; não conclua que toda repetição prejudica.
+- **[obs] CTA:** comentar, repostar, seguir, salvar e clicar aparecem na legenda, no GIF ou em ambos. Há pares alinhados e também pedidos divergentes. A recomendação de alinhar ação, destino e recompensa é uma decisão editorial a testar, não uma propriedade que explique o score.
 
-## 4. O que a ciência adjacente sugere
+### GIF, hierarquia e movimento
 
-Estudos de GIFs e animação em visualização e em redes sociais, com plataformas e desenhos diferentes do LinkedIn:
+- **[obs] Papéis visuais:** aparecem frameworks e infográficos, demos de produto/interface, listas e cronogramas, gráficos/comparações e loops de humor ou reação. Não há um único layout ou identidade cromática comum a todos.
+- **[obs] Hierarquia:** títulos, números, contraste, cartões e setas ajudam a indicar a entrada visual. Em diversas fichas, o título se destacava na prévia de 360 px enquanto detalhes, descrições, rótulos e rodapés ficavam pequenos. Um título legível não garante que o detalhe necessário para entender a ideia também esteja legível.
+- **[obs] Movimento:** revelações, destaques e demonstrações de interface aparecem ao lado de peças quase estáticas. O score do recorte não permite atribuir desempenho ao movimento, nem concluir que animar é melhor que uma peça estática.
+- **[obs] Coerência factual:** algumas fichas encontraram números, contagens, categorias ou escopos diferentes entre legenda e arte. São falhas editoriais verificáveis e devem interromper a entrega até reconciliação; não explicam por si mesmas o score.
+- **[obs] Identidade:** há séries com paletas, tipografia, assinatura ou cartões recorrentes e perfis que variam conforme o tema. A base não mediu reconhecimento de marca.
 
-- **Animação de dados**: a animação é rápida e agradável para apresentar tendências, mas não traz a mesma precisão em tarefas de análise. Vale quando a animação revela uma mudança; não vale como substituto de uma tabela legível. [ciência] Robertson et al., 2008.
-- **Data-GIFs**: movimento e looping não garantem compreensão. Contexto preservado entre quadros, estrutura e progressão importam mais do que o movimento em si. [ciência] Shu et al., 2020.
-- **GIFs em redes sociais**: certos atributos visuais se associaram a curtidas e reblogs em uma plataforma específica. Isso mede engajamento naquela plataforma, não atenção. [ciência] Bakhshi et al., 2016.
-- **Texto redundante sobre animação narrada**: em algumas condições educacionais, repetir na tela o que a narração já diz reduziu retenção e transferência. Hipótese para caption e texto do GIF que repetem a mesma mensagem. [ciência] Mayer, Heiser & Lonn, 2001.
-- **Atenção em feeds sociais**: estudos com rastreamento ocular em feeds encontraram relações entre atenção, comprimento de texto e emojis, e diferenças entre celular e desktop. Não transformam o score do benchmark em medida de atenção. [ciência] Mayer et al., 2024; Reichstein, Dost & Galle, 2024.
-- **Legibilidade e storytelling no Facebook**: contexto próximo, com plataforma e desenho distintos. [ciência] Pancer et al., 2019; Bourguignon et al., 2025.
+## 4. O que pesquisas adjacentes permitem dizer
 
-Referências: [Shu et al., *What Makes a Data-GIF Understandable?*](https://arxiv.org/abs/2008.07227) · [Bakhshi et al., *Fast, Cheap, and Good*](https://doi.org/10.1145/2858036.2858532) · [Robertson et al., *Effectiveness of Animation in Trend Visualization*](https://doi.org/10.1109/TVCG.2008.125) · [Mayer, Heiser & Lonn, 2001](https://doi.org/10.1037/0022-0663.93.1.187) · [Mayer et al., 2024](https://doi.org/10.1177/20563051241245666) · [Reichstein, Dost & Galle, 2024](https://proceedings.emac-online.org/pdfs/A2024-119852.pdf) · [Pancer et al., 2019](https://doi.org/10.1002/jcpy.1073) · [Bourguignon et al., 2025](https://doi.org/10.1017/dap.2025.10029)
+As pesquisas ajudam a formular mecanismos e testes, mas diferem da tarefa de LinkedIn GIF + legenda:
 
-## 5. Hipóteses práticas que a skill adota
+- Em visualização de tendências, animação pode facilitar apresentação e ser menos precisa para análise detalhada. [Robertson et al., *Effectiveness of Animation in Trend Visualization*](https://doi.org/10.1109/TVCG.2008.125).
+- Em Data-GIFs, contexto preservado, estrutura e progressão importam para compreensão; movimento e loop, por si sós, não garantem entendimento. [Shu et al., *What Makes a Data-GIF Understandable?*](https://arxiv.org/abs/2008.07227).
+- Em posts GIF do Tumblr, atributos visuais foram associados a likes e reblogs naquela plataforma; essas métricas não são medidas de atenção ocular no LinkedIn. [Bakhshi et al., *Fast, Cheap, and Good*](https://doi.org/10.1145/2858036.2858532).
+- Em emails promocionais, um estudo de campo com 10.701 usuários e eye tracking em laboratório (N=148) encontrou maior duração média de fixações para GIF ou emoji isolados, mas reduções quando combinados em condições específicas. Não generalize esse resultado para o feed ou para todos os elementos visuais. [Bashirzadeh, Mai & Faure, *How rich is too rich?*](https://doi.org/10.1016/j.ijresmar.2021.06.008).
+- Um estudo de eye tracking de anúncios de recrutamento personalizados no próprio LinkedIn (N=72) encontrou mais fixações e tempo de visualização com nome/foto, mas não detecção mais rápida ou mais revisitas; também relatou relação com percepção de intrusividade. É evidência sobre anúncios personalizados, não GIFs ou posts orgânicos. [Pfiffelmann, Dens & Soulez](https://doi.org/10.1016/j.jbusres.2019.08.017).
+- Em certas condições educacionais, texto redundante sobre animação narrada reduziu retenção e transferência. A aplicação a uma legenda de rede social junto de GIF é indireta. [Mayer, Heiser & Lonn, 2001](https://doi.org/10.1037/0022-0663.93.1.187).
+- Estudos de feeds sociais e Facebook investigam atenção, texto, dispositivo, legibilidade ou storytelling em plataformas e desenhos distintos. Eles não convertem o score Clemen em atenção nem determinam um comprimento ideal para legenda. [Mayer et al., 2024](https://doi.org/10.1177/20563051241245666), [Reichstein, Dost & Galle, 2024](https://proceedings.emac-online.org/pdfs/A2024-119852.pdf), [Pancer et al., 2019](https://doi.org/10.1002/jcpy.1073), [Bourguignon et al., 2025](https://doi.org/10.1017/dap.2025.10029).
 
-1. A primeira frase do post e o primeiro quadro prometem a mesma coisa. [hip]
-2. Cada GIF tem uma função principal: demonstrar, comparar, sequenciar, quantificar ou fazer humor. [hip]
-3. O movimento revela ordem ou destaca uma relação real. Movimento ornamental compete com a mensagem. [hip] + [ciência]
-4. O texto dentro do GIF é curto e pertence a módulos. O detalhe vai para a legenda. [hip] + [eng]
-5. Um único CTA, com o mesmo pedido na legenda. [hip]
-6. Séries com template repetido ajudam a reconhecer a marca. [hip]
+O relatório Clemen não encontrou um experimento causal que compare o mesmo conteúdo em GIF animado e estático no feed do LinkedIn. Não chame engajamento, views ou legibilidade visual de “atenção” sem uma medida de atenção apropriada.
 
-Estas hipóteses são o que o plano de teste em `qa-rubric.md` deve confirmar ou refutar.
+## 5. Hipóteses práticas para testar
 
-## 6. O que ainda não sabemos
+1. **Alinhe abertura e primeiro quadro.** A primeira linha da legenda e a capa devem reconhecer a mesma promessa; a arte deve mostrá-la ou explicar como chegar a ela. [hipótese]
+2. **Escolha uma função visual principal.** Sequenciar, comparar, demonstrar, quantificar ou sinalizar humor dá um motivo para cada mudança. Movimento decorativo pode ser removido; o recorte não prova que movimento funcional aumenta score. [hipótese]
+3. **Preserve contexto entre quadros.** Mantenha título, objeto e orientação reconhecíveis; confira capa e quadro final juntos para que o loop não apague a mensagem. [hipótese + padrão de produção]
+4. **Dê funções complementares à legenda e ao GIF.** Use a legenda para contexto, prova e progressão; use a arte para resumir, exemplificar ou demonstrar. Teste repetição quando ela acrescentar redundância ou competição visual. [hipótese]
+5. **Otimize para a prévia móvel sem ocultar detalhes essenciais.** Leia a peça em 360 px e avalie separadamente título, informação indispensável, detalhe de apoio e CTA. [padrão de produção; legibilidade observada não é teste com usuários]
+6. **Reconcilie a mensagem antes de renderizar.** Confira números, nomes, ordem, escopo, logos, promessa e pedido entre legenda, roteiro e quadros. Se a fonte não esclarecer uma divergência, peça confirmação em vez de escolher um valor. [padrão de produção]
+7. **Escolha uma ação principal e alinhe seu destino/recompensa.** A palavra exata deve coincidir quando houver CTA por palavra-chave; para outros CTAs, mantenha claro o pedido e o que acontece depois. Um único CTA é um padrão editorial, não resultado causal do benchmark. [hipótese]
+8. **Repita elementos de identidade em séries com intenção.** Preserve reconhecimento sem sacrificar hierarquia, contraste e legibilidade. [hipótese]
 
-- Se o GIF performa melhor que um estático com o mesmo conteúdo no feed do LinkedIn.
-- Se a animação é vista (autoplay e loop) em posts orgânicos. Fontes de plataforma não confirmam esse comportamento para posts orgânicos.
-- Qual duração ideal de loop e quantos quadros por cena maximizam a leitura.
-- Se densidade maior reduz a conclusão da visualização.
+## 6. Como testar sem confundir resultados
 
-Ao reportar resultados de um GIF, separe alcance, início e conclusão da visualização, cliques, salvamentos, comentários e reposts. Score de benchmark não é atenção.
+- Compare GIF e estático mantendo copy, perfil, assunto, formato e publicação tão semelhantes quanto possível; varie uma característica por vez.
+- Para movimento, compare revelação/destaque informativo com movimento sem função explicativa.
+- Para densidade, mantenha o contexto da legenda estável e varie o que a arte mostra; peça uma tarefa de compreensão, além de medir interação.
+- Para atenção visual, use uma medida adequada, como tempo de permanência ou rastreamento ocular. Registre alcance/impressões, início e conclusão da visualização, cliques, salvamentos, comentários e reposts separadamente.
+- Compare posts com idade e contexto semelhantes. Não use reações como substituto de atenção, nem conclua algo com uma ou duas peças.

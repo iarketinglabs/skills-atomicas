@@ -103,7 +103,7 @@ def lint(spec, spec_dir: Path, caption: str | None = None) -> list[Finding]:
     if len(scenes) > 12:
         err("E_SCENES", f"{len(scenes)} cenas; o limite é 12")
     elif len(scenes) > 7:
-        warn("W_SCENES", f"{len(scenes)} cenas: a retenção costuma cair em sequências longas")
+        warn("W_SCENES", f"{len(scenes)} cenas: a sequência pode aumentar o esforço de leitura; mantenha só as cenas necessárias")
 
     budget = ROLE_WORD_BUDGET.get(meta["role"], 90)
     for index, scene in enumerate(scenes):

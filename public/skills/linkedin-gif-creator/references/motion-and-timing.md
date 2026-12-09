@@ -1,6 +1,6 @@
 # Movimento e tempo
 
-Movimento num GIF de LinkedIn tem que **fazer uma função**. Se a animação só enfeita, tire-a. O score alto de muitas peças estáticas e densas mostra que o movimento não é a causa do desempenho: o que importa é que a animação ajude a perceber ou entender.
+Movimento num GIF de LinkedIn deve **fazer uma função**. Se a animação só enfeita, considere removê-la. No recorte Clemen, posts com animação informativa e peças quase estáticas aparecem entre os scores altos; isso não permite atribuir desempenho ao movimento nem afirmar que animar é melhor que usar uma peça estática.
 
 ## 1. Funções aceitas do movimento
 
@@ -34,8 +34,8 @@ Cena sem revelação (`cover`, `statement`) fica estática pelo tempo de `hold_m
 
 ## 3. Ritmo e duração total
 
-- Duração total de referência: **6 a 15 s**. Abaixo de 6 s sobra pouco tempo de leitura; acima de 15 s a retenção tende a cair. A lint avisa nos dois casos e bloqueia acima de 30 s.
-- Tempo de leitura [eng]: uma leitura confortável no celular é de cerca de 0,25 s por palavra visível. Confira na mão, cena a cena: se a cena tem mais palavras do que cabe nesse tempo, reduza o texto ou divida a cena. A lint não calcula isso, mas o orçamento de palavras por papel já limita o problema.
+- Duração total de referência: **6 a 15 s**. É um padrão de produção do motor, não um resultado observado sobre retenção. A lint avisa fora desse intervalo e bloqueia acima de 30 s.
+- Tempo de leitura [padrão de produção]: use cerca de 0,25 s por palavra visível apenas como estimativa inicial. Confira cada cena em ritmo real; se o tempo não basta para ler e entender, encurte ou divida. A lint não mede velocidade de leitura nem compreensão.
 - Fade curto (220 ms) e deslocamento de 16 px. Não use transições longas nem efeitos de zoom que escondem o conteúdo.
 
 ## 4. Loop e quadro final
