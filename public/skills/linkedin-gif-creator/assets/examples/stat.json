@@ -1,0 +1,37 @@
+{
+  "_note": "Exemplo sintético para demonstração. Substitua pelo conteúdo real. O número abaixo também é fictício.",
+  "meta": {
+    "role": "declaracao",
+    "size": [
+      1080,
+      1350
+    ],
+    "frame_ms": 100,
+    "hold_ms": 1400
+  },
+  "brand": {
+    "theme": "editorial",
+    "handle": "@exemplo.perfil"
+  },
+  "cta": {
+    "kind": "follow",
+    "label": "Siga para mais"
+  },
+  "scenes": [
+    {
+      "type": "cover",
+      "kicker": "Número",
+      "title": "Revisão de proposta",
+      "subtitle": "Um dado para decidir o próximo passo",
+      "hold_ms": 2200
+    },
+    {
+      "type": "stat",
+      "title": "Tempo médio de revisão",
+      "value": "10 min",
+      "label": "por proposta, com checklist",
+      "note": "Dado fictício de exemplo",
+      "hold_ms": 3000
+    }
+  ]
+}

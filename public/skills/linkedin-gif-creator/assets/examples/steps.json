@@ -1,0 +1,51 @@
+{
+  "_note": "Exemplo sintético para demonstração. Substitua pelo conteúdo real.",
+  "meta": {
+    "role": "framework",
+    "size": [
+      1080,
+      1350
+    ],
+    "frame_ms": 100,
+    "hold_ms": 1400
+  },
+  "brand": {
+    "theme": "ink",
+    "handle": "@exemplo.perfil"
+  },
+  "cta": {
+    "kind": "keyword",
+    "keyword": "ROTEIRO"
+  },
+  "scenes": [
+    {
+      "type": "cover",
+      "kicker": "Processo",
+      "title": "Como revisar uma proposta em 4 etapas",
+      "subtitle": "Do pedido à aprovação, sem retrabalho",
+      "hold_ms": 1800
+    },
+    {
+      "type": "steps",
+      "title": "4 etapas para revisar uma proposta",
+      "items": [
+        {
+          "label": "Defina o objetivo",
+          "text": "O que o cliente precisa decidir?"
+        },
+        {
+          "label": "Confira premissas",
+          "text": "Preço, prazo e escopo batem entre si?"
+        },
+        {
+          "label": "Teste o risco",
+          "text": "O que muda se o prazo escorregar?"
+        },
+        {
+          "label": "Feche a versão",
+          "text": "Uma só versão, com data e responsável."
+        }
+      ]
+    }
+  ]
+}

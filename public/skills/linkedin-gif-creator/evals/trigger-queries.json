@@ -1,0 +1,27 @@
+{
+  "skill_name": "linkedin-gif-creator",
+  "should_trigger": [
+    "Cria um GIF para o meu post de LinkedIn explicando o processo de onboarding em 5 passos",
+    "Preciso de um post animado no LinkedIn com a comparação entre antes e depois do checklist",
+    "Faz um infográfico em movimento para LinkedIn sobre metas trimestrais",
+    "Transforma essa lista de 6 erros de briefing em um GIF para publicar no LinkedIn",
+    "make a gif for my linkedin post showing a 4 step framework",
+    "animated gif for linkedin post with a big number stat",
+    "linkedin animation: three tips on prompt writing, cards style",
+    "Revisa esse GIF do LinkedIn, o texto não dá para ler no celular",
+    "O CTA do meu GIF está diferente da legenda, pode alinhar?",
+    "Quero um GIF de referência para o LinkedIn com 8 ferramentas que as pessoas vão salvar"
+  ],
+  "should_not_trigger": [
+    "Escreve um post para o LinkedIn sobre liderança, sem visual",
+    "Monta um carrossel em PDF com 8 slides para o LinkedIn",
+    "Gera um vídeo MP4 de 30 segundos para o Instagram",
+    "Cria uma imagem estática 1:1 com a foto do meu produto",
+    "Planeja o calendário editorial do próximo mês para as redes",
+    "Explica o que é um GIF e como ele funciona na web",
+    "Converte este vídeo em GIF para eu mandar no WhatsApp",
+    "Faz um key visual de capa para o meu site",
+    "Escreve um e-mail para o cliente sobre o prazo do projeto",
+    "Cria um design de slides para uma apresentação no Google Slides"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "_note": "Exemplo sintético para demonstração. Substitua pelo conteúdo real.",
+  "meta": {
+    "role": "lista",
+    "size": [
+      1080,
+      1350
+    ],
+    "frame_ms": 100,
+    "hold_ms": 1400
+  },
+  "brand": {
+    "theme": "paper",
+    "handle": "@exemplo.perfil"
+  },
+  "cta": {
+    "kind": "keyword",
+    "keyword": "BRIEFING"
+  },
+  "scenes": [
+    {
+      "type": "cover",
+      "kicker": "Lista",
+      "title": "Erros que atrasam qualquer projeto",
+      "hold_ms": 1800
+    },
+    {
+      "type": "cards",
+      "title": "4 erros comuns em briefings",
+      "items": [
+        {
+          "label": "Objetivo vago",
+          "text": "Nada define o que é sucesso.",
+          "icon": "target"
+        },
+        {
+          "label": "Público genérico",
+          "text": "Ninguém se sente o destinatário.",
+          "icon": "users"
+        },
+        {
+          "label": "Prazo sem data",
+          "text": "Entrega “em breve” não é prazo.",
+          "icon": "clock"
+        },
+        {
+          "label": "Escopo aberto",
+          "text": "Tudo entra, nada fica pronto.",
+          "icon": "layers"
+        }
+      ]
+    }
+  ]
+}

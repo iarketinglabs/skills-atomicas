@@ -1,0 +1,18 @@
+{
+  "name": "contrast",
+  "description": "Preto puro, branco e amarelo. Máximo contraste para leitura em tela pequena.",
+  "tokens": {
+    "bg": "#000000",
+    "surface": "#111111",
+    "ink": "#FFFFFF",
+    "muted": "#E5E5E5",
+    "accent": "#FFD400",
+    "accent_ink": "#000000",
+    "line": "#4A4A4A"
+  },
+  "fonts": {
+    "title": "Inter, Segoe UI, Helvetica Neue, Arial, sans-serif",
+    "body": "Inter, Segoe UI, Helvetica Neue, Arial, sans-serif"
+  },
+  "weight_title": 900
+}

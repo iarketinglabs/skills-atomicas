@@ -1,0 +1,18 @@
+{
+  "name": "mono",
+  "description": "Cinza muito claro, preto e um único acento escuro. Minimalista e sóbrio.",
+  "tokens": {
+    "bg": "#F5F5F5",
+    "surface": "#FFFFFF",
+    "ink": "#111111",
+    "muted": "#444444",
+    "accent": "#111111",
+    "accent_ink": "#FFFFFF",
+    "line": "#BBBBBB"
+  },
+  "fonts": {
+    "title": "Inter, Segoe UI, Helvetica Neue, Arial, sans-serif",
+    "body": "Inter, Segoe UI, Helvetica Neue, Arial, sans-serif"
+  },
+  "weight_title": 800
+}
