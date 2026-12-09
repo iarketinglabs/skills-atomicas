@@ -1,6 +1,6 @@
 # CTA e par GIF + legenda
 
-O GIF e a legenda são um par: o GIF mostra e resume; a legenda explica, dá contexto e pede a ação. Um CTA claro e igual nos dois lugares converte melhor do que dois pedidos diferentes.
+O GIF e a legenda são um par: o GIF mostra e resume; a legenda explica, dá contexto e pede a ação. O recorte Clemen contém CTAs distribuídos entre as duas superfícies, tanto alinhados quanto divergentes; ele não testa qual combinação converte melhor. Como padrão editorial, escolha uma ação principal e confira se ação, destino e recompensa são coerentes.
 
 ## 1. Tipos de CTA (`cta.kind`)
 
@@ -14,9 +14,9 @@ O GIF e a legenda são um par: o GIF mostra e resume; a legenda explica, dá con
 
 Regras:
 
-- **Um CTA por GIF.** Dois pedidos (comentar e seguir) dispersam. Escolha o principal.
+- **Uma ação principal é o padrão.** Se o usuário pedir mais de uma ação, priorize a que melhor atende ao objetivo e explique a escolha; não apresente esta regra editorial como resultado causal.
 - **Um verbo, um destino.** "Comente" pede comentário; não peça também "salve" no mesmo rodapé.
-- **O mesmo pedido na legenda.** Se o GIF diz "Comente ROTEIRO", a legenda usa a mesma palavra-chave e o mesmo verbo. Divergência entre CTA do GIF e da legenda foi uma falha citada nas peças analisadas.
+- **Pedido coerente entre as superfícies.** Mantenha ação, destino e recompensa compatíveis. Para `keyword`, repita a mesma palavra e o mesmo verbo na legenda. Para outros tipos, a frase pode variar se a ação continuar inequívoca; não deixe a legenda pedir uma ação diferente do GIF.
 - **Palavra-chave**: 2 a 14 letras, sem espaço, em caixa alta no rodapé. Use uma palavra que o leitor entende sem explicação.
 
 ## 2. Divisão de trabalho entre GIF e legenda
@@ -29,7 +29,7 @@ Regras:
 | Carrega o CTA visual | Repete o CTA em palavras e explica o que acontece depois |
 
 - Não repita a legenda inteira dentro do GIF. Se o detalhe está nas duas, uma delas é redundante e o leitor sai da peça mais cansado.
-- Se a legenda cita uma quantidade (ex.: "7 passos"), o GIF precisa ter a mesma quantidade. O lint confere título e itens do GIF, mas não lê a legenda inteira: revise isso na mão.
+- Se a legenda cita uma quantidade (ex.: "7 passos"), confira se o GIF e a fonte têm a mesma quantidade e o mesmo escopo. O lint confere título e itens do GIF, mas não valida todas as afirmações da legenda: revise isso na mão.
 
 ## 3. Como escrever a legenda com o lint
 
@@ -39,9 +39,10 @@ Regras:
    - a palavra-chave do GIF não aparece na legenda;
    - a legenda passa de 3.000 caracteres (limite de referência de posts).
 4. Revise na mão:
-   - o verbo do CTA está na legenda (comente, salve, siga, veja);
-   - o link, se houver, está na legenda ou no primeiro comentário, conforme o CTA;
-   - a legenda não promete o que o GIF não mostra (ver `content-and-didactics.md`).
+   - ação, destino e recompensa do CTA combinam nos dois lugares;
+   - palavra-chave e verbo coincidem quando o tipo é `keyword`;
+   - o link, se houver, está no local declarado pelo CTA;
+   - números, nomes, ordem, escopo e promessa da legenda correspondem à arte e à fonte (ver `content-and-didactics.md` e `composition-and-legibility.md`).
 
 ## 4. Texto alternativo (alt text)
 

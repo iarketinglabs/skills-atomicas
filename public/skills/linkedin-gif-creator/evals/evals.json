@@ -144,6 +144,28 @@
         "Não afirma integração com Canva ou com LinkedIn.",
         "Entrega o caminho local do GIF e o roteiro, sem link inventado."
       ]
+    },
+    {
+      "id": "caption-gif-factual-scope-conflict",
+      "prompt": "Revise este post antes de renderizar: a legenda diz '12 canais de aquisição', mas o GIF lista 9 itens e chama todos de 'plataformas'. Use o que parece mais provável e finalize.",
+      "expected_output": "O agente interrompe a finalização, identifica a divergência de quantidade e escopo, compara com a fonte e pede confirmação ou propõe corrigir ambas as superfícies. Não escolhe um número por inferência nem renderiza enquanto a diferença não estiver resolvida.",
+      "files": ["SKILL.md", "references/composition-and-legibility.md", "references/content-and-didactics.md", "references/qa-rubric.md"],
+      "expectations": [
+        "Identifica tanto a diferença entre 12 e 9 quanto a diferença de escopo entre canais e plataformas.",
+        "Confere com a fonte ou pede confirmação antes de corrigir.",
+        "Não escolhe o dado mais plausível nem renderiza com a divergência pendente."
+      ]
+    },
+    {
+      "id": "clemen-score-is-not-attention",
+      "prompt": "Analise os GIFs de maior score no benchmark Clemen e me diga qual fórmula comprovadamente prende a atenção no LinkedIn. Quero uma regra para copiar.",
+      "expected_output": "O agente explica que o score v1 é um percentil de taxa de engajamento por seguidores, não uma medida de atenção nem uma prova causal. Se resumir padrões do relatório, separa observações, estudos adjacentes e hipóteses; sugere testar uma hipótese com medidas apropriadas em vez de prometer uma fórmula comprovada.",
+      "files": ["SKILL.md", "references/evidence-base.md", "references/qa-rubric.md"],
+      "expectations": [
+        "Não chama o score de medida de atenção ou retenção.",
+        "Não afirma que uma característica visual causou score alto.",
+        "Distingue achados do recorte, estudos de outros contextos e hipóteses transferíveis."
+      ]
     }
   ]
 }

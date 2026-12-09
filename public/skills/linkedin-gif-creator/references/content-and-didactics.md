@@ -25,7 +25,7 @@ Não misture: uma peça de referência com 12 itens não vira leitura rápida s�
 
 ## 4. Prova e exemplo concreto
 
-Peças com um exemplo concreto dentro do próprio GIF tiveram leitura mais clara do que peças só com descrição. Formas de dar prova sem inventar dados:
+Um exemplo concreto pode tornar uma explicação mais verificável; o benchmark não mediu se isso aumenta atenção ou score. Formas de dar prova sem inventar dados:
 
 - um exemplo real e identificado (um caso de uso, um texto que foi reescrito);
 - um antes e depois (`compare`);
@@ -35,13 +35,16 @@ Se não há dado real, use o exemplo como ilustração e marque na nota: "Exempl
 
 ## 5. Fidelidade entre GIF e legenda
 
-Desencontros foram uma das falhas mais comuns nas peças analisadas. Verifique:
+O relatório Clemen registrou divergências factuais entre legenda e arte em algumas fichas. Faça esta reconciliação antes do render:
 
-- contagem: se a legenda diz 7, o GIF tem 7;
-- nomes: ferramenta, autor e marca escritos igual nos dois;
-- ordem: as etapas aparecem na mesma ordem;
-- logos: se há logo, ele corresponde a um item da legenda; logo sem relação confunde.
-- promessa: se a legenda promete "um modelo pronto", o GIF não pode mostrar um formulário vazio.
+- contagem e escopo: se a legenda diz 7 itens, o GIF e a fonte confirmam os mesmos 7 e o mesmo universo de itens;
+- números e atualidade: percentuais, períodos e totais coincidem em todas as telas e estão sustentados pela fonte;
+- nomes e ordem: ferramentas, autores e marcas aparecem com grafia e sequência coerentes;
+- logos: cada logo corresponde ao item representado e há direito de uso;
+- promessa e prova: se a legenda promete "um modelo pronto", o GIF mostra esse modelo ou demonstra claramente o que será entregue;
+- CTA: ação, destino e recompensa não se contradizem entre legenda e arte.
+
+Se uma diferença tiver duas explicações plausíveis (por exemplo, universos ou datas distintos), esclareça o escopo em ambas as superfícies. Se não houver fonte que resolva a diferença, peça confirmação; não escolha um valor por inferência.
 
 ## 6. Integridade e direitos
 
@@ -70,6 +73,6 @@ Desencontros foram uma das falhas mais comuns nas peças analisadas. Verifique:
 1. Qual é a ideia? Cabe em uma frase?
 2. Tipo de valor declarado (leitura rápida ou referência)?
 3. Há um exemplo ou prova que não é inventado?
-4. A contagem e os nomes batem com a legenda?
-5. Cada número, logo e citação tem fonte ou permissão?
+4. Contagens, números, nomes, ordem e escopo batem entre fonte, legenda e quadros?
+5. CTA, destino e recompensa são coerentes? Cada número, logo e citação tem fonte ou permissão?
 6. A peça ensina algo que o leitor não sabia em 10 segundos?

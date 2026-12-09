@@ -28,7 +28,7 @@ Quando o conteúdo cabe em mais de um papel, escolha pela **promessa do título*
 ### `steps` (etapas numeradas)
 - Uma coluna de 2 a 4 etapas, ou duas colunas de até 6 (`columns: 2`). Mais que isso estoura a altura: divida em duas cenas.
 - Cada etapa: badge com número, rótulo curto e texto de apoio opcional.
-- Com `focus: true` (padrão), a etapa ativa ganha borda de destaque e as anteriores escurecem. Destaque sequencial é o padrão mais comum nas peças de processo de maior score.
+- Com `focus: true` (padrão), a etapa ativa ganha borda de destaque e as anteriores escurecem. Use quando o destaque ajuda a acompanhar a sequência; é uma escolha de layout, não uma regra associada a score.
 - Use para qualquer sequência com ordem.
 
 ### `cards` (cards em grade)
@@ -63,7 +63,7 @@ Quando o conteúdo tem mais itens do que cabe em leitura rápida (ex.: 10 ferram
 - O `reference` não aumenta o limite de itens por cena: o canvas comporta 4 etapas em uma coluna ou 6 em duas. Esse limite foi medido no render.
 - A peça vira **referência**: o usuário salva e consulta. A legenda deve dizer isso ("salve para consultar").
 - O título continua legível e com o número igual à contagem da cena.
-- O detalhe não precisa ser lido a 360 px, mas nenhum texto pode ter menos de 30 px no arquivo final.
+- Detalhes podem ter hierarquia secundária, mas a informação necessária para compreender ou consultar a peça precisa continuar legível na experiência prevista. Se exigir zoom, simplifique ou complemente na legenda; nenhum texto pode ter menos de 30 px no arquivo final.
 
 Não declare modo referência para esconder texto que deveria ser legível.
 
@@ -73,7 +73,7 @@ Não declare modo referência para esconder texto que deveria ser legível.
 2. Cena de conteúdo com revelação (5 a 10 s).
 3. Cena final com o conteúdo completo e o CTA (2,5 s ou mais), que vira o quadro de reinício.
 
-Peças de 2 cenas cabem bem. Mais de 4 cenas costumam perder o leitor; a lint avisa acima de 7.
+Peças de 2 cenas são um ponto de partida compacto. Mais de 4 cenas aumentam o trabalho de leitura e merecem revisão; a lint avisa acima de 7. Esse limite é operacional, não uma conclusão de retenção do benchmark.
 
 ## 5. Erros de layout a evitar
 
