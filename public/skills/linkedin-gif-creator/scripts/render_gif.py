@@ -149,16 +149,23 @@ def render(spec_path: Path, out_dir: Path, force: bool) -> int:
         print(f"erro: {len(frames)} quadros únicos; o limite é {MAX_FRAMES}")
         return 5
 
-    palette_frames = [
-        img.quantize(colors=256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
-        for _, img, _ in frames
-    ]
+    # Paleta global: uma só para o GIF inteiro. Paleta por quadro multiplica o tamanho.
+    # 255 cores deixam o índice 255 livre para a transparência da codificação diferencial.
+    k = min(len(frames), 8)
+    picks = [frames[round(i * (len(frames) - 1) / max(k - 1, 1))][1] for i in range(k)]
+    montage = Image.new("RGB", (picks[0].width, picks[0].height * k))
+    for i, im in enumerate(picks):
+        montage.paste(im, (0, i * im.height))
+    palette = montage.quantize(colors=255, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+    palette_frames = [img.quantize(palette=palette, dither=Image.Dither.NONE) for _, img, _ in frames]
     durations = [int(d) for *_, d in frames]
     name = spec_path.stem
     gif_path = out_dir / f"{name}.gif"
+    # optimize=True: em cada quadro, os pixels iguais ao anterior viram transparentes e só a área
+    # que mudou é regravada. Sem isso, animações com muito movimento passam do limite de 5 MB.
     palette_frames[0].save(
         gif_path, save_all=True, append_images=palette_frames[1:],
-        duration=durations, loop=0, optimize=False,
+        duration=durations, loop=0, optimize=True,
     )
     size = gif_path.stat().st_size
     total_ms = sum(durations)

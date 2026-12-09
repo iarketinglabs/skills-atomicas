@@ -1,6 +1,6 @@
 # Composição e legibilidade
 
-Projete para a prévia móvel e confira em 360 px antes de publicar. No recorte Clemen, títulos muitas vezes se destacavam enquanto descrições e rótulos ficavam pequenos; isso é observação visual, não teste de compreensão com usuários. Os limites de escala abaixo são padrões de produção, não achados causais sobre score.
+Projete para a prévia móvel e confira em 360 px antes de publicar. Um padrão comum é o título ficar legível enquanto descrições e rótulos encolhem demais; isso é um risco a conferir na prévia, não um achado. Os limites de escala abaixo são padrões de produção, não medidas de desempenho. A prévia não é teste de compreensão com usuários.
 
 ## 1. Canvas e margens
 
@@ -88,7 +88,7 @@ Esses limites são **WCAG AA ou melhores**, aplicados aos tokens do tema. O rend
 
 ## 10. Auditoria entre legenda e GIF
 
-Leia a primeira linha da legenda junto da capa e depois confira o texto completo junto da sequência. A pesquisa Clemen encontrou divergências editoriais concretas de números, escopo e CTA; faça desta reconciliação um bloqueio antes do render:
+Leia a primeira linha da legenda junto da capa e depois confira o texto completo junto da sequência. Divergências editoriais de números, escopo e CTA entre legenda e arte são comuns na produção. Faça desta reconciliação um bloqueio antes do render:
 
 - **Promessa:** a capa aborda a mesma pergunta, problema ou resultado da abertura? Se a legenda promete algo específico, a arte mostra ou explica esse benefício?
 - **Fatos:** contagens, percentuais, períodos, nomes, ordem, categorias e escopo coincidem entre fonte, legenda, roteiro e quadros? Se há versões diferentes ou uma informação sem fonte, pare e peça confirmação.
@@ -97,3 +97,11 @@ Leia a primeira linha da legenda junto da capa e depois confira o texto completo
 - **Legibilidade por nível:** marque separadamente se título, informação indispensável, detalhe de apoio e CTA passam na prévia. Se só o título passa e os detalhes são necessários para compreender a mensagem, simplifique ou transfira contexto para a legenda.
 
 A inspeção visual é uma checagem editorial; não é evidência de atenção, compreensão, retenção ou acessibilidade medida com pessoas.
+
+## Regras adicionais de composição (v1.2.0)
+
+- **Título em no máximo duas linhas.** Se ele ocupa três, encurte o texto antes de reduzir a fonte abaixo do mínimo.
+- **Destaque de palavra no título**: um só, com fundo na cor de destaque e canto arredondado. Use para o dado ou a palavra central da promessa.
+- **CTA centralizado** na horizontal e **equidistante** na vertical entre o conteúdo principal e o rodapé. A distância acima e abaixo do botão deve ser igual.
+- **Ilustração sem caixa** (um robô, uma figura recortada) fica direto sobre o fundo. A regra de cantos arredondados vale para caixas, cards, botões e fotos.
+- **Tamanho de texto**: se o seu renderizador tem piso de fonte, respeite-o. Como referência de leitura no celular, 30 px ou mais é confortável; abaixo disso, registre a decisão e teste em 360 px.

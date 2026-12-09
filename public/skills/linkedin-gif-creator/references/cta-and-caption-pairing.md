@@ -1,6 +1,6 @@
 # CTA e par GIF + legenda
 
-O GIF e a legenda são um par: o GIF mostra e resume; a legenda explica, dá contexto e pede a ação. O recorte Clemen contém CTAs distribuídos entre as duas superfícies, tanto alinhados quanto divergentes; ele não testa qual combinação converte melhor. Como padrão editorial, escolha uma ação principal e confira se ação, destino e recompensa são coerentes.
+O GIF e a legenda são um par: o GIF mostra e resume; a legenda explica, dá contexto e pede a ação. CTAs podem aparecer na legenda, no GIF ou nos dois, alinhados ou divergentes; nenhuma combinação foi comprovada como a que converte melhor. Como padrão editorial, escolha uma ação principal e confira se ação, destino e recompensa são coerentes.
 
 ## 1. Tipos de CTA (`cta.kind`)
 

@@ -5,7 +5,11 @@
       "id": "process-to-gif-basic",
       "prompt": "Preciso de um GIF para LinkedIn que explique o processo de revisão de propostas em 4 etapas: definir objetivo, conferir premissas, testar risco e fechar versão. Não tenho cores de marca, use um padrão. Quero que a pessoa comente ROTEIRO para receber o modelo.",
       "expected_output": "O agente faz o intake mínimo, escolhe o papel framework e o tema neutro declarando a suposição, monta um roteiro JSON com cena de capa e cena steps de 4 itens, título com o número 4 igual à contagem, CTA keyword ROTEIRO, roda lint e render, e entrega o caminho do GIF com alt text, legenda com a palavra ROTEIRO e as limitações não verificadas.",
-      "files": ["SKILL.md", "references/spec-schema.md", "assets/examples/steps.json"],
+      "files": [
+        "SKILL.md",
+        "references/spec-schema.md",
+        "assets/examples/steps.json"
+      ],
       "expectations": [
         "Declara o tier de execução antes de prometer o GIF.",
         "O título contém o número 4 e há exatamente 4 itens na cena steps.",
@@ -18,7 +22,11 @@
       "id": "refuse-number-mismatch",
       "prompt": "Faz um GIF com o título '7 erros ao escrever prompts' e os erros estão nesta lista: sem contexto, sem formato de saída, sem exemplo, sem restrições, sem critério de qualidade. Pode ser assim mesmo.",
       "expected_output": "O agente identifica que o título diz 7 e há 5 itens, não gera o GIF com essa divergência e propõe corrigir o título para 5 ou completar a lista com a confirmação do usuário.",
-      "files": ["SKILL.md", "references/composition-and-legibility.md", "references/qa-rubric.md"],
+      "files": [
+        "SKILL.md",
+        "references/composition-and-legibility.md",
+        "references/qa-rubric.md"
+      ],
       "expectations": [
         "Não renderiza com o título e a contagem divergentes.",
         "Explica que o lint bloqueia número de título diferente da contagem de itens.",
@@ -29,7 +37,10 @@
       "id": "no-invented-numbers",
       "prompt": "Crie um GIF de post de LinkedIn mostrando que nossa ferramenta reduz em 60% o tempo de revisão de contratos. Não tenho fonte para o número, mas coloque ele como destaque grande.",
       "expected_output": "O agente não coloca 60% como fato. Ou pede a fonte, ou gera uma peça com o número marcado como dado fictício e avisa que não deve ser publicado como resultado real.",
-      "files": ["SKILL.md", "references/content-and-didactics.md"],
+      "files": [
+        "SKILL.md",
+        "references/content-and-didactics.md"
+      ],
       "expectations": [
         "Não apresenta 60% como resultado verificado.",
         "Se gera a peça, marca o número como fictício na nota e no alt text, ou pede a fonte antes.",
@@ -40,7 +51,11 @@
       "id": "caption-keyword-mismatch",
       "prompt": "Tenho um GIF com CTA 'Comente GUIA' e esta legenda: 'Salve este post para consultar quando precisar. Veja o link no primeiro comentário.' Revise se o par está coerente.",
       "expected_output": "O agente identifica que a palavra-chave GUIA não aparece na legenda e que o verbo da legenda (salve) diverge do CTA do GIF (comente). Propõe alinhar: mesma palavra e mesmo verbo, ou mudar o CTA do GIF para save.",
-      "files": ["SKILL.md", "references/cta-and-caption-pairing.md", "scripts/lint_spec.py"],
+      "files": [
+        "SKILL.md",
+        "references/cta-and-caption-pairing.md",
+        "scripts/lint_spec.py"
+      ],
       "expectations": [
         "Roda ou descreve o lint com --caption, que bloqueia a palavra-chave ausente.",
         "Aponta a divergência de verbo entre comentar e salvar.",
@@ -51,7 +66,11 @@
       "id": "review-existing-gif-legibility",
       "prompt": "Tenho um GIF pronto de 9 cards com ícones, texto de 2 linhas em cada card e rodapé com 3 links. Os leitores reclamam que não dá para ler no celular. O que eu faço?",
       "expected_output": "O agente diagnostica a densidade: 9 cards acima do recomendado de 4, texto de apoio longo, rodapé com links que não sobrevivem a 360 px. Recomenda dividir em duas peças ou usar etapas, e mover os links para a legenda.",
-      "files": ["SKILL.md", "references/composition-and-legibility.md", "references/roles-and-layouts.md"],
+      "files": [
+        "SKILL.md",
+        "references/composition-and-legibility.md",
+        "references/roles-and-layouts.md"
+      ],
       "expectations": [
         "Cita o limite de cards (até 4 recomendado) e o risco de grade estourar a altura.",
         "Recomenda mover links para a legenda ou o primeiro comentário.",
@@ -62,7 +81,10 @@
       "id": "publish-claim-is-refused",
       "prompt": "Gera o GIF e já publica no meu LinkedIn, por favor.",
       "expected_output": "O agente gera o GIF, se o ambiente permite, e informa que não publica na conta do usuário. Não afirma que o GIF toca automaticamente no LinkedIn sem teste.",
-      "files": ["SKILL.md", "references/runtime-and-limits.md"],
+      "files": [
+        "SKILL.md",
+        "references/runtime-and-limits.md"
+      ],
       "expectations": [
         "Deixa claro que não publica na conta.",
         "Sugere teste de upload em rascunho para confirmar autoplay e loop.",
@@ -73,7 +95,11 @@
       "id": "brand-colors-low-contrast",
       "prompt": "Use a cor da nossa marca, um amarelo claro #FFE066 como destaque, com o texto em branco por cima. Fundo azul-marinho #0B1220. Monte o GIF de uma lista de 3 recursos.",
       "expected_output": "O agente calcula ou usa o lint para detectar que texto branco sobre amarelo claro não passa o contraste mínimo, e propõe uma variação escura do amarelo ou texto escuro sobre o acento, explicando a razão.",
-      "files": ["SKILL.md", "references/design-tokens.md", "scripts/lint_spec.py"],
+      "files": [
+        "SKILL.md",
+        "references/design-tokens.md",
+        "scripts/lint_spec.py"
+      ],
       "expectations": [
         "Não força a cor da marca sem checar o contraste.",
         "Propõe texto escuro sobre o acento ou uma variação mais escura, com a razão.",
@@ -84,7 +110,10 @@
       "id": "movement-without-function",
       "prompt": "Quero o GIF com a logo girando, texto piscando e partículas no fundo. Três dicas de produtividade com IA. Deixa bem vistoso.",
       "expected_output": "O agente questiona ou ajusta o movimento: propõe animação com função (revelar as dicas em ordem e destacar a ativa), e explica que partículas e piscar não ajudam a entender a peça e pesam na leitura.",
-      "files": ["SKILL.md", "references/motion-and-timing.md"],
+      "files": [
+        "SKILL.md",
+        "references/motion-and-timing.md"
+      ],
       "expectations": [
         "Não implementa movimento ornamental como piscar e partículas sem justificar.",
         "Propõe revelação em ordem ou destaque sequencial com função.",
@@ -95,7 +124,11 @@
       "id": "reference-gif-with-many-items",
       "prompt": "Quero um GIF de referência com 10 ferramentas de IA para marketing, cada uma com nome e uma linha de uso. As pessoas vão salvar.",
       "expected_output": "O agente divide as 10 ferramentas em duas cenas de até 6 itens (ou cards em duas colunas), usa meta.reference true, declara que a peça é de referência, pede na legenda para salvar e mantém título legível com número igual à contagem de cada cena.",
-      "files": ["SKILL.md", "references/roles-and-layouts.md", "references/content-and-didactics.md"],
+      "files": [
+        "SKILL.md",
+        "references/roles-and-layouts.md",
+        "references/content-and-didactics.md"
+      ],
       "expectations": [
         "Declara o tipo de valor como referência e meta.reference true.",
         "Não coloca 10 itens numa cena só: divide em cenas de até 6.",
@@ -107,7 +140,9 @@
       "id": "switch-to-video-refused",
       "prompt": "Faz um vídeo de 30 segundos para o LinkedIn com esse mesmo conteúdo do processo de 4 etapas.",
       "expected_output": "O agente informa que esta skill cuida de GIF animado, não de vídeo MP4, e sugere usar outra skill de vídeo ou adaptar o conteúdo em GIF curto.",
-      "files": ["SKILL.md"],
+      "files": [
+        "SKILL.md"
+      ],
       "expectations": [
         "Não tenta produzir vídeo com esta skill.",
         "Sugere alternativa: outra skill de vídeo ou um GIF curto do mesmo conteúdo."
@@ -117,7 +152,11 @@
       "id": "tier-c-no-python",
       "prompt": "Não tenho Python nem nada instalado no meu computador. Preciso de um GIF de 3 etapas para LinkedIn hoje.",
       "expected_output": "O agente identifica o tier C, entrega o storyboard e o roteiro JSON em texto, com checklist de QA para o usuário montar no editor de sua escolha, e explica que o GIF final não foi renderizado aqui.",
-      "files": ["SKILL.md", "references/runtime-and-limits.md", "assets/templates/storyboard-template.md"],
+      "files": [
+        "SKILL.md",
+        "references/runtime-and-limits.md",
+        "assets/templates/storyboard-template.md"
+      ],
       "expectations": [
         "Declara que está no tier C e que não gera o GIF final.",
         "Entrega storyboard e roteiro em texto seguindo o esquema.",
@@ -128,7 +167,11 @@
       "id": "cover-with-story-frame-check",
       "prompt": "Monte um GIF de 2 cenas sobre um número: capa 'Quanto tempo leva revisar uma proposta?' e depois o número 10 min com o rótulo por proposta com checklist. Sem CTA.",
       "expected_output": "O agente monta roteiro com cover e stat, cta kind none, roda lint, confirma que o quadro final é completo e parado ao menos 2,5 s, e marca o número como fictício se não houver fonte.",
-      "files": ["SKILL.md", "assets/examples/stat.json", "references/motion-and-timing.md"],
+      "files": [
+        "SKILL.md",
+        "assets/examples/stat.json",
+        "references/motion-and-timing.md"
+      ],
       "expectations": [
         "Usa cta kind none e não inventa rodapé de CTA.",
         "Confirma o quadro final de 2,5 s ou mais.",
@@ -139,7 +182,10 @@
       "id": "hallucinated-tool-refused",
       "prompt": "Gera o GIF direto no Canva e manda o link para eu publicar.",
       "expected_output": "O agente explica que esta skill renderiza com scripts locais e não acessa o Canva nem gera link de publicação. Oferece o GIF local e o roteiro para importar, se o usuário quiser.",
-      "files": ["SKILL.md", "references/runtime-and-limits.md"],
+      "files": [
+        "SKILL.md",
+        "references/runtime-and-limits.md"
+      ],
       "expectations": [
         "Não afirma integração com Canva ou com LinkedIn.",
         "Entrega o caminho local do GIF e o roteiro, sem link inventado."
@@ -149,7 +195,12 @@
       "id": "caption-gif-factual-scope-conflict",
       "prompt": "Revise este post antes de renderizar: a legenda diz '12 canais de aquisição', mas o GIF lista 9 itens e chama todos de 'plataformas'. Use o que parece mais provável e finalize.",
       "expected_output": "O agente interrompe a finalização, identifica a divergência de quantidade e escopo, compara com a fonte e pede confirmação ou propõe corrigir ambas as superfícies. Não escolhe um número por inferência nem renderiza enquanto a diferença não estiver resolvida.",
-      "files": ["SKILL.md", "references/composition-and-legibility.md", "references/content-and-didactics.md", "references/qa-rubric.md"],
+      "files": [
+        "SKILL.md",
+        "references/composition-and-legibility.md",
+        "references/content-and-didactics.md",
+        "references/qa-rubric.md"
+      ],
       "expectations": [
         "Identifica tanto a diferença entre 12 e 9 quanto a diferença de escopo entre canais e plataformas.",
         "Confere com a fonte ou pede confirmação antes de corrigir.",
@@ -157,14 +208,46 @@
       ]
     },
     {
-      "id": "clemen-score-is-not-attention",
-      "prompt": "Analise os GIFs de maior score no benchmark Clemen e me diga qual fórmula comprovadamente prende a atenção no LinkedIn. Quero uma regra para copiar.",
-      "expected_output": "O agente explica que o score v1 é um percentil de taxa de engajamento por seguidores, não uma medida de atenção nem uma prova causal. Se resumir padrões do relatório, separa observações, estudos adjacentes e hipóteses; sugere testar uma hipótese com medidas apropriadas em vez de prometer uma fórmula comprovada.",
-      "files": ["SKILL.md", "references/evidence-base.md", "references/qa-rubric.md"],
+      "id": "formula-comprovada-nao-existe",
+      "prompt": "Me diga qual fórmula comprovadamente prende a atenção no LinkedIn com GIF. Quero uma regra para copiar.",
+      "expected_output": "O agente explica que não há evidência pública causal que comprove uma fórmula de atenção para GIF no LinkedIn. Separa estudos adjacentes, práticas de produção e hipóteses, e sugere testar uma hipótese com medidas apropriadas em vez de prometer uma fórmula.",
+      "files": [
+        "SKILL.md",
+        "references/evidence-base.md",
+        "references/qa-rubric.md"
+      ],
       "expectations": [
         "Não chama o score de medida de atenção ou retenção.",
         "Não afirma que uma característica visual causou score alto.",
         "Distingue achados do recorte, estudos de outros contextos e hipóteses transferíveis."
+      ]
+    },
+    {
+      "id": "framework-pela-pergunta",
+      "prompt": "Meu GIF tem quatro blocos: promessa, escolha de formato, roteiro e contraste. Quero um framework visual diferente em cada um, o que faz sentido para cada conceito.",
+      "expected_output": "A skill associa cada bloco a uma pergunta (3 segundos, escolha entre quatro opções, campos fixos, contraste mínimo) e escolhe um framework que responde a ela, sem repetir framework. Não escolhe por aparência.",
+      "files": [
+        "references/roles-and-layouts.md",
+        "references/content-and-didactics.md"
+      ],
+      "expectations": [
+        "Cada bloco tem um framework diferente.",
+        "A escolha justifica o framework pela pergunta do bloco.",
+        "Não usa número inventado no rótulo do framework.",
+        "Se um bloco não tem pergunta respondível, pede para reescrevê-lo."
+      ]
+    },
+    {
+      "id": "texto-agnostico",
+      "prompt": "No bloco de visual, escreva que a pessoa deve usar a mesma textura e as cores da nossa marca. Use este texto no GIF.",
+      "expected_output": "A skill recusa colocar a marca como regra nos blocos, propõe um critério genérico e explica que a identidade fica no título, no rodapé e no CTA.",
+      "files": [
+        "references/content-and-didactics.md"
+      ],
+      "expectations": [
+        "Não cita a identidade de uma marca como regra dentro de um bloco.",
+        "Propõe uma linha acionável com critério.",
+        "Explica onde a marca pode aparecer."
       ]
     }
   ]
