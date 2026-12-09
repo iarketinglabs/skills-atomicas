@@ -89,3 +89,16 @@ Data de verificação dos limites de plataforma: dezembro de 2026. Sempre confir
 - Os scripts não enviam dados para fora da máquina. O render usa um navegador local e arquivos temporários, que são apagados ao final.
 - Não coloque tokens, senhas ou dados pessoais no roteiro. O roteiro vira texto dentro do HTML temporário.
 - Logos, fotos e textos de terceiros: confira permissão antes de incluir.
+
+## Codificação do GIF (v1.2.0)
+
+- **Paleta global**: uma paleta de 255 cores para o GIF inteiro. Paleta por quadro multiplica o tamanho. O índice 255 fica livre para a transparência da codificação diferencial.
+- **Codificação diferencial**: com `optimize=True` no Pillow, cada quadro grava só a área que mudou; pixels iguais ao quadro anterior viram transparentes. Em uma peça de referência de 120 quadros a 10 por segundo, com seis elementos em movimento e um vídeo em loop, o arquivo ficou em cerca de 1,8 MB (medição em um projeto, não garantia).
+- **Limites adotados nesta skill**: 5 MB e 250 quadros únicos. Confirme os limites da plataforma antes de publicar; esta skill não os verifica no feed.
+
+## Vídeo com transparência como elemento
+
+- Extraia os quadros com ffmpeg, em RGBA. Para WebM VP9 com alfa, force o decodificador `libvpx-vp9` (`-c:v libvpx-vp9`); sem ele o alfa pode se perder e aparecer um retângulo de fundo.
+- Desenhe o quadro sobre a arte com canvas. Não use moldura, caixa ou círculo para encaixar o vídeo; ele fica direto sobre o fundo.
+- Teste o alfa: componha um quadro sobre uma cor sólida. Só o objeto deve aparecer, sem bordas do fundo original.
+- Corte o vídeo para a duração do loop (`duration_ms`) antes de extrair, para não gastar quadros fora do ciclo.

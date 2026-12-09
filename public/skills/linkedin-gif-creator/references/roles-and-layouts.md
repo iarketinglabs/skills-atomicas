@@ -81,3 +81,23 @@ Peças de 2 cenas são um ponto de partida compacto. Mais de 4 cenas aumentam o 
 - Número no título que não bate com a contagem de itens. É erro de lint: corrija o título ou os itens.
 - Mais de um papel no mesmo GIF (ex.: lista e número de destaque juntos). Separe em peças diferentes.
 - Cena de comparação com linhas longas: cada linha deve caber em 1 ou 2 linhas.
+
+## Frameworks por conceito (v1.2.0)
+
+Cada bloco de uma peça responde a uma pergunta. A forma visual reforça a resposta. Escolha o framework pela pergunta, não pela aparência. Se nenhum dos padrões abaixo responde à pergunta do bloco, reescreva o bloco antes de desenhar.
+
+| Pergunta do bloco | Framework | Forma | Movimento |
+|---|---|---|---|
+| "O leitor entende em 3 segundos?" | relógio de 3 s | arco que dá uma volta no ciclo, com o rótulo "3 s" | o arco avança e volta ao início |
+| "Qual das quatro opções eu escolho?" | seletor | quatro opções com a mesma largura | o destaque desliza pelas opções, com ease, e volta |
+| "Quais campos fixos o roteiro tem?" | campos | rótulos à esquerda e barras de preenchimento | cada campo enche e esvazia, defasado |
+| "O contraste está acima do mínimo?" | medidor | amostra de texto sobre o fundo e régua de contraste, com a marca do mínimo | o medidor vai e volta e muda de cor ao cruzar a marca |
+| "Dá para ler em 6 a 15 segundos?" | escala de tempo | régua com marcas de tempo e a faixa recomendada | o marcador vai e volta pela régua |
+| "O loop volta ao início sem salto?" | sequência de quadros | quatro quadros em fila, com uma seta de volta ao primeiro | a cabeça de reprodução desliza e volta |
+
+Regras de uso:
+
+- Um framework por bloco; repetir o mesmo framework em dois blocos enfraquece a leitura.
+- O rótulo do framework (por exemplo, "3 s" ou "4,5:1") é um número com nome. Use o número que o bloco afirma, nunca um número inventado.
+- Desenhe em SVG dentro do template. Mantenha os rótulos de diagrama com o mesmo tamanho mínimo do texto de apoio.
+- Os papéis nativos do renderizador desta skill (framework, lista, demo, declaração e os demais) cobrem a maioria dos casos. Use os padrões acima quando a pergunta do bloco pedir um desses diagramas.

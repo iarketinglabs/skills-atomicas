@@ -1,6 +1,6 @@
 # Movimento e tempo
 
-Movimento num GIF de LinkedIn deve **fazer uma função**. Se a animação só enfeita, considere removê-la. No recorte Clemen, posts com animação informativa e peças quase estáticas aparecem entre os scores altos; isso não permite atribuir desempenho ao movimento nem afirmar que animar é melhor que usar uma peça estática.
+Movimento num GIF de LinkedIn deve **fazer uma função**. Se a animação só enfeita, considere removê-la. Não há medida pública que atribua desempenho ao movimento nem mostre que animar é melhor que usar uma peça estática. Trate o movimento como escolha de comunicação a testar.
 
 ## 1. Funções aceitas do movimento
 
@@ -75,3 +75,13 @@ Não confirmamos nas fontes consultadas se GIFs em posts orgânicos tocam automa
 - Topo para base, esquerda para direita. Em comparações, a coluna da esquerda primeiro.
 - Em fluxos com seta, a seta acompanha o destino da revelação.
 - Em cards, a ordem de leitura é a ordem do texto. Não embaralhe.
+
+## Suavidade, ciclos e contagem (v1.2.0)
+
+- **Taxa**: 10 quadros por segundo (`frame_ms` 100) é o padrão para movimento contínuo. Com 5 quadros por segundo o movimento aparece em degraus; use essa taxa só para reduzir o arquivo, e avise.
+- **Movimento contínuo**: todo elemento animado é função da fase do ciclo, com ease (por exemplo, smoothstep `f*f*(3-2f)`) ou onda senoidal. Evite trocas secas de estado a cada N quadros.
+- **Ida e volta sem salto**: para deslizar entre posições e voltar ao início sem corte no loop, use uma fase triangular (sobe e desce) em vez de uma fase em dente de serra, que volta de repente.
+- **Ciclos que fecham**: `total_ms` deve ser múltiplo de `period_ms`, e cada ciclo de elemento deve dividir o período. O último quadro precisa ser o primeiro em estado.
+- **Contagem animada** (um número que sobe até o valor final): ease-out cúbico (`1 - (1 - x)^3`) durante a subida; mantenha o valor; esmaeça no último segundo; reaparça em zero e recomece. Use dígitos de largura fixa (`font-variant-numeric: tabular-nums` ou equivalente) para o texto não tremer.
+- **Vídeo em loop**: a duração do loop deve ser múltiplo da duração do vídeo, para o vídeo repetir inteiro. Extraia os quadros na mesma taxa do GIF (ver `runtime-and-limits.md`).
+- **Degrau de atualização**: atualizar elementos em degraus reduz o arquivo, mas o movimento vira saltos. Use só como último recurso.

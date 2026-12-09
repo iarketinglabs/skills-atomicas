@@ -25,7 +25,7 @@ Não misture: uma peça de referência com 12 itens não vira leitura rápida s�
 
 ## 4. Prova e exemplo concreto
 
-Um exemplo concreto pode tornar uma explicação mais verificável; o benchmark não mediu se isso aumenta atenção ou score. Formas de dar prova sem inventar dados:
+Um exemplo concreto pode tornar uma explicação mais verificável; não há medida pública que mostre se isso aumenta atenção ou engajamento. Formas de dar prova sem inventar dados:
 
 - um exemplo real e identificado (um caso de uso, um texto que foi reescrito);
 - um antes e depois (`compare`);
@@ -35,7 +35,7 @@ Se não há dado real, use o exemplo como ilustração e marque na nota: "Exempl
 
 ## 5. Fidelidade entre GIF e legenda
 
-O relatório Clemen registrou divergências factuais entre legenda e arte em algumas fichas. Faça esta reconciliação antes do render:
+Divergências factuais entre legenda e arte são um dos erros mais frequentes. Faça esta reconciliação antes do render:
 
 - contagem e escopo: se a legenda diz 7 itens, o GIF e a fonte confirmam os mesmos 7 e o mesmo universo de itens;
 - números e atualidade: percentuais, períodos e totais coincidem em todas as telas e estão sustentados pela fonte;
@@ -76,3 +76,11 @@ Se uma diferença tiver duas explicações plausíveis (por exemplo, universos o
 4. Contagens, números, nomes, ordem e escopo batem entre fonte, legenda e quadros?
 5. CTA, destino e recompensa são coerentes? Cada número, logo e citação tem fonte ou permissão?
 6. A peça ensina algo que o leitor não sabia em 10 segundos?
+
+## Texto que serve a qualquer leitor (v1.2.0)
+
+- **Agnóstico**: o conteúdo dos blocos precisa funcionar para qualquer pessoa que monte um GIF. A marca de quem publica fica no título, no rodapé e no CTA, não nas regras. Evite citar a identidade visual de uma marca como exemplo de regra.
+- **Uma ação por linha, com um critério**: "escreva em até 10 palavras" é acionável; "pense na promessa" não é. Cada linha diz o que fazer e como saber se fez bem.
+- **Linguagem simples**: frases curtas, sem sigla sem explicação, sem jargão quando há palavra comum. "Campos fixos" em vez de "schema"; "formato" em vez de "papel", que é abstrato.
+- **Tamanho**: na peça de referência, linhas de até cerca de 60 caracteres, com rótulo, ocupam duas linhas em um card de duas colunas. Acima disso, o bloco costuma passar do espaço.
+- **Teste de compreensão**: leia cada bloco sem a legenda. Se a pessoa não sabe o que fazer ao chegar ao fim da linha, reescreva.

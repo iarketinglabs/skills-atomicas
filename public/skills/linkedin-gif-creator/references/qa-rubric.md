@@ -78,7 +78,7 @@ Abra a prévia de 360 px e a folha de contato. Para cada critério, marque **pas
 
 Critério reprovado em 1, 5, 9, 10 ou 11 bloqueia a entrega. Divergência factual sem fonte que a reconcilie também bloqueia: peça confirmação ou corrija a arte/legenda antes de renderizar. Os demais critérios geram ajuste.
 
-A prévia de 360 px é uma inspeção visual, não um teste com pessoas. Ela não mede atenção, compreensão, retenção ou acessibilidade. Score v1 do Clemen é percentil de taxa de engajamento por seguidores, não medida de atenção.
+A prévia de 360 px é uma inspeção visual, não um teste com pessoas. Ela não mede atenção, compreensão, retenção ou acessibilidade. Métricas de engajamento por seguidor, como reações divididas pelo tamanho da audiência, não medem atenção.
 
 ## 5. Erros frequentes
 
@@ -103,3 +103,16 @@ Use quando a meta é descobrir o que funciona para a própria audiência. Manten
 Compare dentro de perfis e temas semelhantes, controlando idade do post, data e horário. Registre alcance/impressões, início e conclusão da visualização, duração ou progressão no GIF, cliques, salvamentos, comentários e reposts. Se a pergunta for compreensão, acrescente uma pergunta de lembrança ou um teste curto. Para atenção visual, use uma medida apropriada; não trate reações ou legibilidade por inspeção como atenção.
 
 Registre o resultado na pasta de QA da peça e não tome decisão com uma amostra de uma ou duas peças.
+
+## Critérios de movimento e composição (v1.2.0)
+
+| # | Critério | Passa quando |
+|---|---|---|
+| M1 | Suavidade | em quadros consecutivos o movimento é contínuo; não há troca seca de estado |
+| M2 | Loop fecha | o último quadro encaixa no primeiro; nenhum ciclo tem salto no reinício |
+| M3 | Taxa | 10 quadros por segundo, ou a taxa menor com aviso na entrega |
+| M4 | Vídeo integrado | o alfa aparece correto: sem retângulo de fundo e sem borda do vídeo original |
+| M5 | Contagem sem tremor | os dígitos têm largura fixa e o número sobe sem saltos |
+| C1 | Título em duas linhas | o título não ocupa três linhas na prévia |
+| C2 | CTA equidistante | o botão está centralizado e à mesma distância do conteúdo e do rodapé |
+| C3 | Tamanho do arquivo | dentro do limite adotado (5 MB), medido no arquivo final |

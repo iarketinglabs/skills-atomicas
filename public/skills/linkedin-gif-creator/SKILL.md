@@ -7,9 +7,9 @@ description: "Cria GIFs animados para posts de LinkedIn (1080x1350 ou 1080x1080)
 
 Cria GIF de post com composição legível em celular, movimento com função e mensagem coerente entre legenda e arte. A skill não tem marca embutida: a identidade vem do roteiro e dos tokens de tema.
 
-As observações do Clemen e os estudos de outras plataformas servem para formular escolhas e hipóteses, não para prometer atenção, compreensão ou score. Antes de finalizar, confira a fidelidade factual do par fonte-legenda-GIF e examine separadamente título e detalhes indispensáveis na prévia móvel.
+Os estudos de outras plataformas e as práticas de produção servem para formular escolhas e hipóteses, não para prometer atenção, compreensão ou desempenho. Antes de finalizar, confira a fidelidade factual do par fonte-legenda-GIF e examine separadamente título e detalhes indispensáveis na prévia móvel.
 
-Quando explicar uma escolha com base no benchmark ou em ciência da atenção, leia `references/evidence-base.md` e rotule com clareza observação, estudo adjacente e hipótese. O score Clemen é engajamento relativo; não o descreva como retenção, legibilidade ou atenção.
+Quando explicar uma escolha com base em evidência, leia `references/evidence-base.md` e rotule com clareza estudo adjacente, prática de produção e hipótese. Uma métrica de engajamento, como reações por seguidor, não é medida de atenção, retenção ou legibilidade.
 
 Execute os comandos a partir da pasta raiz desta skill (`linkedin-gif-creator/`). Antes de qualquer decisão de layout, leia as referências da etapa correspondente.
 
@@ -167,7 +167,7 @@ Detalhes e evidências em `references/evidence-base.md`.
 ## Guardrails
 
 - Não invente números, resultados, depoimentos, logos, pessoas ou fontes. Dado fictício sempre marcado como tal.
-- Não prometa engajamento, alcance ou atenção. O score de benchmark mede taxa de engajamento por seguidores, não atenção.
+- Não prometa engajamento, alcance ou atenção. Taxas de engajamento por seguidor não medem atenção.
 - Não afirme que o GIF se repete ou toca sozinho no LinkedIn sem teste.
 - Logos e marcas de terceiros só com permissão do usuário.
 - Não coloque tokens, senhas ou dados pessoais no roteiro.
@@ -199,5 +199,8 @@ Detalhes e evidências em `references/evidence-base.md`.
 - A prévia de 360 px foi vista e a rubrica foi aplicada.
 - A ação principal, o destino e a recompensa do CTA são coerentes entre GIF e legenda (palavra e verbo coincidem quando o CTA é `keyword`).
 - Contagens, nomes, escopo, promessa e CTA foram comparados entre fonte, legenda e quadros; diferenças não resolvidas foram encaminhadas antes do render.
-- Evidência do benchmark foi tratada como observação, estudo adjacente ou hipótese; score de engajamento não foi chamado de atenção.
+- Evidência foi tratada como estudo adjacente, prática de produção, observação própria ou hipótese; engajamento não foi chamado de atenção.
 - Suposições e limites não verificados estão na entrega.
+- Cada bloco tem um framework diferente, escolhido pela pergunta que o bloco responde (`references/roles-and-layouts.md`).
+- Movimento: taxa de 10 quadros por segundo, ciclos que fecham e nenhum salto no reinício (`references/motion-and-timing.md`, critérios M1 a M5 em `references/qa-rubric.md`).
+- O texto dos blocos serve a qualquer leitor, sem regras específicas de uma marca (`references/content-and-didactics.md`).
