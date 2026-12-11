@@ -1,51 +1,51 @@
 # Relatório de QA do GIF
 
-Peça: (nome do arquivo)
-Roteiro: (caminho)
-Data: (AAAA-MM-DD)
+Peça / versão:
+Arquivo:
+Data:
 Tier de execução: A (render) / B (lint) / C (manual)
+Escopo: visual-only / visual + legenda
 
-## Camada 1: lint
+## Arquivo e cobertura
 
-- Erros: (0 esperado; liste se houver e a correção feita)
-- Avisos aceitos e motivo:
+- Dimensões, duração, quadros e tamanho:
+- Prévia inicial 360 px:
+- Prévia final 360 px:
+- Folhas paginadas consultadas:
+- Cobertura verificada: f1–fN, sem lacunas / pendências:
+- Avisos estruturais:
 
-## Camada 2: render
+## Estados e texto visível
 
-- Auditoria de layout: sem problemas / problemas (liste)
-- Tamanho: (KB) · Quadros: (n) · Duração: (s) · Quadro final parado: (ms)
+| Estado / frames / tempo | Texto ou resumo | Caracteres | Texto da peça / UI / incerto | Método e confiança |
+|---|---|---:|---|---|
+| | | | | |
 
-## Camada 3: arquivo
-
-- Avisos do QA: (liste)
-- Primeiro e último quadro: não vazios / vazios (liste)
+Convenção: pontos de código Unicode, espaços repetidos normalizados, espaços e pontuação incluídos. Texto em imagens incorporadas não entra na contagem automática. Caption externa excluída em visual-only.
 
 ## Rubrica visual
 
-| # | Critério | Resultado (passa / ajustar / falha) | Observação |
+| Aspecto | Observação visível | Interpretação / hipótese | Resultado |
 |---|---|---|---|
-| 1 | Título legível a 360 px | | |
-| 2 | Promessa clara na capa | | |
-| 3 | Ordem de leitura | | |
-| 4 | Hierarquia | | |
-| 5 | Texto essencial legível | | |
-| 6 | Respiro | | |
-| 7 | Contraste | | |
-| 8 | Função do movimento | | |
-| 9 | Quadro final | | |
-| 10 | CTA único | | |
-| 11 | Fidelidade com a legenda | | |
-| 12 | Identidade | | |
-| 13 | Sem invenção de dados ou logos | | |
-| 14 | Acessibilidade do movimento | | |
+| Título, subtítulo e promessa | | | |
+| Organização e estrutura | | | |
+| Densidade por estado e tempo | | | |
+| Ícones e logos | | | |
+| Movimento e ritmo | | | |
+| CTA do post versus controles da UI | | | |
+| Tema e identidade visual | | | |
+| Cores, fonte, textura e elementos | | | |
+| Conteúdo, valor e didática | | | |
+| Espaço negativo e escaneabilidade | | | |
+| Título e menor detalhe indispensável em prévia móvel | | | |
+| Fecho, pausa e reinício | | | |
 
-Critérios 1, 5, 9, 10 e 11 reprovados bloqueiam a entrega.
+## Limites e decisão
 
-Decisão: aprovado / ajustar / bloqueado
-Próximo passo:
+- OCR ou transcrições incertas:
+- Fatos que ainda exigem fonte ou confirmação:
+- Não verificado no feed / em dispositivo real / com participantes:
+- Decisão: aprovado / ajustar / bloqueado
+- Próximos ajustes:
 
-## Itens que precisam de confirmação humana
-
-- Comportamento de autoplay e loop no LinkedIn (testar em rascunho): (sim/não)
-- Permissão de logos e pessoas: (sim/não/não aplicável)
-- Dados e exemplos fictícios marcados: (sim/não/não aplicável)
+Não inferir causa, atenção, compreensão, retenção ou desempenho a partir da aparência da peça.

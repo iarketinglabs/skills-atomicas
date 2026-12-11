@@ -1,153 +1,161 @@
 #!/usr/bin/env python3
-"""QA de um GIF já renderizado: arquivo, quadros, loop, quadro final e prévia de celular.
-
-Uso:
-    python qa_gif.py arquivo.gif [--out PASTA]
-
-Saídas em PASTA (padrão: pasta do GIF, subpasta qa/):
-    qa-report.json      métricas e avisos
-    preview-360.png     primeiro quadro na largura de 360 px (feed móvel)
-    contact-sheet.png   até 12 quadros espaçados, para revisar a sequência
-
-Código de saída: 0 sem avisos graves; 1 com avisos graves; 2 arquivo ilegível.
-"""
+"""QA estrutural e folhas paginadas com todos os frames do GIF em ordem."""
 from __future__ import annotations
 
-import argparse
 import hashlib
 import json
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+MAX_BYTES = 5 * 1024 * 1024
+MAX_FRAMES = 250
+MIN_FINAL_HOLD_MS = 2500
+SHEET_FRAMES = 48
+SHEET_COLS = 4
+THUMB_W = 260
+ALLOWED_SIZES = {(1080, 1350), (1080, 1080)}
 
-from gifkit import ALLOWED_SIZES, END_HOLD_MS_MIN, MAX_FRAMES, MAX_GIF_BYTES, MOBILE_WIDTH  # noqa: E402
 
+def main(argv: list[str] | None = None) -> int:
+    from PIL import Image, ImageDraw, ImageFont, ImageSequence, ImageStat
 
-def analyze(gif_path: Path, out_dir: Path) -> tuple[dict, int]:
-    from PIL import Image, ImageChops, ImageSequence, ImageStat
+    args = argv if argv is not None else sys.argv[1:]
+    if not args:
+        print("uso: python scripts/qa_gif.py arquivo.gif [--out PASTA]")
+        return 2
+    gif = Path(args[0]).resolve()
+    out_dir = Path(args[2]).resolve() if len(args) > 2 and args[1] == "--out" else gif.parent / "qa"
+    if not gif.is_file():
+        print(f"erro: GIF não encontrado: {gif}")
+        return 2
 
-    im = Image.open(gif_path)
-    width, height = im.size
-    frames, durations, hashes = [], [], []
-    for frame in ImageSequence.Iterator(im):
-        rgb = frame.convert("RGB")
-        frames.append(rgb.copy())
-        durations.append(int(frame.info.get("duration", 100)))
-        hashes.append(hashlib.blake2b(rgb.tobytes(), digest_size=16).hexdigest())
+    try:
+        im = Image.open(gif)
+        frames, durations = [], []
+        for frame in ImageSequence.Iterator(im):
+            frames.append(frame.convert("RGB").copy())
+            durations.append(int(frame.info.get("duration", 100)))
+    except OSError as exc:
+        print(f"erro: GIF ilegível: {exc}")
+        return 2
+    if not frames:
+        print("erro: GIF sem frames")
+        return 2
 
-    size_bytes = gif_path.stat().st_size
+    size_bytes = gif.stat().st_size
+    width, height = frames[0].size
     total_ms = sum(durations)
-
-    # Quadro final: quanto tempo o último quadro fica parado antes do reinício
-    final_hold = 0
-    for h, d in zip(reversed(hashes), reversed(durations)):
-        if h != hashes[-1]:
+    final_hash = hashlib.blake2b(frames[-1].tobytes(), digest_size=16).digest()
+    final_hold_ms = 0
+    for frame, duration in zip(reversed(frames), reversed(durations)):
+        if hashlib.blake2b(frame.tobytes(), digest_size=16).digest() != final_hash:
             break
-        final_hold += d
-
-    def mostly_blank(img) -> bool:
-        small = img.resize((120, 150))
-        colors = small.getcolors(maxcolors=120 * 150) or []
-        if not colors:
-            return False
-        top = max(count for count, _ in colors)
-        return top / (120 * 150) > 0.97
-
-    first_small = frames[0].resize((120, 150))
-    last_small = frames[-1].resize((120, 150))
-    seam_diff = sum(ImageStat.Stat(ImageChops.difference(first_small, last_small)).mean) / 3
+        final_hold_ms += duration
 
     warnings: list[dict] = []
     severe = False
 
-    def warn(code: str, msg: str, is_severe: bool = False) -> None:
+    def warn(code: str, message: str, is_severe: bool = False) -> None:
         nonlocal severe
-        warnings.append({"code": code, "message": msg, "severe": is_severe})
+        warnings.append({"code": code, "message": message, "severe": is_severe})
         severe = severe or is_severe
 
-    if size_bytes > MAX_GIF_BYTES:
-        warn("W_SIZE", f"{size_bytes / 1024 / 1024:.1f} MB acima do limite de 5 MB", True)
+    if size_bytes > MAX_BYTES:
+        warn("W_SIZE", f"{size_bytes / 1024 / 1024:.1f} MB acima do limite local de 5 MB", True)
     if len(frames) > MAX_FRAMES:
-        warn("W_FRAMES", f"{len(frames)} quadros; o limite de referência é {MAX_FRAMES}", True)
+        warn("W_FRAMES", f"{len(frames)} frames acima do limite local de {MAX_FRAMES}", True)
     if (width, height) not in ALLOWED_SIZES:
-        warn("W_DIMENSIONS", f"dimensão {width}x{height} fora de 1080x1350 ou 1080x1080")
-    if final_hold < END_HOLD_MS_MIN:
-        warn("W_FINAL_HOLD", f"quadro final fica {final_hold} ms parado; recomendado ≥ {END_HOLD_MS_MIN} ms")
+        warn("W_DIMENSIONS", f"dimensão {width}x{height} fora das dimensões suportadas pelo renderer")
+    if final_hold_ms < MIN_FINAL_HOLD_MS:
+        warn("W_FINAL_HOLD", f"último estado permanece {final_hold_ms} ms; referência local {MIN_FINAL_HOLD_MS} ms")
     if im.info.get("loop") is None:
-        warn("W_LOOP", "GIF sem informação de loop; confirme que ele se repete no feed", False)
-    if mostly_blank(frames[0]):
-        warn("W_BLANK_FIRST", "primeiro quadro quase vazio; a capa precisa mostrar título e promessa", True)
-    if mostly_blank(frames[-1]):
-        warn("W_BLANK_LAST", "último quadro quase vazio; o reinício cai numa tela vazia", True)
-    if min(durations) < 20:
-        warn("W_DELAY", "quadro com menos de 20 ms; navegadores tratam como 100 ms")
+        warn("W_LOOP", "arquivo sem indicador de loop; confirme no visualizador ou no LinkedIn")
+    if ImageStat.Stat(frames[0].convert("L")).stddev[0] < 3:
+        warn("W_FIRST_FRAME", "primeiro frame tem pouca variação visual; confira se orienta a mensagem")
 
     out_dir.mkdir(parents=True, exist_ok=True)
-    preview = frames[0].resize((MOBILE_WIDTH, round(MOBILE_WIDTH * height / width)), Image.Resampling.LANCZOS)
-    preview.save(out_dir / "preview-360.png")
+    for name, image in (("preview-360.png", frames[0]), ("preview-final-360.png", frames[-1])):
+        image.resize((360, round(image.height * 360 / image.width)), Image.Resampling.LANCZOS).save(out_dir / name)
 
-    picks = sorted({round(i * (len(frames) - 1) / 11) for i in range(12)}) if len(frames) > 1 else [0]
-    cell_w = 270
-    cell_h = round(cell_w * height / width)
-    cols = 4
-    rows = (len(picks) + cols - 1) // cols
-    sheet = Image.new("RGB", (cols * (cell_w + 12) + 12, rows * (cell_h + 12) + 12), (128, 128, 128))
-    for n, idx in enumerate(picks):
-        thumb = frames[idx].resize((cell_w, cell_h), Image.Resampling.LANCZOS)
-        x = 12 + (n % cols) * (cell_w + 12)
-        y = 12 + (n // cols) * (cell_h + 12)
-        sheet.paste(thumb, (x, y))
-    sheet.save(out_dir / "contact-sheet.png")
+    try:
+        font = ImageFont.truetype("arial.ttf", 14)
+    except OSError:
+        font = ImageFont.load_default()
+    thumb_h = round(height * THUMB_W / width)
+    label_h = 28
+    elapsed_by_frame = []
+    elapsed = 0
+    for duration in durations:
+        elapsed_by_frame.append(elapsed)
+        elapsed += duration
 
+    contact_sheets = []
+    page_count = (len(frames) + SHEET_FRAMES - 1) // SHEET_FRAMES
+    for page_index in range(page_count):
+        start = page_index * SHEET_FRAMES
+        end = min(start + SHEET_FRAMES, len(frames))
+        rows = (end - start + SHEET_COLS - 1) // SHEET_COLS
+        sheet = Image.new(
+            "RGB",
+            (SHEET_COLS * (THUMB_W + 12) + 12, rows * (thumb_h + label_h + 10) + 12),
+            (232, 235, 239),
+        )
+        draw = ImageDraw.Draw(sheet)
+        for local_index, frame_index in enumerate(range(start, end)):
+            x = 12 + (local_index % SHEET_COLS) * (THUMB_W + 12)
+            y = 12 + (local_index // SHEET_COLS) * (thumb_h + label_h + 10)
+            sheet.paste(frames[frame_index].resize((THUMB_W, thumb_h), Image.Resampling.LANCZOS), (x, y))
+            start_ms = elapsed_by_frame[frame_index]
+            end_ms = start_ms + durations[frame_index]
+            draw.text((x, y + thumb_h + 4), f"f{frame_index + 1} · {start_ms}–{end_ms} ms", fill=(30, 40, 52), font=font)
+        name = "contact-sheet.png" if page_index == 0 else f"contact-sheet-{page_index + 1:03d}.png"
+        sheet.save(out_dir / name)
+        contact_sheets.append({
+            "path": str(out_dir / name),
+            "first_frame": start + 1,
+            "last_frame": end,
+            "frame_count": end - start,
+            "start_ms": elapsed_by_frame[start],
+            "end_ms": elapsed_by_frame[end - 1] + durations[end - 1],
+        })
+
+    unique_adjacent = 0
+    previous = None
+    for frame in frames:
+        digest = hashlib.blake2b(frame.tobytes(), digest_size=16).digest()
+        if digest != previous:
+            unique_adjacent += 1
+            previous = digest
     report = {
-        "gif": str(gif_path),
-        "size_bytes": size_bytes,
+        "gif": str(gif),
         "dimensions": [width, height],
-        "frames": len(frames),
+        "frames_total": len(frames),
+        "frames_unique_adjacent": unique_adjacent,
         "duration_ms": total_ms,
-        "loop": im.info.get("loop"),
-        "final_hold_ms": final_hold,
-        "first_last_diff": round(seam_diff, 2),
-        "contact_sheet_frames": picks,
+        "final_hold_ms": final_hold_ms,
+        "size_bytes": size_bytes,
+        "preview_first": str(out_dir / "preview-360.png"),
+        "preview_final": str(out_dir / "preview-final-360.png"),
+        "contact_sheets": contact_sheets,
+        "text_count_note": "Este QA não executa OCR. Em GIF existente, use OCR como estimativa, confira cada estado no frame e conte caracteres após normalizar espaços.",
         "warnings": warnings,
         "severe": severe,
     }
     (out_dir / "qa-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
-    return report, (1 if severe else 0)
-
-
-def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="QA de GIF de LinkedIn.")
-    parser.add_argument("gif", help="arquivo .gif")
-    parser.add_argument("--out", help="pasta de saída (padrão: qa/ ao lado do GIF)")
-    args = parser.parse_args(argv)
-
-    gif = Path(args.gif).resolve()
-    if not gif.is_file():
-        print(f"erro: arquivo não encontrado: {gif}")
-        return 2
-    out_dir = Path(args.out).resolve() if args.out else gif.parent / "qa"
-    try:
-        report, code = analyze(gif, out_dir)
-    except OSError as exc:
-        print(f"erro: GIF ilegível: {exc}")
-        return 2
-
-    print(f"quadros: {report['frames']} | duração: {report['duration_ms'] / 1000:.1f}s | "
-          f"tamanho: {report['size_bytes'] / 1024:.0f} KB | quadro final parado: {report['final_hold_ms']} ms")
-    print(f"prévia 360 px: {out_dir / 'preview-360.png'}")
-    print(f"folha de contato: {out_dir / 'contact-sheet.png'}")
-    if not report["warnings"]:
+    print(f"frames: {len(frames)} ({unique_adjacent} mudanças visuais adjacentes) | duração: {total_ms / 1000:.1f}s | estado final: {final_hold_ms}ms | tamanho: {size_bytes // 1024} KB")
+    print(f"prévia inicial 360 px: {out_dir / 'preview-360.png'}")
+    print(f"prévia final 360 px: {out_dir / 'preview-final-360.png'}")
+    print(f"folhas em sequência: {len(contact_sheets)}; cobertura completa f1–f{len(frames)}")
+    for sheet in contact_sheets:
+        print(f"  {sheet['path']} — f{sheet['first_frame']}–f{sheet['last_frame']}")
+    for item in warnings:
+        print(f"{'GRAVE' if item['severe'] else 'aviso'} {item['code']}: {item['message']}")
+    if not warnings:
         print("sem avisos.")
-    for w in report["warnings"]:
-        tag = "GRAVE" if w["severe"] else "aviso"
-        print(f"{tag}  {w['code']:<16} {w['message']}")
-    return code
+    return 1 if severe else 0
 
 
 if __name__ == "__main__":
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
-
     raise SystemExit(main())

@@ -102,3 +102,6 @@ Data de verificação dos limites de plataforma: dezembro de 2026. Sempre confir
 - Desenhe o quadro sobre a arte com canvas. Não use moldura, caixa ou círculo para encaixar o vídeo; ele fica direto sobre o fundo.
 - Teste o alfa: componha um quadro sobre uma cor sólida. Só o objeto deve aparecer, sem bordas do fundo original.
 - Corte o vídeo para a duração do loop (`duration_ms`) antes de extrair, para não gastar quadros fora do ciclo.
+
+
+O QA gera as prévias inicial e final em 360 px e folhas de contato paginadas com todos os frames em sequência. Confira no `qa-report.json` que as páginas cobrem o intervalo completo. A contagem de texto no `report.json` cobre texto DOM renderizado; conteúdo textual dentro de imagens incorporadas exige OCR e revisão visual.

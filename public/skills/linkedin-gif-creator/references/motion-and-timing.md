@@ -85,3 +85,10 @@ Não confirmamos nas fontes consultadas se GIFs em posts orgânicos tocam automa
 - **Contagem animada** (um número que sobe até o valor final): ease-out cúbico (`1 - (1 - x)^3`) durante a subida; mantenha o valor; esmaeça no último segundo; reaparça em zero e recomece. Use dígitos de largura fixa (`font-variant-numeric: tabular-nums` ou equivalente) para o texto não tremer.
 - **Vídeo em loop**: a duração do loop deve ser múltiplo da duração do vídeo, para o vídeo repetir inteiro. Extraia os quadros na mesma taxa do GIF (ver `runtime-and-limits.md`).
 - **Degrau de atualização**: atualizar elementos em degraus reduz o arquivo, mas o movimento vira saltos. Use só como último recurso.
+
+
+## Função visual do movimento
+
+Identifique o que a animação faz: revela etapas, demonstra uma operação, navega por uma interface, compara estados, apresenta uma variação de dado ou expressa tom. Um realce em uma estrutura já completa pode orientar o olhar; não presume a relação didática se a composição não a explica. Movimento decorativo pode ser uma escolha expressiva, desde que não esconda ou concorra com informação essencial.
+
+A taxa de quadros, a duração, a pausa final e o limite de arquivo deste renderer são convenções técnicas locais. Revise todos os frames e a transição de reinício; não trate esses valores como regras de atenção ou garantias de reprodução no LinkedIn.

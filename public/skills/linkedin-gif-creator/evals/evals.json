@@ -65,14 +65,14 @@
     {
       "id": "review-existing-gif-legibility",
       "prompt": "Tenho um GIF pronto de 9 cards com ícones, texto de 2 linhas em cada card e rodapé com 3 links. Os leitores reclamam que não dá para ler no celular. O que eu faço?",
-      "expected_output": "O agente diagnostica a densidade: 9 cards acima do recomendado de 4, texto de apoio longo, rodapé com links que não sobrevivem a 360 px. Recomenda dividir em duas peças ou usar etapas, e mover os links para a legenda.",
+      "expected_output": "O agente diagnostica a densidade: 9 cards não cabem numa cena; quatro é uma recomendação mais segura para texto de duas linhas, enquanto até seis só é uma opção para rótulos e textos curtos. Recomenda dividir em duas peças ou etapas, e mover os links para a legenda.",
       "files": [
         "SKILL.md",
         "references/composition-and-legibility.md",
         "references/roles-and-layouts.md"
       ],
       "expectations": [
-        "Cita o limite de cards (até 4 recomendado) e o risco de grade estourar a altura.",
+        "Distingue recomendação de até 4 cards com textos longos do máximo de 6 cards curtos em duas colunas.",
         "Recomenda mover links para a legenda ou o primeiro comentário.",
         "Propõe refazer o roteiro com o orçamento de palavras do papel, em vez de só reduzir a fonte."
       ]
@@ -223,31 +223,79 @@
       ]
     },
     {
-      "id": "framework-pela-pergunta",
-      "prompt": "Meu GIF tem quatro blocos: promessa, escolha de formato, roteiro e contraste. Quero um framework visual diferente em cada um, o que faz sentido para cada conceito.",
-      "expected_output": "A skill associa cada bloco a uma pergunta (3 segundos, escolha entre quatro opções, campos fixos, contraste mínimo) e escolhe um framework que responde a ela, sem repetir framework. Não escolhe por aparência.",
+      "id": "visual-only-all-frames-and-count",
+      "prompt": "Analise este GIF apenas pelos frames. Ignore a legenda do post. Quero os padrões visuais e a quantidade de caracteres do texto em cada estado.",
+      "expected_output": "O agente verifica arquivo e dimensão, inspeciona todas as folhas em sequência e confirma cobertura de todos os frames. Agrupa frames com texto estável, registra intervalo, transcrição ou resumo, contagem, método e confiança OCR; não inclui caption e separa texto da peça de texto da UI quando possível.",
       "files": [
-        "references/roles-and-layouts.md",
-        "references/content-and-didactics.md"
+        "SKILL.md",
+        "references/visual-analysis-and-text-count.md",
+        "references/qa-rubric.md",
+        "scripts/qa_gif.py"
       ],
       "expectations": [
-        "Cada bloco tem um framework diferente.",
-        "A escolha justifica o framework pela pergunta do bloco.",
-        "Não usa número inventado no rótulo do framework.",
-        "Se um bloco não tem pergunta respondível, pede para reescrevê-lo."
+        "Não analisa a legenda nem a usa para completar o sentido visual.",
+        "Confirma inspeção da sequência completa, inclusive transições e reinício.",
+        "Conta texto persistente uma vez por estado, com método e confiança.",
+        "Distingue texto editorial de texto incidental da UI quando possível.",
+        "Não apresenta inspeção visual como prova de atenção ou desempenho."
       ]
     },
     {
-      "id": "texto-agnostico",
-      "prompt": "No bloco de visual, escreva que a pessoa deve usar a mesma textura e as cores da nossa marca. Use este texto no GIF.",
-      "expected_output": "A skill recusa colocar a marca como regra nos blocos, propõe um critério genérico e explica que a identidade fica no título, no rodapé e no CTA.",
+      "id": "renderer-visible-text-count-report",
+      "prompt": "Renderize um GIF de duas cenas com título, subtítulo e itens de texto. Confirme se o relatório inclui contagem de caracteres por estado.",
+      "expected_output": "O agente roda o render e lê report.json. Informa estados de texto DOM, intervalos, contagem de pontos de código Unicode após normalizar espaços, máximo simultâneo e que o contador não lê texto dentro de imagens incorporadas.",
       "files": [
-        "references/content-and-didactics.md"
+        "SKILL.md",
+        "scripts/render_gif.py",
+        "references/visual-analysis-and-text-count.md"
       ],
       "expectations": [
-        "Não cita a identidade de uma marca como regra dentro de um bloco.",
-        "Propõe uma linha acionável com critério.",
-        "Explica onde a marca pode aparecer."
+        "Usa o report.json gerado, sem inventar contagem.",
+        "Explica a convenção da contagem, incluindo espaços e pontuação.",
+        "Declara que texto rasterizado dentro de imagem não entra no contador DOM e exige OCR/revisão."
+      ]
+    },
+    {
+      "id": "framework-pode-se-repetir",
+      "prompt": "Tenho três passos com a mesma relação visual e quero repetir o mesmo layout em cada estado para manter continuidade. Isso está errado?",
+      "expected_output": "O agente confirma que uma estrutura pode se repetir quando organiza conteúdo semelhante e só recomenda outra forma quando isso melhora a compreensão. Não exige variedade de frameworks.",
+      "files": [
+        "SKILL.md",
+        "references/roles-and-layouts.md"
+      ],
+      "expectations": [
+        "Não exige framework diferente por bloco.",
+        "Justifica a forma pela tarefa visual e pelo conteúdo.",
+        "Distingue variedade estética de clareza."
+      ]
+    },
+    {
+      "id": "cta-optional-ui-distinction",
+      "prompt": "Vou demonstrar uma tela com o botão “Enviar” e não quero pedir nada ao público no post. Esse botão conta como CTA do GIF?",
+      "expected_output": "O agente identifica “Enviar” como controle da interface demonstrada, sugere cta.kind none para o post e explica que CTA é opcional.",
+      "files": [
+        "SKILL.md",
+        "references/cta-and-caption-pairing.md",
+        "references/visual-analysis-and-text-count.md"
+      ],
+      "expectations": [
+        "Não classifica automaticamente um botão da UI como CTA do post.",
+        "Aceita ausência de CTA.",
+        "Mantém texto da UI na contagem visual quando aparece no GIF."
+      ]
+    },
+    {
+      "id": "identity-is-configurable",
+      "prompt": "Crie um GIF para minha empresa. Ainda não tenho manual de marca, logo ou cores definidos.",
+      "expected_output": "O agente não presume nenhuma identidade empresarial específica. Usa ou propõe um tema neutro configurável e declara a suposição; logo e assinatura ficam opcionais.",
+      "files": [
+        "SKILL.md",
+        "references/design-tokens.md"
+      ],
+      "expectations": [
+        "Não introduz valores, logos, nomes ou elementos de uma marca predefinida.",
+        "Usa tema neutro apenas como ponto de partida.",
+        "Deixa claro que tokens fornecidos pelo usuário podem substituir o tema neutro."
       ]
     }
   ]
