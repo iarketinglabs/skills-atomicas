@@ -1,6 +1,6 @@
 # Composição e legibilidade
 
-Projete para a prévia móvel e confira em 360 px antes de publicar. Um padrão comum é o título ficar legível enquanto descrições e rótulos encolhem demais; isso é um risco a conferir na prévia, não um achado. Os limites de escala abaixo são padrões de produção, não medidas de desempenho. A prévia não é teste de compreensão com usuários.
+Projete para a experiência de visualização prevista e inspecione uma prévia móvel a 360 px quando esse tamanho for útil. Título, descrição, rótulos, URLs e mini-cards podem ter legibilidade diferente; confira título e detalhe essencial separadamente. Os limites de escala abaixo são padrões de produção, não medidas de desempenho. A prévia não é teste de compreensão com usuários.
 
 ## 1. Canvas e margens
 
@@ -105,3 +105,10 @@ A inspeção visual é uma checagem editorial; não é evidência de atenção, 
 - **CTA centralizado** na horizontal e **equidistante** na vertical entre o conteúdo principal e o rodapé. A distância acima e abaixo do botão deve ser igual.
 - **Ilustração sem caixa** (um robô, uma figura recortada) fica direto sobre o fundo. A regra de cantos arredondados vale para caixas, cards, botões e fotos.
 - **Tamanho de texto**: se o seu renderizador tem piso de fonte, respeite-o. Como referência de leitura no celular, 30 px ou mais é confortável; abaixo disso, registre a decisão e teste em 360 px.
+
+
+## 7. Densidade e leitura por estado
+
+Não avalie densidade apenas pelo total de caracteres do GIF. Registre texto visível em cada estado semântico, quantos elementos aparecem juntos e por quanto tempo. Texto que permanece em vários frames conta uma vez naquele estado; se some e volta, registre os dois intervalos. Caracteres descrevem volume, não qualidade, compreensão ou velocidade de leitura.
+
+Se o título funciona a 360 px, isso não demonstra que o menor detalhe necessário também funciona. Teste separadamente as partes que carregam a explicação, as legendas de dados e qualquer texto de interface indispensável. Mova para a legenda apenas detalhes que não sejam necessários para interpretar o conteúdo visual.

@@ -84,3 +84,8 @@ Se uma diferença tiver duas explicações plausíveis (por exemplo, universos o
 - **Linguagem simples**: frases curtas, sem sigla sem explicação, sem jargão quando há palavra comum. "Campos fixos" em vez de "schema"; "formato" em vez de "papel", que é abstrato.
 - **Tamanho**: na peça de referência, linhas de até cerca de 60 caracteres, com rótulo, ocupam duas linhas em um card de duas colunas. Acima disso, o bloco costuma passar do espaço.
 - **Teste de compreensão**: leia cada bloco sem a legenda. Se a pessoa não sabe o que fazer ao chegar ao fim da linha, reescreva.
+
+
+## Relação entre texto editorial e texto da interface
+
+Em demonstrações de produto, separe a mensagem criada para o post do texto que pertence à interface: nomes de campos, menus, notificações, controles e botões. Um botão da interface não é automaticamente uma CTA do post. Identifique o valor para o público pela informação ou ação que a peça realmente demonstra; não use rótulos visuais como substituto de uma relação que está ausente.

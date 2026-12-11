@@ -1,6 +1,6 @@
 # CTA e par GIF + legenda
 
-O GIF e a legenda são um par: o GIF mostra e resume; a legenda explica, dá contexto e pede a ação. CTAs podem aparecer na legenda, no GIF ou nos dois, alinhados ou divergentes; nenhuma combinação foi comprovada como a que converte melhor. Como padrão editorial, escolha uma ação principal e confira se ação, destino e recompensa são coerentes.
+Quando ambos fazem parte do pedido, o GIF mostra e resume; a legenda pode explicar, dar contexto e pedir uma ação. A CTA é opcional e pode aparecer na legenda, no GIF ou nos dois. Nenhuma combinação foi comprovada como a que converte melhor. Se houver CTA, confira se ação, destino e recompensa são coerentes.
 
 ## 1. Tipos de CTA (`cta.kind`)
 
@@ -55,4 +55,4 @@ O render gera `alt-text.txt` a partir dos títulos e rótulos do roteiro. Revise
 
 ## 5. Quando não há CTA
 
-Peça de humor, frase de efeito ou opinião pode ficar sem CTA (`kind: none`). Ainda assim, a legenda deve ter uma pergunta ou um convite leve, se o objetivo for conversa. A ausência de CTA é uma escolha, não um esquecimento.
+Qualquer peça pode ficar sem CTA (`kind: none`) quando não houver uma ação adequada. Um botão ou rótulo dentro de uma interface demonstrada é conteúdo da UI, não necessariamente CTA do post. Uma pergunta na legenda é opcional e depende do objetivo editorial.

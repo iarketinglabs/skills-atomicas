@@ -69,6 +69,49 @@ def launch_browser(p):
     raise RuntimeError("; ".join(errors))
 
 
+VISIBLE_TEXT_JS = r"""() => {
+  const frame = document.getElementById('frame');
+  const walker = document.createTreeWalker(frame, NodeFilter.SHOW_TEXT);
+  const parts = [];
+  let node;
+  while ((node = walker.nextNode())) {
+    const parent = node.parentElement;
+    if (!parent) continue;
+    let visible = true;
+    let effectiveOpacity = 1;
+    for (let el = parent; el && el !== frame.parentElement; el = el.parentElement) {
+      const style = getComputedStyle(el);
+      const opacity = Number(style.opacity);
+      effectiveOpacity *= Number.isFinite(opacity) ? opacity : 1;
+      if (el.hidden || style.display === 'none' || style.visibility !== 'visible') {
+        visible = false;
+        break;
+      }
+    }
+    if (!visible || effectiveOpacity <= 0.01) continue;
+    const range = document.createRange();
+    range.selectNodeContents(node);
+    const box = range.getBoundingClientRect();
+    if (box.width === 0 || box.height === 0) continue;
+    let group = parent;
+    for (let el = parent; el && el !== frame; el = el.parentElement) {
+      const display = getComputedStyle(el).display;
+      if (['block', 'flex', 'grid', 'flow-root', 'list-item', 'table'].includes(display)) {
+        group = el;
+        break;
+      }
+    }
+    const value = node.textContent || '';
+    if (!value) continue;
+    const previous = parts[parts.length - 1];
+    if (previous && previous.group === group) previous.text += value;
+    else parts.push({group, text: value});
+  }
+  const text = parts.map((part) => part.text).join(' ').replace(/\s+/g, ' ').trim();
+  return {text, characters: Array.from(text).length};
+}"""
+
+
 def render(spec_path: Path, out_dir: Path, force: bool) -> int:
     try:
         from PIL import Image
@@ -105,6 +148,9 @@ def render(spec_path: Path, out_dir: Path, force: bool) -> int:
 
     frames: list[list] = []  # [hash, imagem RGB, duração ms]
     audits: list[dict] = []
+    visible_text_states: list[dict] = []
+    sampled_frame_index = 0
+    timeline_offset_ms = 0
     try:
         with sync_playwright() as p:
             try:
@@ -120,6 +166,7 @@ def render(spec_path: Path, out_dir: Path, force: bool) -> int:
                 page.evaluate("document.fonts.ready.then(() => true)")
 
                 duration = int(scene["duration_ms"])
+                scene_offset_ms = timeline_offset_ms
                 page.evaluate("t => window.setT(t)", duration)
                 issues = page.evaluate(AUDIT_JS, SAFE_PAD)
                 audits.append({
@@ -132,15 +179,39 @@ def render(spec_path: Path, out_dir: Path, force: bool) -> int:
                 times = sorted(set(range(0, duration, step)) | set(scene["key_times"]))
                 for n, t in enumerate(times):
                     page.evaluate("t => window.setT(t)", t)
+                    nxt = times[n + 1] if n + 1 < len(times) else duration
+                    length = nxt - t
+                    state = page.evaluate(VISIBLE_TEXT_JS)
+                    global_start = scene_offset_ms + t
+                    global_end = scene_offset_ms + nxt
+                    if (visible_text_states
+                            and visible_text_states[-1]["scene_index"] == scene["index"]
+                            and visible_text_states[-1]["text"] == state["text"]):
+                        visible_text_states[-1]["scene_end_ms"] = nxt
+                        visible_text_states[-1]["end_ms"] = global_end
+                        visible_text_states[-1]["sampled_frame_end"] = sampled_frame_index + 1
+                    else:
+                        visible_text_states.append({
+                            "scene_index": scene["index"],
+                            "sampled_frame_start": sampled_frame_index + 1,
+                            "sampled_frame_end": sampled_frame_index + 1,
+                            "scene_start_ms": t,
+                            "scene_end_ms": nxt,
+                            "start_ms": global_start,
+                            "end_ms": global_end,
+                            "text": state["text"],
+                            "characters": state["characters"],
+                            "method": "DOM renderizado; pontos de código Unicode após normalizar espaços; inclui texto com opacidade efetiva acima de 1%; sem OCR",
+                        })
+                    sampled_frame_index += 1
                     shot = page.locator("#frame").screenshot(type="png")
                     img = Image.open(io.BytesIO(shot)).convert("RGB")
                     key = hashlib.blake2b(img.tobytes(), digest_size=16).digest()
-                    nxt = times[n + 1] if n + 1 < len(times) else duration
-                    length = nxt - t
                     if frames and frames[-1][0] == key:
                         frames[-1][2] += length
                     else:
                         frames.append([key, img, length])
+                timeline_offset_ms += duration
             browser.close()
     finally:
         shutil.rmtree(work, ignore_errors=True)
@@ -182,12 +253,17 @@ def render(spec_path: Path, out_dir: Path, force: bool) -> int:
         "duration_ms": total_ms,
         "dimensions": [width, height],
         "scenes": audits,
+        "visible_text_states": visible_text_states,
+        "visible_chars_max": max((state["characters"] for state in visible_text_states), default=0),
+        "text_count_scope": "O contador cobre texto DOM visível com opacidade efetiva acima de 1%, inclusive fades. Texto em canvas, screenshot, vídeo, imagem ou ilustração não é contado; confira com OCR e inspeção visual. A presença contada não garante legibilidade.",
+        "text_count_convention": "Unicode code points; espaços consecutivos normalizados; espaços entre palavras e pontuação incluídos.",
         "lint": [{"level": f.level, "code": f.code, "message": f.message} for f in findings],
         "alt_text": alt,
     }
     (out_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     print(f"gif: {gif_path}")
+    print(f"texto visível: máximo de {report['visible_chars_max']} caracteres; {len(visible_text_states)} estados textuais")
     print(f"tamanho: {size / 1024:.0f} KB (limite {MAX_GIF_BYTES // 1024 // 1024} MB) | quadros: {len(frames)} | duração: {total_ms / 1000:.1f}s")
     for audit in audits:
         for issue in audit["issues"]:
