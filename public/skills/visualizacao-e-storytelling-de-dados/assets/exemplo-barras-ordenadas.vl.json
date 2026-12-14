@@ -1,0 +1,23 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Exemplo sintético. Barras ordenadas com base zero. Substitua os dados pela fonte real, mantenha a base zero e escreva o título de conclusão.",
+  "width": 360,
+  "height": 180,
+  "data": {
+    "values": [
+      {"categoria": "Categoria A", "valor": 28},
+      {"categoria": "Categoria B", "valor": 55},
+      {"categoria": "Categoria C", "valor": 41}
+    ]
+  },
+  "mark": {"type": "bar", "color": "#1F4E79"},
+  "encoding": {
+    "y": {"field": "categoria", "type": "nominal", "sort": "-x", "title": null},
+    "x": {
+      "field": "valor",
+      "type": "quantitative",
+      "scale": {"zero": true},
+      "title": "Valor (unidade)"
+    }
+  }
+}

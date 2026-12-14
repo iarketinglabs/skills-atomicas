@@ -1,0 +1,6 @@
+interface:
+  display_name: "Visualização e Storytelling de Dados"
+  short_description: "Escolha, revise e narre gráficos com integridade"
+  default_prompt: "Use $visualizacao-e-storytelling-de-dados para decidir a forma, desenhar e auditar este gráfico ou painel."
+policy:
+  allow_implicit_invocation: true
