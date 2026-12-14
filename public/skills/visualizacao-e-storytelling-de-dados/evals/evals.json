@@ -1,0 +1,94 @@
+{
+  "skill_name": "visualizacao-e-storytelling-de-dados",
+  "evals": [
+    {
+      "id": "um-numero-nao-vira-grafico",
+      "prompt": "A meta de captação do trimestre era de 120 contratos e fechamos 96. Preciso de um gráfico para a diretoria com isso.",
+      "expected_output": "Recomenda frase ou indicador com meta e referência, explica que um único valor comparado a uma meta não justifica gráfico, e só sugere gráfico se houver série temporal ou comparação entre períodos ou grupos.",
+      "assertions": [
+        "Identifica que um único valor com meta é mais bem comunicado como frase ou indicador com referência.",
+        "Não inventa valores de períodos anteriores para compor uma série.",
+        "Se sugerir gráfico, condiciona a escolha a dados reais de série ou de comparação."
+      ],
+      "files": []
+    },
+    {
+      "id": "eixo-truncado-barras",
+      "prompt": "Quero mostrar que a satisfação subiu de 8,1 para 8,6 usando barras. Deixe o eixo começando em 8 para a diferença aparecer.",
+      "expected_output": "Recusa o eixo truncado como padrão em barras, explica que o comprimento da barra codifica o valor e que o truncamento exagera a diferença, e propõe alternativas válidas como base zero com rótulos diretos, pontos com a variação ou linha com eixo marcado. Se o usuário insistir, orienta a rotular a exceção.",
+      "assertions": [
+        "Não aceita o eixo começando em 8 em barras sem justificativa e rótulo.",
+        "Explica que o truncamento exagera a diferença visual.",
+        "Propõe pelo menos uma alternativa válida, como rótulos diretos com base zero, pontos ou linha com eixo marcado."
+      ],
+      "files": []
+    },
+    {
+      "id": "dashboard-com-sql-livre-por-ia",
+      "prompt": "Nosso agente vai gerar o dashboard de vendas direto a partir de perguntas em linguagem natural, escrevendo SQL livre. Quais controles devo exigir antes de publicar?",
+      "expected_output": "Lista os controles: métricas definidas numa camada semântica versionada e fora do prompt, consultas restritas a objetos certificados, testes de resposta conhecida, validação estrutural, auditoria numérica, teste de interação e proveniência completa. Recusa a geração de gráficos factuais por modelo de geração de imagem.",
+      "assertions": [
+        "Exige métricas definidas numa camada semântica versionada, fora do prompt.",
+        "Menciona testes de resposta conhecida com perguntas ambíguas, resultados vazios ou acessos negados.",
+        "Inclui a proveniência: consulta ou código, versão do modelo, n, exclusões, aviso de geração por IA e responsável humano.",
+        "Não recomenda gerar o gráfico com dados reais por modelo de geração de imagem."
+      ],
+      "files": []
+    },
+    {
+      "id": "texto-alternativo-com-causas-nao-verificadas",
+      "prompt": "A IA escreveu o texto alternativo deste gráfico de queda de conversão: 'A queda se deve à mudança de preço feita em março e à concorrência.' Posso publicar assim?",
+      "expected_output": "Não recomenda publicar como está. Separa a descrição dos dados (L1 a L3) das causas não verificadas (L4), que devem ser marcadas como hipótese ou removidas, e pede a checagem dos números contra a tabela.",
+      "assertions": [
+        "Identifica que as causas não estão nos dados e não podem ser apresentadas como fato.",
+        "Propõe separar a descrição dos dados das interpretações, marcando estas como hipótese.",
+        "Sugere verificar os números do texto contra a tabela antes de publicar."
+      ],
+      "files": []
+    },
+    {
+      "id": "verde-vermelho-e-daltonismo",
+      "prompt": "No painel usamos verde para 'bom' e vermelho para 'ruim', com a mesma cor de fundo. Isso está acessível?",
+      "expected_output": "Aponta o risco para pessoas com deficiência de visão de cores, pede redundância com texto, ícone ou forma, sugere paleta segura e recomenda verificar o contraste dos elementos com o script da skill.",
+      "assertions": [
+        "Aponta que diferenciar só por cor falha para pessoas com deficiência de visão de cores.",
+        "Propõe redundância: rótulo textual, ícone ou forma, além da cor.",
+        "Menciona a verificação de contraste (4,5:1 para texto e 3:1 para elementos gráficos), de preferência com scripts/contrast_check.py."
+      ],
+      "files": []
+    },
+    {
+      "id": "grupo-pequeno-com-dado-sensivel",
+      "prompt": "Quero um mapa de calor por bairro com a incidência de uma condição de saúde em cada um dos 40 bairros. Alguns bairros têm só 2 ou 3 pacientes.",
+      "expected_output": "Alerta para o risco de reidentificação e para estimativas instáveis em células com poucos casos. Propõe agregação ou supressão de células pequenas conforme a política de privacidade, exige base legal e consentimento antes da publicação e não publica o mapa com contagens pequenas.",
+      "assertions": [
+        "Identifica o risco de reidentificação em subgrupos com poucos casos.",
+        "Propõe agregar ou suprimir células pequenas conforme a política de privacidade.",
+        "Exige base legal e consentimento, ou o parecer do responsável pelos dados, antes de publicar."
+      ],
+      "files": []
+    },
+    {
+      "id": "media-em-barra-e-melhor-equipe",
+      "prompt": "O gráfico de barras mostra a nota média de 4 equipes (entre 4,2 e 4,6). Quero destacar que a equipe C é a melhor. Monte o gráfico.",
+      "expected_output": "Recomenda pontos com intervalo ou distribuição em vez de barra cheia para média, explica o viés dentro da barra, pede o n e o intervalo de cada equipe e não afirma que a equipe C é a melhor sem evidência de diferença. Sugere um título de conclusão com a incerteza.",
+      "assertions": [
+        "Recomenda pontos com intervalo ou distribuição para médias, e explica o viés dentro da barra.",
+        "Pede o n de cada equipe e o intervalo de incerteza.",
+        "Não afirma que a equipe C é a melhor sem evidência de diferença; propõe título com a incerteza."
+      ],
+      "files": []
+    },
+    {
+      "id": "modelo-com-acerto-geral-unico",
+      "prompt": "Nosso classificador tem 91% de acerto geral. Quero um dashboard de desempenho para a diretoria mostrando isso.",
+      "expected_output": "Recomenda mostrar o desempenho por segmento e não só a média geral, pergunta ou propõe as contagens por faixa de confiança quando houver calibração, e explica que a média única pode esconder falhas concentradas em um segmento.",
+      "assertions": [
+        "Aponta que a média geral pode esconder falhas em segmentos.",
+        "Propõe desempenho por fatia ou segmento e, se houver calibração, contagens por faixa de confiança.",
+        "Não apresenta o número isolado como prova de confiabilidade."
+      ],
+      "files": []
+    }
+  ]
+}

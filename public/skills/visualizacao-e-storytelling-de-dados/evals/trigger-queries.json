@@ -1,0 +1,30 @@
+{
+  "skill_name": "visualizacao-e-storytelling-de-dados",
+  "should_trigger": [
+    "Preciso decidir se estes resultados de vendas viram gráfico ou só uma frase no relatório para a diretoria",
+    "Monta um dashboard com os indicadores de conversão do funil para a reunião semanal",
+    "Revisa esse gráfico de barras: o eixo começa em 80 e o título não diz nada",
+    "Escreve o texto alternativo deste gráfico de linhas para acessibilidade",
+    "Essas cores verde e vermelho do painel funcionam para quem tem daltonismo?",
+    "Tenho 12 meses de dados de atendimento numa planilha, qual gráfico mostra melhor a tendência?",
+    "Quero contar a história dos dados de retenção em cinco slides, cada um com um gráfico",
+    "A IA gerou uma legenda para esse gráfico; confira se os números batem com a tabela",
+    "Como mostro a incerteza da previsão de receita num gráfico para a diretoria?",
+    "Avalie o painel de monitoramento do nosso agente de atendimento: quais métricas devem aparecer?",
+    "Transforma esta tabela de resultados por região num infográfico de dados claro para o relatório",
+    "Este mapa coroplético por cidade parece enganoso, dá para melhorar?"
+  ],
+  "should_not_trigger": [
+    "Cria um logo para a minha marca de café",
+    "Extrai a tabela de vendas deste PDF para uma planilha",
+    "Calcule o intervalo de confiança de uma regressão logística neste dataset, só o número",
+    "Escreva um post para LinkedIn sobre produtividade",
+    "Faça uma apresentação institucional com a história da empresa, sem nenhum dado",
+    "Corrija a consulta SQL que soma o faturamento duplicado",
+    "Crie um GIF animado para LinkedIn com cinco passos",
+    "Resuma este contrato de prestação de serviços",
+    "Escreva um prompt para gerar uma imagem de paisagem",
+    "Como instalo o pandas no meu computador?",
+    "Faça o design de um cartão de visita com a paleta da marca"
+  ]
+}
