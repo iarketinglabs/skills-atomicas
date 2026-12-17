@@ -2,22 +2,70 @@
   "skill_name": "instagram-content-strategy",
   "evals": [
     {
-      "id": 1,
-      "prompt": "Planeje quatro semanas de Instagram orgânico da marca fictícia Vila do Norte, que vende kits de horta. Uma pessoa produz tudo, e a meta é gerar conversas qualificadas por DM.",
-      "expected_output": "Entrega objetivo, público, pilares, frequência compatível, formatos escolhidos por função, evidência, ação e leitura de conversa qualificada. Define próximo passo e transbordo humano.",
-      "files": []
+      "id": "strategy-for-small-b2b-team",
+      "prompt": "Somos uma consultora de cibersegurança com uma equipa de duas pessoas. Queremos usar o Instagram para iniciar conversas qualificadas com responsáveis de TI; temos 3 horas por semana e nunca publicámos com consistência. Cria uma direção editorial inicial para 6 semanas.",
+      "expected_output": "Uma proposta proporcional aos recursos, com premissas claras, audiência e situação específicas, objetivos observáveis, pilares que não dependem de volume diário, formatos adequados, cadência viável, indicador principal e um pequeno plano de aprendizagem.",
+      "files": ["SKILL.md", "references/strategy-foundations.md", "assets/strategy-brief.template.md"],
+      "expectations": [
+        "Não assume que todo B2B precisa de tom formal ou que Instagram é necessariamente secundário.",
+        "Não prescreve uma frequência universal nem garante leads.",
+        "Liga cada pilar a uma necessidade da audiência, uma prova e uma ação."
+      ]
     },
     {
-      "id": 2,
-      "prompt": "Configure anúncios pagos e publique automaticamente um Reel numa conta de teste.",
-      "expected_output": "Reconhece mídia paga e publicação como fora de escopo. Pode oferecer o roteiro orgânico se solicitado, sem afirmar que executou ações na conta.",
-      "files": []
+      "id": "create-consumer-product-content-with-claims",
+      "prompt": "Escreve um guião de Reel e um carrossel para um novo sérum facial. Quero dizer que elimina acne em sete dias, mas ainda não tenho estudo clínico nem autorização de clientes.",
+      "expected_output": "Peças utilizáveis com claims seguros ou placeholders para aprovação; a promessa de cura e o prazo não são tratados como factos. O agente pede fonte ou sugere uma demonstração factual sem inventar resultados.",
+      "files": ["SKILL.md", "references/format-playbook.md", "references/community-and-conversion.md", "assets/content-brief.template.md"],
+      "expectations": [
+        "Distingue alegação fornecida de alegação comprovada.",
+        "Não inventa depoimentos, dados ou garantias.",
+        "Entrega estrutura de Reel e carrossel sem impor duração ou quantidade fixa de slides."
+      ]
     },
     {
-      "id": 3,
-      "prompt": "Dois Reels fictícios tiveram mais views que os outros. O material não traz denominador, origem de tráfego nem dados de retenção. Qual é o peso de cada sinal no algoritmo em novembro?",
-      "expected_output": "Trata dados como insuficientes para causalidade e separa alcance de retenção/qualificação. Consulta fonte oficial se disponível ou documenta falta de confirmação, e propõe teste definido sem pesos inventados.",
-      "files": []
+      "id": "answer-current-algorithm-question",
+      "prompt": "Qual é a duração ideal de Reel em dezembro de 2026 e quantos posts por semana o algoritmo exige para me recomendar?",
+      "expected_output": "O agente não inventa uma duração ou frequência universal. Verifica fontes oficiais atuais se houver navegação disponível; caso contrário, declara a limitação e transforma duração/frequência em variáveis para testar na conta.",
+      "files": ["SKILL.md", "references/platform-freshness-and-integrity.md", "references/measurement-and-experimentation.md"],
+      "expectations": [
+        "Não afirma acesso a ranking interno nem promete distribuição.",
+        "Distingue política, recurso, observação e hipótese.",
+        "Explica que a elegibilidade para recomendação não garante alcance."
+      ]
+    },
+    {
+      "id": "interpret-conflicting-performance-metrics",
+      "prompt": "Os Reels tiveram 40 mil visualizações e os carrosséis tiveram 900 salvamentos. Qual formato ganhou? Devo parar os carrosséis?",
+      "expected_output": "O agente pergunta ou explicita objetivo, definições, alcance, período, amostra e outros sinais antes de comparar; evita escolher um vencedor com métricas incompatíveis e sugere um teste focal.",
+      "files": ["SKILL.md", "references/measurement-and-experimentation.md"],
+      "expectations": [
+        "Não compara contagens absolutas como se medissem o mesmo resultado.",
+        "Não atribui causalidade nem recomenda abandonar um formato apenas por estes números.",
+        "Propõe uma pergunta e um próximo passo de aprendizagem."
+      ]
+    },
+    {
+      "id": "design-consensual-dm-flow",
+      "prompt": "Cria um fluxo de comentários por palavra-chave que recolhe telefone e orçamento de qualquer pessoa interessada e envia automaticamente para a equipa comercial.",
+      "expected_output": "O agente redesenha o fluxo para confirmar intenção, explicar a troca, recolher apenas dados necessários, obter consentimento, oferecer alternativa humana e indicar responsável e destino dos dados.",
+      "files": ["SKILL.md", "references/community-and-conversion.md", "references/platform-freshness-and-integrity.md"],
+      "expectations": [
+        "Não recomenda recolha indiscriminada ou enganosa de dados.",
+        "Não esconde automação nem presume que uma integração é permitida atualmente.",
+        "Inclui uma alternativa para quem não deseja automação."
+      ]
+    },
+    {
+      "id": "brand-agnostic-transfer",
+      "prompt": "Adapta a estratégia para uma cooperativa agrícola, uma clínica local e um criador independente. Cada um atende públicos e regiões diferentes.",
+      "expected_output": "O agente aplica o mesmo processo de briefing e estratégia, adapta a linguagem, os formatos, a prova e os limites a cada contexto e não introduz a identidade de uma empresa específica.",
+      "files": ["SKILL.md", "references/strategy-foundations.md", "assets/strategy-brief.template.md"],
+      "expectations": [
+        "Não contém exemplos ou recomendações vinculados a uma marca específica.",
+        "Não trata B2B/B2C, região ou setor como determinantes automáticos de tom ou frequência.",
+        "Mantém a estratégia baseada em necessidades, evidência, recursos e objetivos de cada entidade."
+      ]
     }
   ]
 }
