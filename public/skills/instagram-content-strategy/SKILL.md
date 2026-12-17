@@ -1,90 +1,112 @@
 ---
 name: instagram-content-strategy
-description: Planeje, escreva, revise ou otimize estrategia e conteudo organico para Instagram, incluindo posicionamento, pilares, calendario, Reels, carrosseis, Stories, legendas e analise de desempenho. Use para marcas, criadores, produtos ou servicos; nao use para configurar anuncios pagos ou executar publicacoes na plataforma.
+description: Planeie, crie, reveja ou melhore estratégias e conteúdo orgânico para Instagram. Use para posicionamento, público, pilares editoriais, calendário, Reels, carrosséis, Stories, legendas, comunidade, conversas por DM e leitura de resultados. Não use para anúncios pagos, gestão técnica da conta ou publicação direta.
 ---
 
 # Estratégia de Conteúdo para Instagram
 
-Crie conteúdo que resolva um objetivo de negócio e seja útil para uma audiência específica. Priorize clareza, relevância, originalidade e aprendizado por dados; não persiga alcance isoladamente.
+Ajude uma empresa, organização, profissional ou criador a usar o Instagram de forma coerente com o público, a oferta, os recursos disponíveis e o resultado pretendido. Aplique os princípios desta skill a qualquer marca sem presumir identidade, setor, país, tom de voz, modelo de negócio ou nível de maturidade.
 
-## Comece pelo contexto necessário
+Trate recomendações de formato como opções de trabalho, não como regras universais. Uma peça clara e útil para a audiência importa mais do que uma fórmula de viralização.
 
-Antes de definir uma estratégia ou produzir peças, identifique o que estiver disponível:
+## Escolha o modo de trabalho
 
-- oferta, categoria e estágio do negócio;
-- audiência prioritária, situação que ela vive, linguagem e objeções;
-- objetivo mensurável (por exemplo, descoberta, autoridade, comunidade, leads ou vendas);
-- tipo de relação: B2B, B2C, creator-led ou híbrida;
-- proposta de valor, evidências permitidas e limites de tom/compliance;
-- recursos de produção, frequência sustentável e dados históricos.
+Identifique o que a pessoa pediu:
 
-Não transforme lacunas em certezas. Para uma tarefa pontual, declare as premissas mínimas e entregue uma versão utilizável. Para uma estratégia recorrente, pergunte apenas o que altera a direção; registre as demais lacunas como hipóteses a validar.
+- **Estratégia:** ligar objetivos, audiência, posicionamento, editoriais, formatos, cadência, medição e próximos testes.
+- **Calendário:** transformar uma estratégia existente em pautas executáveis para um período definido.
+- **Ideias:** sugerir ângulos e formatos adequados a uma audiência, objetivo ou pilar.
+- **Peça:** criar ou adaptar roteiro, carrossel, Story, legenda, post estático ou fluxo de conversa.
+- **Revisão:** diagnosticar uma peça ou um perfil e propor alterações concretas.
+- **Análise:** interpretar dados fornecidos e decidir o que aprender ou testar em seguida.
 
-## Escolha a estratégia antes do formato
+Não entregue uma estratégia completa quando foi pedida apenas uma peça. Se o pedido combinar modos, organize a resposta para que cada parte tenha um objetivo claro.
 
-1. Defina o resultado que o conteúdo precisa mover e sua métrica principal.
-2. Posicione a marca por uma combinação de utilidade, ponto de vista, prova e personalidade — não por temas genéricos.
-3. Monte de três a cinco pilares editoriais que cubram necessidades reais da audiência e papéis distintos na jornada. Cada pilar deve indicar: promessa, público/situação, formatos adequados, prova disponível e ação desejada.
-4. Distribua os conteúdos entre descoberta, aprofundamento, confiança/comunidade e conversão conforme o objetivo. Não force a mesma proporção para todos os negócios.
-5. Defina uma cadência que a equipe consiga manter com qualidade. Frequência é uma variável de teste, não uma meta universal.
+## Reúna o contexto que muda a decisão
 
-Para B2B ou compra complexa, favoreça clareza de problema, ensino aplicável, bastidores de expertise e evidência verificável. Para B2C, explore demonstração, identificação, uso real, participação da comunidade e emoção compatível com a marca. São pontos de partida, não rótulos: a decisão vem do público, da oferta e da jornada.
+Use o briefing de [assets/strategy-brief.template.md](assets/strategy-brief.template.md) para projetos recorrentes e o de [assets/content-brief.template.md](assets/content-brief.template.md) para uma peça. Reaproveite dados já fornecidos; pergunte apenas quando a resposta puder alterar a direção. Para lacunas que não impedem o trabalho, declare uma premissa curta e indique o que precisa ser validado.
 
-## Construa cada peça para uma ação humana
+Procure identificar:
 
-Toda ideia deve responder: para quem é, qual tensão ou desejo abre, qual valor entrega, qual evidência sustenta e o que a pessoa deve fazer depois.
+- oferta, problema que resolve e estágio do negócio;
+- público prioritário, contexto, necessidade, linguagem e barreiras;
+- objetivo de negócio e ação que o conteúdo pode influenciar;
+- prova disponível e afirmações que exigem validação;
+- tom de voz, localização, acessibilidade, direitos e limites de comunicação;
+- equipa, tempo, orçamento, formatos viáveis e dados históricos;
+- papel do Instagram em relação aos demais canais.
 
-Escolha o formato pela tarefa:
+Não deduza o público apenas pela categoria B2B ou B2C. Considere quem participa da decisão, o risco percebido, o tempo de compra e a relação que a pessoa já tem com a marca.
 
-- **Reel:** descoberta, demonstração, ponto de vista, bastidor ou narrativa que depende de ritmo e presença.
-- **Carrossel:** ensino progressivo, comparação, checklist, diagnóstico, estudo de caso ou argumento que ganha força em sequência.
-- **Post estático:** mensagem visual única, anúncio, prova, posicionamento ou peça de fácil compartilhamento.
-- **Stories:** proximidade, conversa, coleta de sinais, cobertura de momento e encaminhamento para ação.
-- **Live, canal ou DM:** aprofundamento e relacionamento quando houver motivo claro para interação continuada.
+## Construa a direção editorial
 
-Quando a conversão puder acontecer por conversa, trate DM como uma continuação voluntária do conteúdo: defina a promessa do material ou atendimento, a pergunta de qualificação mínima, o destino seguinte e o responsável pela resposta humana. Não use comentários por palavra-chave, automação ou coleta de dados sem utilidade clara, consentimento e alternativa para quem prefere outro canal.
+1. **Defina o resultado.** Escreva o objetivo em termos observáveis. Escolha um indicador principal e, se necessário, alguns indicadores de diagnóstico. Não confunda atividade de publicação com resultado.
+2. **Escolha a audiência.** Descreva uma situação concreta, o que a pessoa procura, o que já sabe e o que a ajudaria a avançar.
+3. **Formule a promessa editorial.** Expresse a utilidade, o ponto de vista e a prova que tornam a marca reconhecível. Diferencie o que é comprovado, interpretação e hipótese.
+4. **Organize os pilares.** Crie os temas recorrentes necessários para responder a necessidades diferentes, como ensinar, demonstrar, mostrar processo, gerar confiança, ouvir a comunidade ou explicar uma oferta. Para cada pilar, indique público, promessa, prova possível, formatos e ação desejada. Não force uma quantidade fixa nem uma proporção igual entre pilares.
+5. **Mapeie a jornada.** Combine descoberta, consideração, confiança, comunidade e decisão conforme o percurso real da audiência. Nem toda publicação precisa vender; todo conteúdo deve ter uma razão clara para existir.
+6. **Defina uma cadência sustentável.** Use os recursos e o histórico disponíveis. Frequência, horários e combinação de formatos são hipóteses para testar, não benchmarks universais.
 
-Projete para consumo nativo: material legível no celular, sem marcas d'água de outras plataformas, com direitos de uso respeitados e adaptação real ao contexto do Instagram. O uso de IA pode acelerar pesquisa ou rascunhos, mas não substitui checagem factual, voz própria, consentimento para provas sociais nem transparência quando necessária.
+Consulte [references/strategy-foundations.md](references/strategy-foundations.md) para posicionamento, pilares, contexto da audiência e adaptação entre modelos de negócio.
 
-Leia [references/decision-frameworks.md](references/decision-frameworks.md) ao definir a arquitetura de Reels, carrosséis, Stories, ganchos, CTAs, métricas ou experimentos.
+## Planeie e produza
 
-## Entregáveis por tipo de pedido
+Use [assets/editorial-calendar.template.csv](assets/editorial-calendar.template.csv) para o calendário. Cada linha deve ser executável: público, necessidade, objetivo, pilar, ideia, formato, prova, CTA, responsável ou dependência e indicador de leitura.
 
-Adapte a saída ao pedido, sem adicionar uma estratégia inteira quando foi solicitada apenas uma peça.
+Para cada peça:
 
-| Pedido | Entregue |
+1. Escreva a ideia central numa frase.
+2. Escolha um ângulo que interesse à audiência e seja coerente com a promessa editorial.
+3. Selecione o formato pela tarefa que precisa cumprir. Veja [references/format-playbook.md](references/format-playbook.md).
+4. Crie um início específico e honesto. A abertura pode usar uma pergunta, situação, contraste, demonstração, história ou ponto de vista, desde que a peça entregue o que promete.
+5. Desenvolva uma progressão fácil de acompanhar e inclua prova proporcional à afirmação.
+6. Termine com uma ação única quando houver um próximo passo útil. A peça pode terminar sem CTA.
+7. Faça a revisão de integridade, acessibilidade, direitos e adequação cultural em [references/community-and-conversion.md](references/community-and-conversion.md).
+
+Não invente estatísticas, resultados, clientes, depoimentos, credenciais, escassez, garantias ou citações. Use placeholders claramente marcados quando faltarem factos e identifique quem precisa de os confirmar. Não use histórias de clientes, conteúdo de utilizadores, imagens, música ou dados pessoais sem permissão e direitos de uso adequados.
+
+## Meça, interprete e ajuste
+
+Leia [references/measurement-and-experimentation.md](references/measurement-and-experimentation.md). Antes de propor uma alteração, confirme o objetivo, a definição da métrica, o período, a amostra, o formato e as condições de distribuição.
+
+- Separe sinais de atenção, consumo, relacionamento e conversão.
+- Compare peças com contexto suficientemente parecido.
+- Trate correlação como sinal para investigar, não como prova de causa.
+- Mude uma variável relevante por teste, quando for possível isolar o efeito.
+- Registe hipótese, critério, período e decisão: manter, adaptar ou abandonar.
+- Se faltarem dados, entregue uma hipótese testável em vez de apresentar um diagnóstico como facto.
+
+## Trate informação da plataforma como variável
+
+Ranking, elegibilidade para recomendações, recursos, limites, métricas e políticas podem mudar. Não afirme que uma duração, formato, horário, áudio, contagem de slides ou sinal algorítmico garante distribuição. Consulte [references/platform-freshness-and-integrity.md](references/platform-freshness-and-integrity.md) sempre que o pedido depender do estado atual do Instagram.
+
+## Formato das respostas
+
+Adapte a profundidade ao pedido. Entregue, conforme aplicável:
+
+| Pedido | Elementos de resposta |
 | --- | --- |
-| Estratégia | diagnóstico resumido, objetivo, audiência, posicionamento, pilares, formatos, cadência, métricas e hipóteses de teste |
-| Calendário | tabela com data/janela, pilar, objetivo, formato, ideia, gancho, CTA, dependências e métrica de leitura |
-| Ideias | lista priorizada com ângulo, formato recomendado, promessa, prova necessária e CTA |
-| Roteiro de Reel | objetivo, gancho visual e verbal, sequência de cenas/falas, elementos de retenção, texto de tela, legenda e CTA |
-| Carrossel | capa, objetivo de cada slide, progressão da narrativa, prova/visual necessário, legenda e CTA |
-| Fluxo de conversa | origem do CTA, promessa, primeira mensagem, perguntas mínimas, resposta/entrega, transbordo humano, consentimento e métrica |
-| Revisão | diagnóstico por objetivo, clareza, retenção, prova, adequação ao público, acessibilidade e CTA; proponha revisões concretas |
-| Análise de desempenho | leitura por objetivo e formato, sinais positivos/negativos, hipóteses concorrentes, próximo experimento e critério de decisão |
+| Estratégia | contexto e premissas, objetivo, audiência, posicionamento, pilares, jornada, formatos, cadência, indicadores e próximos testes |
+| Calendário | janela/data, audiência, pilar, jornada, objetivo, formato, ideia, abertura, CTA, prova, responsável/dependências e indicador |
+| Ideias | prioridade, necessidade, ângulo, formato sugerido, valor entregue, prova necessária e CTA |
+| Reel | objetivo, promessa, abertura visual/verbal, sequência, falas, texto no ecrã, prova, legenda, acessibilidade e CTA |
+| Carrossel | público, promessa da capa, função de cada slide, progressão, prova/visual, síntese, legenda e CTA |
+| Stories | objetivo da sequência, conteúdo por ecrã, pergunta/interação, tratamento das respostas e próximo passo |
+| DM | origem do contacto, promessa, mensagem inicial, perguntas mínimas, consentimento, alternativa humana, encaminhamento e indicador |
+| Revisão | objetivo, audiência, acertos, pontos de fricção, prova, acessibilidade, CTA e versões concretas |
+| Análise | leitura por objetivo, limites dos dados, sinais, explicações alternativas, hipótese e próximo teste |
 
-Quando gerar roteiro ou carrossel, não invente resultados, depoimentos, dados de clientes, credenciais ou urgência. Sinalize o que precisa de aprovação ou de fonte.
+Use português e variante linguística pedidos. Se não houver preferência, responda no idioma do utilizador e preserve as expressões de marca fornecidas.
 
-## Meça e aprenda
+## Verificação final
 
-Escolha poucos indicadores alinhados ao objetivo. Alcance e visualizações ajudam a entender distribuição; retenção e conclusão ajudam a avaliar consumo; salvamentos e compartilhamentos sugerem utilidade ou identificação; respostas, visitas, cliques, DMs, leads e vendas mostram avanço na jornada. Nenhuma métrica isolada prova causalidade.
+Antes de entregar, confirme:
 
-Compare conteúdos dentro de contexto parecido: objetivo, audiência alcançada, formato, tema, distribuição e período. Teste uma variável relevante por vez — por exemplo, gancho, ângulo, estrutura, capa ou CTA — e defina antes o sinal que justificará manter, ajustar ou abandonar a hipótese.
-
-Não trate supostos pesos do algoritmo, limites de duração, quantidades de slides, horários ideais, benchmarks ou tendências como regras permanentes. Se uma recomendação depender de informação atual da plataforma, pesquise fontes primárias recentes ou marque-a como hipótese operacional.
-
-## Checklist de qualidade
-
-Antes de entregar, confirme que:
-
-- a peça tem um objetivo e uma audiência reconhecíveis;
-- o gancho promete algo que o conteúdo de fato cumpre;
-- há uma ideia central por peça e progressão fácil de acompanhar;
-- a evidência é real, atribuível e autorizada;
-- o CTA é proporcional ao estágio de atenção e não é obrigatório quando não agrega;
-- a linguagem, referências e acessibilidade respeitam o contexto local;
-- recomendações datadas foram separadas de princípios duráveis.
-
-## Ferramentas
-
-Entregue planejamento e peças em texto. A leitura de Insights depende de dados fornecidos pelo usuário ou de acesso autorizado. Use documentação oficial da plataforma quando a recomendação depender de um recurso atual. Sem dados, deixe a hipótese, a variável e a condição de teste.
+- objetivo e audiência identificáveis;
+- promessa cumprida pelo conteúdo;
+- uma ideia central e sequência compreensível;
+- afirmações sustentadas e permissões respeitadas;
+- CTA proporcional e voluntário;
+- linguagem, acessibilidade e contexto local adequados;
+- dados e recomendações atuais distinguidos de princípios duráveis;
+- resultado compatível com os recursos e o pedido recebido.
