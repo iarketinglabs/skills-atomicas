@@ -1,0 +1,1 @@
+experiment_id,hypothesis,segment,window_start,window_end,control,variant,primary_variable,eligible_contacts,send_attempts,delivery_estimate,hard_bounces,soft_bounces,human_replies,positive_replies,negative_replies,meetings_booked,qualified_opportunities,complaints,unsubscribes,reply_definition,attribution_method,missing_data,decision,notes
