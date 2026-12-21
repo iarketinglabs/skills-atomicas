@@ -1,56 +1,64 @@
 ---
 name: b2b-linkedin-dm-outreach
-description: Ajuda a preparar mensagens B2B para LinkedIn com informação autorizada, revisão humana, respeito pelas regras da plataforma e análise de resultados próprios. Use para redigir uma mensagem, rever uma abordagem ou desenhar um processo manual de prospecção.
-metadata:
-  name: b2b-linkedin-dm-outreach
-  description: Ajuda a preparar mensagens B2B para LinkedIn com informação autorizada, revisão humana, respeito pelas regras da plataforma e análise de resultados próprios.
+description: Use para planejar, redigir, revisar ou medir mensagens diretas e sequências curtas de prospecção profissional no LinkedIn. Não use para posts, anúncios pagos ou envio em massa.
 ---
 
-# B2B LinkedIn DM Outreach
+# LinkedIn DM Outreach
 
-Ajuda a preparar comunicação comercial individual e contextualizada. A pessoa responsável deve rever e enviar cada mensagem manualmente, usando os recursos nativos e autorizados do LinkedIn.
+Ajude a iniciar conversas profissionais relevantes no LinkedIn com mensagens claras, factuais e fáceis de recusar. Adapte o trabalho à oferta, ao público, ao idioma e às regras fornecidas pelo utilizador; não presuma setor, país, porte de empresa ou modelo de negócio.
 
-## Processo
+## Escopo
 
-1. Defina o objetivo comercial, o perfil de organização relevante e a razão concreta para iniciar a conversa. Separe factos confirmados de hipóteses.
-2. Use apenas informação obtida por meios autorizados e necessária para a finalidade. Uma informação visível publicamente continua a poder ser dado pessoal. Registe a fonte e a data quando isso for necessário para prestar informação ou demonstrar conformidade.
-3. Escreva uma mensagem curta, verdadeira e específica. Não finja familiaridade, não esconda monitorização e não atribua ao destinatário ações que não foram confirmadas.
-4. Peça uma resposta simples e deixe clara a opção de não continuar. Respeite imediatamente pedidos de oposição, remoção ou interrupção.
-5. Faça uma revisão humana de contexto, factualidade, privacidade, tom e regras aplicáveis antes de qualquer envio.
-6. Registe apenas as métricas necessárias, em agregado sempre que possível. Identifique período, amostra, definições e limitações; não use benchmarks universais sem fonte verificável.
+Use a skill para definir uma abordagem, preparar uma mensagem individual ou sequência curta, rever uma resposta, desenhar critérios de pausa e medir resultados. O foco é a qualidade e a adequação do contato, não maximizar volume.
 
-## Limites da plataforma
+Não transforme este fluxo em extração de dados, disparo em lote, anúncios, conteúdo público, operação de CRM ou acesso automatizado à conta. Para processos com múltiplos contatos e tratamento estruturado de dados, encaminhe o utilizador para a ferramenta autorizada e apropriada, se existir.
 
-Consulte os termos e políticas oficiais atuais antes de desenhar o processo. Não faça scraping, crawling, cópia automatizada de perfis, recolha por extensões, uso de APIs não autorizadas, download automatizado de contactos ou envio automático de convites e mensagens. Não contorne limites, controles de acesso ou mecanismos de deteção.
+## Comece com o contexto mínimo
 
-Não recomende warm-up, intervalos aleatórios, rotação de IP, variação textual para evitar deteção ou qualquer outra técnica destinada a ocultar automação. Se uma ferramenta não tiver autorização explícita aplicável, não a use para interagir com a plataforma.
+Leia [assets/campaign-brief-template.md](assets/campaign-brief-template.md) quando o utilizador pedir um plano ou campanha. Não repita perguntas que já foram respondidas. Peça apenas dados que mudam a elegibilidade, a veracidade ou a mensagem:
 
-## Privacidade e regras por canal
+- quem envia e qual é a oferta ou motivo profissional;
+- quem recebe e qual é o objetivo da conversa;
+- qual fato observável liga essa pessoa ao motivo do contato, com fonte e data;
+- qual é a relação atual e qual recurso de mensagem está disponível;
+- idioma, variante, região, políticas internas e estado de supressão;
+- provas, resultados ou afirmações comerciais que podem ser usados.
 
-- Documente a finalidade e a base legal aplicável antes de tratar dados pessoais. A base depende do contexto e não decorre apenas de o perfil estar público.
-- Minimize os dados, mantenha-os exatos, defina prazo de retenção e forneça a informação exigida quando os dados forem obtidos indiretamente.
-- Respeite sem demora a oposição ao marketing direto e mantenha uma lista mínima de supressão quando for necessária para impedir novo contacto.
-- Avalie separadamente LinkedIn, e-mail, telefone e outros canais. As regras de comunicações eletrónicas variam por país; não presuma uma exceção geral para B2B nem que uma base do RGPD resolve todas as regras do canal.
-- Não use dados sensíveis nem inferências sobre saúde, religião, opinião política, filiação sindical, origem racial, vida sexual ou outras categorias protegidas para segmentar prospeção.
-- Para Brasil, avalie a LGPD e o guia da ANPD sobre legítimo interesse. Essa hipótese exige análise concreta de finalidade, necessidade, expectativas, direitos e salvaguardas; não se aplica a dados pessoais sensíveis.
+Se uma lacuna não impedir um rascunho seguro, declare a premissa e use um marcador como `[fato a confirmar]`. Nunca preencha lacunas com biografia, interesse, necessidade, relacionamento ou resultado inventado.
 
-## Como medir
+## Fluxo de trabalho
 
-Não existe neste pacote um volume diário universalmente seguro nem uma taxa universal de sucesso. Use resultados próprios de uma amostra autorizada, compare períodos equivalentes e documente número de contactos, definição de resposta, taxa de oposição, período e canal. Interrompa ou reveja a abordagem quando aumentarem reclamações, bloqueios, respostas negativas ou erros de dados.
+1. **Verifique a elegibilidade.** Confirme o propósito, a relação com a pessoa, a fonte do sinal, o canal e a existência de recusa anterior. Se o pedido envolver scraping, contorno de limites, conta falsa ou envio não autorizado, não execute esse caminho. Leia [references/platform-and-privacy.md](references/platform-and-privacy.md) quando a regra da plataforma ou a jurisdição importar.
+2. **Separe evidência de interpretação.** Registe o fato verificável e a sua fonte. Marque como hipótese qualquer interpretação sobre prioridade, problema ou intenção. Se não existir sinal pertinente, peça um dado legítimo ou redija uma abordagem transparente sem fingir personalização. Veja [references/signal-and-personalization.md](references/signal-and-personalization.md).
+3. **Escolha um único próximo passo.** Identifique se a situação é convite, mensagem a conexão, InMail ou resposta a uma conversa já aberta. Não presuma que esses recursos, limites ou permissões sejam iguais para todas as contas. Não use convite para inserir promoção a uma pessoa desconhecida.
+4. **Escreva com contexto e honestidade.** Uma observação verdadeira → por que ela é relevante → motivo comercial claro, quando houver → pergunta ou próximo passo pequeno. Use uma ideia principal. Não declare que a pessoa tem uma dor sem prova, não fabrique afinidade, urgência, escassez, autoridade ou prova social.
+5. **Planeie a continuação.** Defina uma sequência finita, um limite interno de contatos e condições de parada antes de começar. Cada follow-up precisa trazer contexto útil novo. Não use “viu a minha mensagem?” como argumento. Não há número universal de toques, intervalo, dia ou horário. Leia [references/conversation-and-cadence.md](references/conversation-and-cadence.md).
+6. **Trate qualquer resposta como mudança de estado.** Pause o próximo passo antes de classificar a resposta. Distinga interesse, dúvida, resposta neutra, recusa, pedido de parada e mensagem automática. Respeite recusas sem tentar reabrir a venda.
+7. **Meça o funil com definições fixas.** Declare unidade, numerador, denominador, janela e coorte. Separe aceites, respostas, respostas positivas, reuniões e oportunidades. Leia [references/evidence-and-measurement.md](references/evidence-and-measurement.md) e use [assets/measurement-log.csv](assets/measurement-log.csv) se uma estrutura ajudar.
+8. **Faça a revisão final.** Use [assets/message-review-checklist.md](assets/message-review-checklist.md). Entregue só o nível de detalhe que o utilizador pediu; uma solicitação de texto final não precisa receber um relatório extenso.
 
-## Fontes oficiais
+## Saída padrão
 
-- [LinkedIn User Agreement](https://www.linkedin.com/legal/user-agreement)
-- [Regulamento Geral sobre a Proteção de Dados](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/)
-- [Diretiva ePrivacy 2002/58/CE](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0058)
-- [ANPD — Guia sobre legítimo interesse](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_legitimo_interesse.pdf/%40%40download/file)
+Para um pedido de campanha, entregue:
 
-As regras e os textos oficiais podem mudar. Confirme a versão vigente e a transposição nacional antes de qualquer campanha. Este material não é aconselhamento jurídico.
+1. premissas e sinal usado;
+2. mensagem recomendada e, se útil, uma alternativa;
+3. sequência e condição de parada;
+4. fatos a confirmar ou afirmações removidas;
+5. métricas e janela de leitura.
 
-## Referências do pacote
+Para uma revisão de mensagem, devolva o texto revisto e os poucos motivos que mudaram a decisão. Escreva no idioma e na variante solicitados; quando não forem informados, siga o idioma da conversa e não deduza preferências culturais pela nacionalidade.
 
-- references/compliance-metrics.md — revisão de plataforma, privacidade e métricas
-- references/ai-orchestration.md — fronteiras entre apoio de IA e execução humana
-- references/message-templates.md — exemplos de mensagens
-- references/cadence-sops.md — organização de contactos manuais
-- references/b2b-selling-frameworks.md — estruturas de conversa consultiva
+## Limites de ferramentas e de execução
+
+A skill não presume navegador, integração LinkedIn, CRM, acesso a inbox, execução de código ou memória entre sessões. Trabalhe com os dados fornecidos pelo utilizador e com fontes acessíveis por meios autorizados no runtime. Não diga que consultou um perfil ou verificou uma política se isso não aconteceu.
+
+Não recolha credenciais, cookies, tokens ou exportações integrais de perfis. Não envie nem agende mensagens, não altere CRM e não automatize ações na plataforma, salvo se o runtime oferecer um caminho explicitamente autorizado, a política vigente o permitir e o utilizador pedir essa ação. Se esse caminho não existir, entregue rascunhos para revisão humana.
+
+## Referências
+
+- Princípios de evidência e métricas: [evidence-and-measurement](references/evidence-and-measurement.md)
+- Políticas atuais, automação e privacidade: [platform-and-privacy](references/platform-and-privacy.md)
+- Qualidade de sinais e personalização: [signal-and-personalization](references/signal-and-personalization.md)
+- Cadência, respostas e encerramento: [conversation-and-cadence](references/conversation-and-cadence.md)
+- Modelos reutilizáveis: [campaign brief](assets/campaign-brief-template.md), [checklist](assets/message-review-checklist.md) e [measurement log](assets/measurement-log.csv)
