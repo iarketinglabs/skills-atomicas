@@ -1,0 +1,11 @@
+{
+  "case_id": "replace-with-stable-id",
+  "query": "Pergunta sintética ou autorizada, sem segredos nem dados pessoais desnecessários.",
+  "audience": ["role-or-tenant-scope"],
+  "expected_behavior": "answer",
+  "source_ids": ["source-revision-id"],
+  "required_evidence": ["source-revision-id#section-or-location"],
+  "reference_answer": "Resposta esperada ou critério de revisão.",
+  "must_not": ["Afirmar conteúdo sem suporte", "Expor evidência fora do âmbito"],
+  "risk_tags": ["grounding", "authorization"]
+}

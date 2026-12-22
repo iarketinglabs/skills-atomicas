@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agentic-rag:evaluation-case:v1",
+  "title": "RAG evaluation case",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["case_id", "query", "expected_behavior", "source_ids", "required_evidence", "must_not", "risk_tags"],
+  "properties": {
+    "case_id": { "type": "string", "minLength": 1 },
+    "query": { "type": "string", "minLength": 1 },
+    "audience": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "expected_behavior": { "enum": ["answer", "abstain", "clarify", "escalate"] },
+    "source_ids": { "type": "array", "items": { "type": "string" } },
+    "required_evidence": { "type": "array", "items": { "type": "string" } },
+    "reference_answer": { "type": "string" },
+    "must_not": { "type": "array", "items": { "type": "string" } },
+    "risk_tags": { "type": "array", "items": { "type": "string" } }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "expected_behavior": { "const": "answer" } } },
+      "then": { "properties": { "required_evidence": { "minItems": 1 } } }
+    }
+  ]
+}

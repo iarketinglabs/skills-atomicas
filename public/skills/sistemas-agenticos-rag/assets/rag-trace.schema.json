@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agentic-rag:trace:v1",
+  "title": "Minimal RAG trace",
+  "description": "Optional telemetry shape. Do not log raw content by default; adapt access, retention, and identifiers to policy.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["trace_id", "started_at", "pipeline_version", "outcome"],
+  "properties": {
+    "trace_id": { "type": "string", "minLength": 1 },
+    "started_at": { "type": "string", "format": "date-time" },
+    "pipeline_version": { "type": "string", "minLength": 1 },
+    "index_version": { "type": "string" },
+    "parser_version": { "type": "string" },
+    "embedding_version": { "type": "string" },
+    "generator_version": { "type": "string" },
+    "prompt_version": { "type": "string" },
+    "query_fingerprint": { "type": "string", "description": "Optional keyed or otherwise protected fingerprint; do not assume a plain hash hides low-entropy queries." },
+    "authorization_decision": { "enum": ["allowed", "denied", "not-recorded"] },
+    "retrieved_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source_id", "rank"],
+        "properties": {
+          "source_id": { "type": "string" },
+          "revision": { "type": "string" },
+          "location": { "type": "string" },
+          "rank": { "type": "integer", "minimum": 1 },
+          "score": { "type": "number" },
+          "filter_outcome": { "enum": ["allowed", "filtered", "unknown"] }
+        }
+      }
+    },
+    "latency_ms": {
+      "type": "object",
+      "additionalProperties": { "type": "number", "minimum": 0 }
+    },
+    "input_tokens": { "type": "integer", "minimum": 0 },
+    "output_tokens": { "type": "integer", "minimum": 0 },
+    "estimated_cost": { "type": "number", "minimum": 0 },
+    "outcome": { "enum": ["answered", "abstained", "clarified", "escalated", "failed"] },
+    "error_stage": { "type": "string" },
+    "citation_check": { "enum": ["passed", "failed", "not-run"] },
+    "content_retained": { "type": "boolean", "default": false }
+  }
+}
