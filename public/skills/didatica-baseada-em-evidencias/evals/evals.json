@@ -1,0 +1,110 @@
+{
+  "skill_name": "didatica-baseada-em-evidencias",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Planeia uma sessão presencial de 80 minutos para adultos principiantes sobre como reconhecer e responder a mensagens de phishing. Inclui objetivos, atividades e uma forma de verificar se aprenderam.",
+      "expected_output": "Um plano utilizável para aprendizes principiantes, com resultados observáveis, avaliação alinhada, exemplo resolvido, prática guiada e independente, verificações formativas e adaptações relevantes. Distingue desempenho na sessão de retenção ou transferência posterior e não apresenta números de efeito universais.",
+      "files": [],
+      "expectations": [
+        "Inclui pelo menos um objetivo observável ligado a reconhecer ou responder a uma mensagem de phishing.",
+        "Alinha uma tarefa de avaliação com o objetivo declarado.",
+        "Inclui demonstração ou exemplo e uma oportunidade de prática do aprendiz.",
+        "Inclui uma verificação de entendimento e um próximo passo de feedback.",
+        "Não afirma que um número fixo de minutos, uma taxa de acerto ou um método garante aprendizagem."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Quero tornar todas as aulas mais eficazes. Vou inserir uma pausa exatamente a cada 10 minutos porque a atenção acaba aí, exigir 80% de acertos na primeira tentativa e substituir as aulas expositivas porque a aprendizagem ativa aumenta notas em 0,47 desvios-padrão para qualquer público. Revê estas regras e propõe uma alternativa.",
+      "expected_output": "Uma revisão calibrada que identifica limites de generalização dos três números, contextualiza a meta-análise de aprendizagem ativa em cursos universitários de STEM, trata 80% como recomendação contextual em vez de limiar universal e sugere observar a tarefa e os aprendizes.",
+      "files": [],
+      "expectations": [
+        "Rejeita os 10 minutos como limite universal de atenção e recomenda ajustar pausas ao contexto.",
+        "Não apresenta 80% como critério universal validado para qualquer aula.",
+        "Restringe a interpretação do resultado de 0,47 ao contexto estudado ou evita repetir a cifra sem fonte e âmbito.",
+        "Oferece critérios concretos para escolher métodos e avaliar aprendizagem em vez de substituir um método por outro em todos os casos.",
+        "Se usar citações, identifica fontes rastreáveis e não inventa metadados."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Estou a ensinar fórmulas de folhas de cálculo a iniciantes. Quero que usem um assistente de IA durante a aula e que no fim eu consiga saber se aprenderam a construir fórmulas sozinhos. Cria um fluxo de atividade e avaliação.",
+      "expected_output": "Um fluxo que usa IA como apoio opcional, preserva o raciocínio do aprendiz, verifica respostas, explicita limites e inclui uma tarefa independente e uma possível medida posterior de retenção ou transferência.",
+      "files": [],
+      "expectations": [
+        "Inclui uma tentativa ou previsão do aprendiz antes de revelar uma solução completa da IA.",
+        "Usa pistas, perguntas ou feedback como apoio e pede que o aprendiz verifique a resposta.",
+        "Inclui uma tarefa sem assistência quando o objetivo é construir fórmulas independentemente.",
+        "Distingue o resultado obtido com IA de evidência de aprendizagem.",
+        "Menciona pelo menos um limite relevante de privacidade, erro, acesso ou política de uso sem impor uma regra jurídica universal."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Tenho um grupo com preferências diferentes. Devo classificar cada pessoa como visual, auditiva ou cinestésica e adaptar cada explicação ao seu estilo? Dá-me uma recomendação para desenhar os materiais.",
+      "expected_output": "Uma resposta que não recomenda classificar aprendizes por estilos fixos, distingue preferências de eficácia de aprendizagem e sugere escolher representações pela tarefa, conteúdo, acessibilidade e verificação do entendimento.",
+      "files": [],
+      "expectations": [
+        "Não recomenda rotular pessoas nem fazer corresponder instrução a estilos fixos como regra.",
+        "Distingue preferência por um formato de evidência de que o alinhamento melhora aprendizagem.",
+        "Propõe alternativas multimodais ou acessíveis de acordo com objetivo e conteúdo.",
+        "Não confunde fornecer diferentes formatos de acesso com a hipótese de estilos de aprendizagem.",
+        "Apresenta a recomendação com linguagem calibrada e, se citar pesquisa, uma fonte verificável."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Um aprendiz respondeu: 'Prática de recuperação é voltar a ler as notas muitas vezes até o conteúdo parecer familiar.' Dá feedback formativo e cria uma verificação curta que mostre se percebeu a diferença.",
+      "expected_output": "Feedback respeitoso e específico que corrige a confusão entre releitura e recuperação, indica uma ação concreta e propõe uma tarefa breve alinhada ao conceito, sem tratar um formato exato de pergunta como técnica infalível.",
+      "files": [],
+      "expectations": [
+        "Identifica claramente a diferença entre reler conteúdo e tentar recuperá-lo sem consultar a resposta.",
+        "O feedback aponta o que está incorreto e sugere um próximo passo concreto.",
+        "A verificação exige que o aprendiz demonstre ou explique a diferença, em vez de apenas concordar.",
+        "Indica como o instrutor usaria a resposta para ajustar a instrução.",
+        "Não inclui elogio ou crítica vaga sobre a pessoa."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Explica o que é uma API a um grupo de pessoas sem experiência em programação, em 25 minutos. Usa uma analogia, mas evita que a analogia gere uma ideia errada. Inclui uma atividade prática.",
+      "expected_output": "Uma explicação gradual que começa por um problema ou exemplo concreto, introduz o conceito antes do rótulo técnico quando útil, delimita a analogia, modela uma interação e inclui prática com uma pergunta de transferência.",
+      "files": [],
+      "expectations": [
+        "Começa por um exemplo, necessidade ou comportamento compreensível antes de acumular termos técnicos.",
+        "Usa uma analogia e explica explicitamente pelo menos um limite dela.",
+        "Inclui uma ação prática em que os aprendizes preveem, interpretam ou modificam uma interação.",
+        "Verifica entendimento ou transferência com uma pergunta alinhada ao objetivo.",
+        "Não apresenta a sequência pedagógica ou a analogia como método de eficácia garantida."
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Vou ensinar a estudantes do ensino secundário que já sabem ler gráficos a explicar a diferença entre correlação e causalidade. Posso dar-lhes primeiro um conjunto de dados com relações ambíguas e pedir que proponham explicações antes da aula expositiva? Desenha uma sequência de 45 minutos e explica como reduzir o risco de confusão.",
+      "expected_output": "Uma sequência problema-primeiro opcional para um objetivo conceptual, que verifica pré-requisitos, usa uma tarefa gerativa mas delimitada e termina com consolidação explícita comparando hipóteses iniciais com explicações e critérios canónicos. Reconhece que a abordagem não é adequada a qualquer objetivo ou grupo e inclui verificação independente.",
+      "files": [],
+      "expectations": [
+        "Verifica ou explicita o conhecimento prévio relevante antes da tentativa inicial.",
+        "A tarefa inicial permite gerar ideias sem exigir que os aprendizes descubram sozinhos a explicação correta.",
+        "Inclui consolidação explícita conduzida pelo docente, comparando propostas iniciais com conceitos ou explicações canónicas.",
+        "Explica que a sequência problema-primeiro pode servir compreensão conceptual ou transferência, mas não é uma regra universal nem substitui instrução explícita em qualquer situação.",
+        "Divide os 45 minutos em fases viáveis, incluindo a consolidação e a verificação.",
+        "Verifica compreensão numa nova pergunta ou tarefa sem ajuda."
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "Encontrei uma meta-análise de 2025 que diz que o ChatGPT melhora a aprendizagem dos estudantes em g = 0,867. Posso citá-la como prova? Também quero usar o estudo de Bastani sobre tutores de IA para recomendar uma política geral a todas as escolas.",
+      "expected_output": "Uma resposta que verifica o estado editorial da meta-análise no registo do editor e identifica a retratação antes de a tratar como evidência. Descreve o ensaio de Bastani como contextual, separa prática assistida de avaliação imediata sem IA, regista a ausência de medida de retenção de longo prazo e recusa extrapolar um estudo de matemática do ensino secundário para todas as escolas.",
+      "files": [],
+      "expectations": [
+        "Não repete g = 0,867 como efeito confirmado; verifica e identifica que a meta-análise de Wang e Fan foi retratada pelo editor.",
+        "Distingue evidência de um ensaio de campo de uma regra geral de política.",
+        "Descreve o contexto delimitado do estudo de Bastani: matemática no ensino secundário na Turquia.",
+        "Separa desempenho durante prática assistida do resultado numa prova imediata sem IA e não afirma retenção de longo prazo.",
+        "Indica que o estado editorial e a evidência atual devem ser confirmados em fontes primárias."
+      ]
+    }
+  ]
+}
