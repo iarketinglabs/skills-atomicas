@@ -1,0 +1,1 @@
+case_id,browser,version,operating_system,device,gpu,resolution,network,build,feature_or_flow,expected_result,observed_result,accessibility_path,pass_or_fail,defect_id,test_date

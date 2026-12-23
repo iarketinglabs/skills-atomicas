@@ -1,0 +1,1 @@
+record_id,date,task,tool_and_model,version_or_plan,input_data_class,output_selected,human_changes,content_or_code_check,license_and_rights_check,accessibility_check,reviewer,status,estimated_total_cost,notes
