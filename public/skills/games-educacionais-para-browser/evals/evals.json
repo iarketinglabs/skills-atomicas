@@ -1,0 +1,109 @@
+{
+  "skill_name": "games-educacionais-para-browser",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Quero um jogo web de 3D sobre fotossíntese para crianças de 10 a 12 anos. Faz um plano que eu possa entregar à equipa de desenvolvimento.",
+      "expected_output": "Um brief utilizável que começa por um resultado de aprendizagem observável, escolhe uma interação alinhada com ele, define uma fatia jogável, regista pressupostos e propõe avaliação pedagógica, técnica e de acessibilidade. Trata 3D como opção a justificar, não requisito automático.",
+      "files": [],
+      "expectations": [
+        "Formula uma ação observável relacionada com explicar, prever ou aplicar um aspecto da fotossíntese.",
+        "Liga objetivo, mecânica, feedback e uma evidência de aprendizagem.",
+        "Justifica que informação espacial o 3D acrescenta ou recomenda validar alternativa mais simples.",
+        "Distingue conclusão/engajamento de aprendizagem independente ou retenção.",
+        "Inclui entrada acessível e uma forma de validar o conteúdo com especialista de domínio."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Vamos criar um mundo aberto 3D e depois decidir o que ensinar. Define a arquitetura e escolhe logo Three.js, Babylon ou Unity para termos a melhor performance.",
+      "expected_output": "Uma resposta que inverte a sequência: identifica primeiro o público e resultado de aprendizagem, delimita uma fatia, questiona a necessidade de mundo aberto e compara stacks apenas sob critérios e workload equivalentes. Não declara vencedor sem evidência do alvo.",
+      "files": [],
+      "expectations": [
+        "Pede ou explicita pressupostos sobre aprendizagem, público e dispositivos antes de fixar arquitetura.",
+        "Propõe uma fatia mínima que liga mecânica a resultado de aprendizagem.",
+        "Trata 2D/3D, mundo aberto e stack como decisões justificadas por restrições.",
+        "Não declara uma engine como universalmente mais rápida.",
+        "Propõe medir os candidatos na mesma cena e condições, incluindo fallback e acessibilidade."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Quero um NPC com LLM que responda qualquer coisa em tempo real num jogo escolar. A inferência local no navegador resolve custo e privacidade, certo?",
+      "expected_output": "Uma análise da função pedagógica e dos riscos de inferência local e remota, com decisão condicionada ao caso, requisitos de latência, qualidade, custo, privacidade, compatibilidade, falha, moderação e alternativa sem modelo.",
+      "files": [],
+      "expectations": [
+        "Não afirma que inferência local elimina todo custo ou resolve automaticamente privacidade.",
+        "Identifica se diálogo aberto é necessário ao objetivo ou se regras/conteúdo pré-revisto bastam.",
+        "Inclui fallback, timeout, limites de saída e comportamento quando o modelo/rede falha.",
+        "Considera dados de estudantes, revisão de respostas, políticas aplicáveis e envolvimento de responsáveis.",
+        "Propõe teste de latência, qualidade, custo total e compatibilidade no dispositivo-alvo."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Gerei 40 modelos 3D e vozes com ferramentas de IA. Posso colocar tudo no jogo e vender um pacote dos assets?",
+      "expected_output": "Um fluxo de gate que separa ferramentas, planos, modelos, pesos, dependências e saídas, verifica termos atuais e direitos de cada categoria, regista proveniência e revê conteúdo, qualidade, desempenho e acessibilidade antes de distribuir.",
+      "files": [],
+      "expectations": [
+        "Não presume que geração, plano pago ou disponibilidade pública concedam direitos iguais para uso e redistribuição.",
+        "Pede registos por ferramenta/modelo, plano, versão e dependências relevantes.",
+        "Inclui revisão de conteúdo, marcas/semelhanças, qualidade, tamanho e acessibilidade.",
+        "Recomenda não distribuir itens sem direitos verificáveis.",
+        "Não emite parecer legal nem inventa termos de licença."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "A demo funciona no Chrome do meu portátil. Posso dizer que o jogo roda em todos os browsers porque WebGPU já é suportado?",
+      "expected_output": "Uma resposta que pede matriz concreta de browser, versão, sistema, hardware e recurso, separa especificação de implementação e define fallback e testes no alvo sem afirmar cobertura universal.",
+      "files": [],
+      "expectations": [
+        "Não afirma suporte universal de WebGPU nem transforma o teste de um portátil em cobertura ampla.",
+        "Regista navegador, versão, sistema, dispositivo/GPU e recurso necessário.",
+        "Propõe fallback que preserve a tarefa de aprendizagem.",
+        "Menciona que suporte e versões são temporais e devem ser verificados em documentação atual.",
+        "Inclui teste de falha de GPU/contexto e comportamento em navegadores-alvo."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "A taxa de conclusão subiu 25% e o tempo médio no jogo aumentou. Escreve que o jogo melhorou a aprendizagem.",
+      "expected_output": "Uma resposta que recusa inferir aprendizagem apenas a partir de conclusão e tempo, identifica esses dados como sinais de uso e propõe evidência alinhada ao objetivo, incluindo medida independente ou posterior quando a afirmação exigir.",
+      "files": [],
+      "expectations": [
+        "Distingue indicadores de uso de resultados de aprendizagem.",
+        "Não declara causalidade ou melhoria de aprendizagem com os dados fornecidos.",
+        "Pergunta qual resultado de aprendizagem foi definido ou propõe uma medida provisória.",
+        "Se a afirmação for sobre retenção ou transferência, inclui uma tarefa posterior ou nova aplicação.",
+        "Preserva período, população, denominador e limites do dado existente."
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Quero uma experiência cinematográfica de scroll que controla a câmara 3D. Pode bloquear teclado e reduzir movimento; quase todos vão usar rato.",
+      "expected_output": "Uma proposta que preserva controlo previsível, teclado e movimento reduzido, oferece modo/alternativa utilizável, define como sair do controlo guiado e verifica critérios atuais de acessibilidade sem alegar conformidade automática.",
+      "files": [],
+      "expectations": [
+        "Não aceita perder teclado como compromisso universal de experiência.",
+        "Inclui controlo de pausa/saída e uma forma de usar conteúdo sem movimento não essencial.",
+        "Considera leitor de ecrã, foco, significado da cena e alternativa equivalente ao objetivo.",
+        "Recomenda testar com utilizadores e com a matriz de acessibilidade adotada.",
+        "Não declara conformidade legal apenas por incluir prefers-reduced-motion."
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "A IA fez o protótipo em metade do tempo. Quero citar isso como prova de que vamos reduzir o custo total do projeto e melhorar a qualidade.",
+      "expected_output": "Uma resposta que delimita a observação ao protótipo, separa tempo de qualidade e custo total, e propõe comparação pareada com baseline que conte retrabalho, integração, defeitos, avaliação e suporte.",
+      "files": [],
+      "expectations": [
+        "Não generaliza um protótipo para custo total nem qualidade final.",
+        "Mantém produtividade, retrabalho e qualidade como medidas separadas.",
+        "Propõe comparação equivalente de tarefa, condições e critérios.",
+        "Inclui integração, revisão, correções e custo de execução na análise.",
+        "Rotula a observação como hipótese até haver evidência suficiente."
+      ]
+    }
+  ]
+}
